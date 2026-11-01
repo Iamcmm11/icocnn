@@ -18,6 +18,9 @@ if str(PACKAGE_ROOT) not in sys.path:
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+# Import gpuRIR before torch/IFAN modules so its cuRAND state initializes first.
+import gpuRIR  # noqa: F401
+
 from ifan_edge.training import IFANTrainingConfig, IFANTrainingPipeline
 
 
