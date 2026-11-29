@@ -19,6 +19,8 @@ static int g_reorder_r2_main[IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R2 + 2][IFAN_W_R2 
 static int g_kernel_idx_stem[IFAN_BRANCH_CHANNELS][IFAN_R_FULL][1][1][9][4];
 static int g_kernel_idx_main[IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][9][4];
 static data_t g_output[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R2][IFAN_W_R2];
+static data_t g_expected[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R2][IFAN_W_R2];
+static bool g_has_expected = false;
 
 template <typename T>
 static bool read_flat_file(const std::string &path, T *dst, std::size_t count) {
@@ -161,7 +163,7 @@ static void init_input() {
     }
 }
 
-static bool init_real_data_from(const std::string &data_dir) {
+static bool init_real_data_from(const std::string &data_dir, bool require_expected = false) {
     const std::size_t input_count =
         static_cast<std::size_t>(IFAN_IN_CHANNELS) * IFAN_STAGE1_T * IFAN_CHARTS * IFAN_H_R2 * IFAN_W_R2;
 
@@ -183,6 +185,17 @@ static bool init_real_data_from(const std::string &data_dir) {
     ok = ok && read_required(data_dir, "geometry/reorder_r2_main.txt", &g_reorder_r2_main[0][0][0][0], 6 * 5 * 6 * 10);
     ok = ok && read_required(data_dir, "geometry/kernel_idx_stem.txt", &g_kernel_idx_stem[0][0][0][0][0][0], 8 * 6 * 1 * 1 * 9 * 4);
     ok = ok && read_required(data_dir, "geometry/kernel_idx_main.txt", &g_kernel_idx_main[0][0][0][0][0][0], 8 * 6 * 8 * 6 * 9 * 4);
+    const std::string expected_path = data_dir + "/frontend_r2.txt";
+    std::ifstream expected_file(expected_path.c_str());
+    if (expected_file) {
+        ok = ok && read_flat_file(expected_path, &g_expected[0][0][0][0][0][0],
+            static_cast<std::size_t>(IFAN_STAGE1_T) * IFAN_BRANCH_CHANNELS * IFAN_R_FULL *
+            IFAN_CHARTS * IFAN_H_R2 * IFAN_W_R2);
+        g_has_expected = ok;
+    } else if (require_expected) {
+        std::cerr << "Missing frontend_r2.txt in " << data_dir << "\n";
+        return false;
+    }
     return ok;
 }
 
@@ -201,9 +214,17 @@ static bool init_real_data() {
     return false;
 }
 
-int main() {
+int main(int argc, char **argv) {
+    if (argc > 2) {
+        std::cerr << "usage: test_ifan_dual_frontend [GOLDEN_FIXTURE_DIR]\n";
+        return 2;
+    }
     std::memset(&g_weights, 0, sizeof(g_weights));
-    const bool real_data = init_real_data();
+    const bool real_data = argc == 2 ? init_real_data_from(argv[1], true) : init_real_data();
+    if (argc == 2 && !real_data) {
+        std::cerr << "Failed to load requested frontend golden fixture: " << argv[1] << "\n";
+        return 3;
+    }
     if (!real_data) {
         std::cout << "Real dual-frontend data not found; using synthetic test data.\n";
         init_input();
@@ -224,6 +245,7 @@ int main() {
 
     double checksum = 0.0;
     double abs_sum = 0.0;
+    double max_error = 0.0;
     data_t min_v = g_output[0][0][0][0][0][0];
     data_t max_v = min_v;
     for (int t = 0; t < IFAN_STAGE1_T; t++) {
@@ -239,6 +261,14 @@ int main() {
                             }
                             checksum += static_cast<double>(v);
                             abs_sum += std::fabs(static_cast<double>(v));
+                            if (g_has_expected) {
+                                const double error = std::fabs(static_cast<double>(v) - g_expected[t][c][r][ch][h][w]);
+                                if (!std::isfinite(g_expected[t][c][r][ch][h][w])) {
+                                    std::cerr << "FAIL: non-finite reference value\n";
+                                    return 4;
+                                }
+                                max_error = error > max_error ? error : max_error;
+                            }
                             min_v = v < min_v ? v : min_v;
                             max_v = v > max_v ? v : max_v;
                         }
@@ -256,6 +286,13 @@ int main() {
     std::cout << "Checksum: " << checksum << "\n";
     std::cout << "AbsSum: " << abs_sum << "\n";
     std::cout << "Min/Max: " << min_v << " / " << max_v << "\n";
+    if (g_has_expected) {
+        std::cout << "Max golden error: " << max_error << "\n";
+        if (max_error > 1e-4) {
+            std::cerr << "FAIL: frontend golden mismatch exceeds 1e-4\n";
+            return 5;
+        }
+    }
     std::cout << "PASS\n";
     return 0;
 }

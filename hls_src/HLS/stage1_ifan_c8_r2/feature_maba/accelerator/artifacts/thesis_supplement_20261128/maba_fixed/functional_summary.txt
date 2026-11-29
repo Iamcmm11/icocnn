@@ -1,0 +1,6 @@
+LAYERNORM_EDGE_CASES constant=pass near_constant=pass high_variance=pass epsilon=1e-5
+CASE scene1 frames=103 compared=207360 max_abs=0.00117707253 rmse=0.000314990695 pass=1
+CASE scene2 frames=103 compared=207360 max_abs=0.00110793114 rmse=0.000319229088 pass=1
+CASE scene3 frames=103 compared=207360 max_abs=0.0011318922 rmse=0.000324936455 pass=1
+CASE scene4 frames=103 compared=207360 max_abs=0.00113260746 rmse=0.000339232893 pass=1
+SUMMARY lanes=4 fixed_state=1 diff_update=1 gate_lut=1 pass=1

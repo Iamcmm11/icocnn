@@ -1,0 +1,924 @@
+{
+  "schema": 1,
+  "status": "invalid_for_performance_ratio_gpu_contention",
+  "device": "Quadro RTX 6000",
+  "gpu_snapshot_before": [
+    {
+      "query": "Quadro RTX 6000, 535.171.04, 0, 389"
+    }
+  ],
+  "gpu_snapshot_after": [
+    {
+      "query": "Quadro RTX 6000, 535.171.04, 41, 461"
+    }
+  ],
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "manifest_sha256": "c5d292c1f8c6fa7847ba0c56cdb776731af483deee7194ebe4e198f19e0d841d",
+  "input_workload": "LOCATA task1/3/5 recording1 benchmark2; 227 valid frames in 39 six-frame windows",
+  "clock_hz_fpga_estimate": 200000000,
+  "fpga_hls_cycles_per_window": {
+    "convico_unoptimized": 1864720,
+    "convico_cached_p1": 812193,
+    "convico_cached_p2": 464457,
+    "temporal_norm_unfolded": 458201,
+    "temporal_norm_folded": 823069,
+    "maba_zu7ev_l2": 535108,
+    "maba_zu7ev_l4": 466408
+  },
+  "fpga_rtl_cycles_per_window": {
+    "convico_unoptimized": 2349858,
+    "convico_cached_p1": 805620,
+    "convico_cached_p2": 467660,
+    "temporal_norm_folded": 828228
+  },
+  "timing_scope": "GPU per-node operation; compute-only and synchronous H2D+compute+D2H are separately recorded. FPGA estimates are independent HLS IP windows at 5 ns, not integrated transaction measurements.",
+  "records": [
+    {
+      "task": 1,
+      "frames": 22,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "node": "convico_fusion0",
+      "fixture_sha256": "8d7de72525cda32848f3dc237a0cf9e2b9c6baad826bad160068db723d567517",
+      "input_shape": [
+        1,
+        22,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        22,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 168960,
+      "output_bytes": 168960,
+      "gpu_compute_only": {
+        "median_ms": 0.7806590292602777,
+        "mean_ms": 0.7832065845529238,
+        "p95_ms": 0.7952817948535085
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 0.8581689326092601,
+        "mean_ms": 0.8708107750862837,
+        "p95_ms": 0.9422811330296098
+      },
+      "max_abs_error_vs_fp32_golden": 9.5367431640625e-07,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 1,
+      "frames": 22,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "node": "temporal_norm_fusion0",
+      "fixture_sha256": "8d7de72525cda32848f3dc237a0cf9e2b9c6baad826bad160068db723d567517",
+      "input_shape": [
+        1,
+        22,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        22,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 168960,
+      "output_bytes": 168960,
+      "gpu_compute_only": {
+        "median_ms": 0.1449619885534048,
+        "mean_ms": 0.14655305227885643,
+        "p95_ms": 0.15046142507344484
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 0.22295955568552017,
+        "mean_ms": 0.2295866065348188,
+        "p95_ms": 0.2638440113514662
+      },
+      "max_abs_error_vs_fp32_golden": 9.5367431640625e-07,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 1,
+      "frames": 22,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "node": "r1_fusion0_block",
+      "fixture_sha256": "8d7de72525cda32848f3dc237a0cf9e2b9c6baad826bad160068db723d567517",
+      "input_shape": [
+        1,
+        22,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        22,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 168960,
+      "output_bytes": 168960,
+      "gpu_compute_only": {
+        "median_ms": 0.9342044359073043,
+        "mean_ms": 0.9382732522984346,
+        "p95_ms": 0.9598942706361413
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 1.018012990243733,
+        "mean_ms": 1.019171066582203,
+        "p95_ms": 1.048424409236759
+      },
+      "max_abs_error_vs_fp32_golden": 1.6689300537109375e-06,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 1,
+      "frames": 22,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "node": "maba",
+      "fixture_sha256": "8d7de72525cda32848f3dc237a0cf9e2b9c6baad826bad160068db723d567517",
+      "input_shape": [
+        1,
+        22,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        22,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 168960,
+      "output_bytes": 168960,
+      "gpu_compute_only": {
+        "median_ms": 0.8019065717235208,
+        "mean_ms": 0.8026310708373785,
+        "p95_ms": 0.8111622533760965
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 0.8744760416448116,
+        "mean_ms": 0.8792649488896132,
+        "p95_ms": 0.913568027317524
+      },
+      "max_abs_error_vs_fp32_golden": 9.5367431640625e-07,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 3,
+      "frames": 103,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "node": "convico_fusion0",
+      "fixture_sha256": "5f6fc3c50bf2aa7eb94c3a49da03904d56747638f19024184c397aeeb7189853",
+      "input_shape": [
+        1,
+        103,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        103,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 791040,
+      "output_bytes": 791040,
+      "gpu_compute_only": {
+        "median_ms": 0.832399120554328,
+        "mean_ms": 0.8346875663846731,
+        "p95_ms": 0.848621258046478
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 1.075553591363132,
+        "mean_ms": 1.0955020940552156,
+        "p95_ms": 1.2259518145583568
+      },
+      "max_abs_error_vs_fp32_golden": 1.6689300537109375e-06,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 3,
+      "frames": 103,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "node": "temporal_norm_fusion0",
+      "fixture_sha256": "5f6fc3c50bf2aa7eb94c3a49da03904d56747638f19024184c397aeeb7189853",
+      "input_shape": [
+        1,
+        103,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        103,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 791040,
+      "output_bytes": 791040,
+      "gpu_compute_only": {
+        "median_ms": 0.14558457769453526,
+        "mean_ms": 0.1473778005068501,
+        "p95_ms": 0.1558796502649784
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 0.391962006688118,
+        "mean_ms": 0.4496736917644739,
+        "p95_ms": 0.588256970513612
+      },
+      "max_abs_error_vs_fp32_golden": 1.1920928955078125e-06,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 3,
+      "frames": 103,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "node": "r1_fusion0_block",
+      "fixture_sha256": "5f6fc3c50bf2aa7eb94c3a49da03904d56747638f19024184c397aeeb7189853",
+      "input_shape": [
+        1,
+        103,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        103,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 791040,
+      "output_bytes": 791040,
+      "gpu_compute_only": {
+        "median_ms": 0.9866419713944197,
+        "mean_ms": 0.9988749322171012,
+        "p95_ms": 1.0332319885492325
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 1.2494963593780994,
+        "mean_ms": 1.2804216472432017,
+        "p95_ms": 1.4572640648111699
+      },
+      "max_abs_error_vs_fp32_golden": 2.1457672119140625e-06,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 3,
+      "frames": 103,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "node": "maba",
+      "fixture_sha256": "5f6fc3c50bf2aa7eb94c3a49da03904d56747638f19024184c397aeeb7189853",
+      "input_shape": [
+        1,
+        103,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        103,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 791040,
+      "output_bytes": 791040,
+      "gpu_compute_only": {
+        "median_ms": 2.7970485389232635,
+        "mean_ms": 2.7993781647334495,
+        "p95_ms": 2.8325350722298026
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 3.023735014721751,
+        "mean_ms": 3.041259051921467,
+        "p95_ms": 3.161702293436974
+      },
+      "max_abs_error_vs_fp32_golden": 9.5367431640625e-07,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 5,
+      "frames": 102,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "node": "convico_fusion0",
+      "fixture_sha256": "1d25f4276c279135dcf0c3e3686900c12d89712c64811995344f70205d8fca12",
+      "input_shape": [
+        1,
+        102,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        102,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 783360,
+      "output_bytes": 783360,
+      "gpu_compute_only": {
+        "median_ms": 0.8039734093472362,
+        "mean_ms": 0.806816938954095,
+        "p95_ms": 0.8209216757677495
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 1.0564839467406273,
+        "mean_ms": 1.0616170009598136,
+        "p95_ms": 1.0859953006729484
+      },
+      "max_abs_error_vs_fp32_golden": 1.9073486328125e-06,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 5,
+      "frames": 102,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "node": "temporal_norm_fusion0",
+      "fixture_sha256": "1d25f4276c279135dcf0c3e3686900c12d89712c64811995344f70205d8fca12",
+      "input_shape": [
+        1,
+        102,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        102,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 783360,
+      "output_bytes": 783360,
+      "gpu_compute_only": {
+        "median_ms": 0.15031045768409967,
+        "mean_ms": 0.18812027604629597,
+        "p95_ms": 0.3142491448670624
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 0.3950524842366576,
+        "mean_ms": 0.46922337108602125,
+        "p95_ms": 0.5890907952561975
+      },
+      "max_abs_error_vs_fp32_golden": 1.1920928955078125e-06,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 5,
+      "frames": 102,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "node": "r1_fusion0_block",
+      "fixture_sha256": "1d25f4276c279135dcf0c3e3686900c12d89712c64811995344f70205d8fca12",
+      "input_shape": [
+        1,
+        102,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        102,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 783360,
+      "output_bytes": 783360,
+      "gpu_compute_only": {
+        "median_ms": 0.9677205234766006,
+        "mean_ms": 0.9689538196350137,
+        "p95_ms": 0.989724847022444
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 1.218957593664527,
+        "mean_ms": 1.2282094762971003,
+        "p95_ms": 1.2565026408992708
+      },
+      "max_abs_error_vs_fp32_golden": 1.9073486328125e-06,
+      "warmup": 10,
+      "repeats": 30
+    },
+    {
+      "task": 5,
+      "frames": 102,
+      "valid_frames_by_window": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "node": "maba",
+      "fixture_sha256": "1d25f4276c279135dcf0c3e3686900c12d89712c64811995344f70205d8fca12",
+      "input_shape": [
+        1,
+        102,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "output_shape": [
+        1,
+        102,
+        8,
+        6,
+        5,
+        2,
+        4
+      ],
+      "input_bytes": 783360,
+      "output_bytes": 783360,
+      "gpu_compute_only": {
+        "median_ms": 2.790304599329829,
+        "mean_ms": 2.8100041517366967,
+        "p95_ms": 2.8641234268434346
+      },
+      "gpu_h2d_compute_d2h": {
+        "median_ms": 2.995404531247914,
+        "mean_ms": 3.011177022320529,
+        "p95_ms": 3.086217399686575
+      },
+      "max_abs_error_vs_fp32_golden": 9.5367431640625e-07,
+      "warmup": 10,
+      "repeats": 30
+    }
+  ],
+  "node_comparison": [
+    {
+      "node": "convico_fusion0",
+      "frames": 227,
+      "windows": 39,
+      "gpu_compute_only_sum_recording_medians_ms": 2.417031559161842,
+      "gpu_with_h2d_d2h_sum_recording_medians_ms": 2.9902064707130194,
+      "max_abs_error_vs_fp32_golden": 1.9073486328125e-06,
+      "fpga_estimates": [
+        {
+          "candidate": "convico_unoptimized",
+          "cycles_per_six_frame_window_hls": 1864720,
+          "cycles_per_six_frame_window_rtl": 2349858,
+          "hls_cycle_estimate_ms_200mhz": 363.6204,
+          "rtl_cycle_extrapolation_ms_200mhz": 458.22231,
+          "fpga_resources": {
+            "lut": 81403,
+            "ff": 33763,
+            "dsp": 86,
+            "bram18k": 84
+          },
+          "gpu_compute_over_fpga_hls_estimate": null,
+          "gpu_with_io_over_fpga_hls_estimate": null,
+          "caveat": "Independent module/window cycle extrapolation; excludes integration, control, DDR contention and board timing.",
+          "gpu_comparison_valid": false,
+          "comparison_invalid_reason": "Concurrent GPU load during measurement; no clean performance ratio."
+        },
+        {
+          "candidate": "convico_cached_p1",
+          "cycles_per_six_frame_window_hls": 812193,
+          "cycles_per_six_frame_window_rtl": 805620,
+          "hls_cycle_estimate_ms_200mhz": 158.377635,
+          "rtl_cycle_extrapolation_ms_200mhz": 157.0959,
+          "fpga_resources": {
+            "lut": 80124,
+            "ff": 31670,
+            "dsp": 82,
+            "bram18k": 89
+          },
+          "gpu_compute_over_fpga_hls_estimate": null,
+          "gpu_with_io_over_fpga_hls_estimate": null,
+          "caveat": "Independent module/window cycle extrapolation; excludes integration, control, DDR contention and board timing.",
+          "gpu_comparison_valid": false,
+          "comparison_invalid_reason": "Concurrent GPU load during measurement; no clean performance ratio."
+        },
+        {
+          "candidate": "convico_cached_p2",
+          "cycles_per_six_frame_window_hls": 464457,
+          "cycles_per_six_frame_window_rtl": 467660,
+          "hls_cycle_estimate_ms_200mhz": 90.569115,
+          "rtl_cycle_extrapolation_ms_200mhz": 91.1937,
+          "fpga_resources": {
+            "lut": 98826,
+            "ff": 45626,
+            "dsp": 96,
+            "bram18k": 114
+          },
+          "gpu_compute_over_fpga_hls_estimate": null,
+          "gpu_with_io_over_fpga_hls_estimate": null,
+          "caveat": "Independent module/window cycle extrapolation; excludes integration, control, DDR contention and board timing.",
+          "gpu_comparison_valid": false,
+          "comparison_invalid_reason": "Concurrent GPU load during measurement; no clean performance ratio."
+        }
+      ]
+    },
+    {
+      "node": "temporal_norm_fusion0",
+      "frames": 227,
+      "windows": 39,
+      "gpu_compute_only_sum_recording_medians_ms": 0.44085702393203974,
+      "gpu_with_h2d_d2h_sum_recording_medians_ms": 1.0099740466102958,
+      "max_abs_error_vs_fp32_golden": 1.1920928955078125e-06,
+      "fpga_estimates": [
+        {
+          "candidate": "temporal_norm_unfolded",
+          "cycles_per_six_frame_window_hls": 458201,
+          "cycles_per_six_frame_window_rtl": null,
+          "hls_cycle_estimate_ms_200mhz": 89.349195,
+          "rtl_cycle_extrapolation_ms_200mhz": null,
+          "fpga_resources": {
+            "lut": 124082,
+            "ff": 43177,
+            "dsp": 151,
+            "bram18k": 198
+          },
+          "gpu_compute_over_fpga_hls_estimate": null,
+          "gpu_with_io_over_fpga_hls_estimate": null,
+          "caveat": "Independent module/window cycle extrapolation; excludes integration, control, DDR contention and board timing.",
+          "gpu_comparison_valid": false,
+          "comparison_invalid_reason": "Concurrent GPU load during measurement; no clean performance ratio."
+        },
+        {
+          "candidate": "temporal_norm_folded",
+          "cycles_per_six_frame_window_hls": 823069,
+          "cycles_per_six_frame_window_rtl": 828228,
+          "hls_cycle_estimate_ms_200mhz": 160.498455,
+          "rtl_cycle_extrapolation_ms_200mhz": 161.50446,
+          "fpga_resources": {
+            "lut": 25439,
+            "ff": 11243,
+            "dsp": 34,
+            "bram18k": 133
+          },
+          "gpu_compute_over_fpga_hls_estimate": null,
+          "gpu_with_io_over_fpga_hls_estimate": null,
+          "caveat": "Independent module/window cycle extrapolation; excludes integration, control, DDR contention and board timing.",
+          "gpu_comparison_valid": false,
+          "comparison_invalid_reason": "Concurrent GPU load during measurement; no clean performance ratio."
+        }
+      ]
+    },
+    {
+      "node": "r1_fusion0_block",
+      "frames": 227,
+      "windows": 39,
+      "gpu_compute_only_sum_recording_medians_ms": 2.8885669307783246,
+      "gpu_with_h2d_d2h_sum_recording_medians_ms": 3.4864669432863593,
+      "max_abs_error_vs_fp32_golden": 2.1457672119140625e-06,
+      "fpga_estimates": [
+        {
+          "candidate": "r1_block_p2_plus_temporal_norm",
+          "cycles_per_six_frame_window_hls": 1287526,
+          "cycles_per_six_frame_window_rtl": 1295888,
+          "hls_cycle_estimate_ms_200mhz": 251.06757,
+          "rtl_cycle_extrapolation_ms_200mhz": 252.69816,
+          "fpga_resources": null,
+          "gpu_compute_over_fpga_hls_estimate": null,
+          "gpu_with_io_over_fpga_hls_estimate": null,
+          "caveat": "Independent module/window cycle extrapolation; excludes integration, control, DDR contention and board timing.",
+          "gpu_comparison_valid": false,
+          "comparison_invalid_reason": "Concurrent GPU load during measurement; no clean performance ratio."
+        }
+      ]
+    },
+    {
+      "node": "maba",
+      "frames": 227,
+      "windows": 39,
+      "gpu_compute_only_sum_recording_medians_ms": 6.3892597099766135,
+      "gpu_with_h2d_d2h_sum_recording_medians_ms": 6.893615587614477,
+      "max_abs_error_vs_fp32_golden": 9.5367431640625e-07,
+      "fpga_estimates": [
+        {
+          "candidate": "maba_zu7ev_l2",
+          "cycles_per_six_frame_window_hls": 535108,
+          "cycles_per_six_frame_window_rtl": null,
+          "hls_cycle_estimate_ms_200mhz": 104.34606,
+          "rtl_cycle_extrapolation_ms_200mhz": null,
+          "fpga_resources": {
+            "lut": 75135,
+            "ff": 42937,
+            "dsp": 116,
+            "bram18k": 43
+          },
+          "gpu_compute_over_fpga_hls_estimate": null,
+          "gpu_with_io_over_fpga_hls_estimate": null,
+          "caveat": "Independent module/window cycle extrapolation; excludes integration, control, DDR contention and board timing.",
+          "gpu_comparison_valid": false,
+          "comparison_invalid_reason": "Concurrent GPU load during measurement; no clean performance ratio."
+        },
+        {
+          "candidate": "maba_zu7ev_l4",
+          "cycles_per_six_frame_window_hls": 466408,
+          "cycles_per_six_frame_window_rtl": null,
+          "hls_cycle_estimate_ms_200mhz": 90.94956,
+          "rtl_cycle_extrapolation_ms_200mhz": null,
+          "fpga_resources": {
+            "lut": 97372,
+            "ff": 53179,
+            "dsp": 230,
+            "bram18k": 43
+          },
+          "gpu_compute_over_fpga_hls_estimate": null,
+          "gpu_with_io_over_fpga_hls_estimate": null,
+          "caveat": "Independent module/window cycle extrapolation; excludes integration, control, DDR contention and board timing.",
+          "gpu_comparison_valid": false,
+          "comparison_invalid_reason": "Concurrent GPU load during measurement; no clean performance ratio."
+        }
+      ]
+    }
+  ],
+  "gpu_contention_signal": {
+    "possible": true,
+    "utilization_before_pct": 0,
+    "utilization_after_pct": 41,
+    "reason": "GPU utilization rose by at least 20 percentage points during measurement."
+  },
+  "fpga_candidate_resources": {
+    "convico_unoptimized": {
+      "lut": 81403,
+      "ff": 33763,
+      "dsp": 86,
+      "bram18k": 84
+    },
+    "convico_cached_p1": {
+      "lut": 80124,
+      "ff": 31670,
+      "dsp": 82,
+      "bram18k": 89
+    },
+    "convico_cached_p2": {
+      "lut": 98826,
+      "ff": 45626,
+      "dsp": 96,
+      "bram18k": 114
+    },
+    "temporal_norm_unfolded": {
+      "lut": 124082,
+      "ff": 43177,
+      "dsp": 151,
+      "bram18k": 198
+    },
+    "temporal_norm_folded": {
+      "lut": 25439,
+      "ff": 11243,
+      "dsp": 34,
+      "bram18k": 133
+    },
+    "maba_zu7ev_l2": {
+      "lut": 75135,
+      "ff": 42937,
+      "dsp": 116,
+      "bram18k": 43
+    },
+    "maba_zu7ev_l4": {
+      "lut": 97372,
+      "ff": 53179,
+      "dsp": 230,
+      "bram18k": 43
+    }
+  },
+  "gpu_comparison_note": "Concurrent training raised GPU utilization from 0% to 41%; retain timings only as diagnostic samples and exclude all GPU/FPGA speedup ratios.",
+  "power_measurement": {
+    "status": "not_measured",
+    "fpga_board_power_w": null,
+    "gpu_board_power_w": null,
+    "energy_per_inference_j": null,
+    "note": "No synchronized power telemetry was collected."
+  }
+}

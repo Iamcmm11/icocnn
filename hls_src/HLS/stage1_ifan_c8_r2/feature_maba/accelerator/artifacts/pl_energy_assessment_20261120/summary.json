@@ -1,0 +1,180 @@
+{
+  "schema": 2,
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "frames": 227,
+  "windows": 39,
+  "status": "synthesis_vectorless_sensitivity_only",
+  "nodes": {
+    "conv_original": {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/r1_convico_task1/reports/csynth.xml",
+      "sha256": "198a07efabcc7d50645483ce92dd4fc20679bde7aff8c34f7e7393c930eaccef",
+      "hls_worst_cycles_per_window": 1864720,
+      "target_clock_period_ns": 5.0,
+      "windows": 39,
+      "hypothetical_227_frame_time_s": 0.3636204,
+      "resources": {
+        "LUT": 81403,
+        "FF": 33763,
+        "DSP": 86,
+        "BRAM_18K": 84
+      }
+    },
+    "conv_cached_p1": {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_pingpong_bram_synth_20261118/reports/conv_cache_p1_csynth.xml",
+      "sha256": "b79fbaaabf22446eb3782e2f8e12262e0c53e329beb04c3ab91b53ca65713673",
+      "hls_worst_cycles_per_window": 812193,
+      "target_clock_period_ns": 5.0,
+      "windows": 39,
+      "hypothetical_227_frame_time_s": 0.15837763500000002,
+      "resources": {
+        "LUT": 80124,
+        "FF": 31670,
+        "DSP": 82,
+        "BRAM_18K": 89
+      }
+    },
+    "conv_cached_p2": {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_pingpong_bram_synth_20261119/reports/conv_cache_p2_csynth.xml",
+      "sha256": "14b4f5bd22a7e1a7a479cbbff40eae85b2f5f9f2f23fac1797a831e9063ddb3b",
+      "hls_worst_cycles_per_window": 464457,
+      "target_clock_period_ns": 5.0,
+      "windows": 39,
+      "hypothetical_227_frame_time_s": 0.090569115,
+      "resources": {
+        "LUT": 98826,
+        "FF": 45626,
+        "DSP": 96,
+        "BRAM_18K": 114
+      }
+    },
+    "temporal_unfolded": {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/r1_temporal_norm_task1/reports/csynth.xml",
+      "sha256": "cb85d2603e041224401970af846b0dce7dc01de1456e0eae4e340b79a3931324",
+      "hls_worst_cycles_per_window": 458201,
+      "target_clock_period_ns": 5.0,
+      "windows": 39,
+      "hypothetical_227_frame_time_s": 0.089349195,
+      "resources": {
+        "LUT": 124082,
+        "FF": 43177,
+        "DSP": 151,
+        "BRAM_18K": 198
+      }
+    },
+    "temporal_folded": {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/r1_temporal_norm_task1/folded_afterfix_20261120/csynth.xml",
+      "sha256": "77b2a0471c64ab7e85ee01ff83f8001592947b8b1569655de2a9f4f81a2dbe2c",
+      "hls_worst_cycles_per_window": 859549,
+      "target_clock_period_ns": 5.0,
+      "windows": 39,
+      "hypothetical_227_frame_time_s": 0.167612055,
+      "resources": {
+        "LUT": 25496,
+        "FF": 11209,
+        "DSP": 34,
+        "BRAM_18K": 133
+      }
+    },
+    "maba_l2": {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/zynq_maba_candidate_synth/zu7ev_ffvc1156_2e_l2/csynth.xml",
+      "sha256": "eacf84c6bc62c6b5a415598bd9a2c1581a06736637f986f957333b5bb1f3a06e",
+      "hls_worst_cycles_per_window": 535108,
+      "target_clock_period_ns": 5.0,
+      "windows": 39,
+      "hypothetical_227_frame_time_s": 0.10434606,
+      "resources": {
+        "LUT": 75131,
+        "FF": 42937,
+        "DSP": 116,
+        "BRAM_18K": 43
+      }
+    },
+    "maba_l4": {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/zynq_maba_candidate_synth/zu7ev_ffvc1156_2e_l4/csynth.xml",
+      "sha256": "92a5af4b48f331f0b2bf4234f56da634e711bea8026bd8c9c4f1f801eb94d0ba",
+      "hls_worst_cycles_per_window": 466408,
+      "target_clock_period_ns": 5.0,
+      "windows": 39,
+      "hypothetical_227_frame_time_s": 0.09094956,
+      "resources": {
+        "LUT": 97372,
+        "FF": 53179,
+        "DSP": 230,
+        "BRAM_18K": 43
+      }
+    }
+  },
+  "power_sensitivity": [
+    {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/power_toggle_6p25.rpt",
+      "sha256": "9197efc24aa8e8fee0d9f31dfcc5e360d3e8969dbff15a38f40cd1cf7ffc950a",
+      "total_on_chip_w": 3.675,
+      "dynamic_w": 3.066,
+      "device_static_w": 0.61,
+      "io_w": 0.293,
+      "confidence": "Medium",
+      "ambient_c": 25.0,
+      "airflow_lfm": 250.0,
+      "implementation_confidence": "Low",
+      "input_toggle_percent": 6.25
+    },
+    {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/power_toggle_12p5.rpt",
+      "sha256": "4e2f4c757367456a2c2b7a0ddafb65337af58d53b48b7aa43d6cf36e18921223",
+      "total_on_chip_w": 3.688,
+      "dynamic_w": 3.078,
+      "device_static_w": 0.61,
+      "io_w": 0.298,
+      "confidence": "Medium",
+      "ambient_c": 25.0,
+      "airflow_lfm": 250.0,
+      "implementation_confidence": "Low",
+      "input_toggle_percent": 12.5
+    },
+    {
+      "source": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/power_toggle_25p0.rpt",
+      "sha256": "55cb42ea59a460c1cf5b04ed09b39dd2548fae4ebe243d71677e45319641293f",
+      "total_on_chip_w": 3.712,
+      "dynamic_w": 3.102,
+      "device_static_w": 0.61,
+      "io_w": 0.308,
+      "confidence": "Medium",
+      "ambient_c": 25.0,
+      "airflow_lfm": 250.0,
+      "implementation_confidence": "Low",
+      "input_toggle_percent": 25.0
+    }
+  ],
+  "integrated_hierarchy_identity": {
+    "directory": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120",
+    "resources_report": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/utilization.rpt",
+    "resources_report_sha256": "50d0e9b2c4eb4b9427674349cc499d11dac97509d1e999307e6e8c6c2689079e",
+    "dcp": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/integrated_synth.dcp",
+    "dcp_sha256": "bae2782174f5f386e569d65b7535dd9f21db08e6941a989d123d51075dfd4f66",
+    "power_assumptions": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/assumptions.txt"
+  },
+  "cycle_model_temporal_source": "corrected O1, source SHA256 recorded with folded_afterfix_20261120",
+  "power_hierarchy_temporal_source": "corrected O1 P2 hierarchy; resources and power from same synthesis snapshot",
+  "standalone_cycle_sum": {
+    "cycles": 276371082,
+    "hypothetical_time_s_at_200mhz": 1.38185541,
+    "phase_fraction": {
+      "5x ConvIco P2": 0.32770836349658317,
+      "5x Temporal/LN folded": 0.6064746491820009,
+      "MABA L4": 0.06581698732141592
+    }
+  },
+  "gpu_gtx1650_measurement": null,
+  "fpga_board_measurement": null,
+  "gpu_speedup": null,
+  "energy_efficiency_ratio": null,
+  "limitations": [
+    "5 ns is a target; hold closure and routed clock absent",
+    "Standalone-IP cycle sum is not integrated transaction latency",
+    "Power uses vectorless input activity, no workload SAIF, no duty-cycle schedule",
+    "External wrapper IO exceeds device capacity; no deployable pinout",
+    "Power excludes running PS, external DDR, regulators and host",
+    "Input toggle sweep is not a conservative range or a statistical confidence interval",
+    "Clock trees are not inserted; synthesized clock power is not a board-clock estimate"
+  ]
+}

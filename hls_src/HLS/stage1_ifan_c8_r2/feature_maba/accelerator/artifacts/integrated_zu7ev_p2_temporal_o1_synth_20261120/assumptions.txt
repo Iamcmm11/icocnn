@@ -1,0 +1,8 @@
+tool=2024.2
+checkpoint=/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/integrated_synth.dcp
+part=xczu7ev-ffvc1156-2-e
+stage=synthesis; placement/routing and timing closure absent
+boundary=standalone PL wrapper including exported IO; excludes PS, DDR and board regulators
+activity=vectorless propagation; NOT a workload SAIF trace
+input_static_probability=0.5; reset held inactive; tool default thermal/voltage assumptions
+clock_period_ns=5.000

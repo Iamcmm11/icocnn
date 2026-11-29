@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="780" viewBox="0 0 1280 780" role="img" aria-labelledby="title desc">
+  <title id="title">IFAN-Edge ZU7EV PL feature-buffer candidate</title>
+  <desc id="desc">PS and DDR external ports connect to an on-chip feature scratch buffer and sequential R1 and MABA hardware. This is a synthesis candidate, not a board-closed design.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#31465f"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#147d92"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#c66a1a"/>
+    </marker>
+    <style>
+      .title { font: 700 23px sans-serif; fill: #172b43; }
+      .subtitle { font: 14px sans-serif; fill: #52657b; }
+      .box { fill: #f8fbff; stroke: #506a86; stroke-width: 2; rx: 12; }
+      .plbox { fill: #f4f8fc; stroke: #8094aa; stroke-width: 2; rx: 18; }
+      .mem { fill: #dff3f4; stroke: #147d92; stroke-width: 2.5; rx: 12; }
+      .compute { fill: #e8eefb; stroke: #516eb0; stroke-width: 2; rx: 12; }
+      .ctrl { fill: #fff2df; stroke: #c66a1a; stroke-width: 2; rx: 12; }
+      .label { font: 700 16px sans-serif; fill: #172b43; }
+      .small { font: 13px sans-serif; fill: #40566e; }
+      .tiny { font: 12px sans-serif; fill: #52657b; }
+      .line { fill: none; stroke: #31465f; stroke-width: 2.4; marker-end: url(#arrow); }
+      .feature { fill: none; stroke: #147d92; stroke-width: 3; marker-end: url(#arrowBlue); }
+      .control { fill: none; stroke: #c66a1a; stroke-width: 2; stroke-dasharray: 7 5; marker-end: url(#arrowOrange); }
+      .tag { fill: #fff7e8; stroke: #d59547; stroke-width: 1.5; rx: 8; }
+    </style>
+  </defs>
+
+  <text x="36" y="42" class="title">IFAN-Edge B0 · ZU7EV PL feature-buffer candidate</text>
+  <text x="36" y="68" class="subtitle">Sequential R1 ConvIco / Temporal-LN / MABA, with a 256 KiB AXI BRAM scratch aperture</text>
+
+  <rect x="446" y="91" width="388" height="86" class="box"/>
+  <text x="640" y="121" text-anchor="middle" class="label">PS runtime boundary (not integrated yet)</text>
+  <text x="640" y="146" text-anchor="middle" class="small">Load feature windows and parameters · issue descriptors · run post-MABA readout</text>
+  <text x="640" y="165" text-anchor="middle" class="tiny">GTX 1650 benchmark remains a separate host measurement</text>
+
+  <rect x="24" y="272" width="244" height="190" class="box"/>
+  <text x="146" y="305" text-anchor="middle" class="label">External PS DDR</text>
+  <text x="146" y="334" text-anchor="middle" class="small">PoolIco feature windows</text>
+  <text x="146" y="357" text-anchor="middle" class="small">block weights · reorder maps</text>
+  <text x="146" y="380" text-anchor="middle" class="small">Temporal/LN · MABA parameters</text>
+  <text x="146" y="418" text-anchor="middle" class="tiny">DDR shell / DMA not modeled in this BD</text>
+
+  <rect x="302" y="196" width="950" height="548" class="plbox"/>
+  <text x="326" y="226" class="label">PL hierarchy · xczu7ev-ffvc1156-2-e · 5 ns synthesis</text>
+
+  <rect x="346" y="256" width="292" height="115" class="mem"/>
+  <text x="492" y="286" text-anchor="middle" class="label">Feature scratch</text>
+  <text x="492" y="310" text-anchor="middle" class="small">AXI BRAM Controller + 256 KiB BRAM</text>
+  <text x="492" y="334" text-anchor="middle" class="small">Slot A: 0 · Slot B: 64 KiB · spare: 128 KiB</text>
+  <text x="492" y="354" text-anchor="middle" class="tiny">46,080 bytes per six-frame FP32 feature window</text>
+
+  <rect x="711" y="256" width="476" height="115" class="compute"/>
+  <text x="949" y="286" text-anchor="middle" class="label">Shared R1 ConvIco engine · P2 candidate</text>
+  <text x="949" y="310" text-anchor="middle" class="small">One engine, five parameter sets scheduled sequentially</text>
+  <text x="949" y="334" text-anchor="middle" class="small">OC parallelism 2 · direct seven-neighbor geometry</text>
+  <text x="949" y="354" text-anchor="middle" class="tiny">P2 alone: 467,660 RTL cycles/window, fusion0 two-window RTL pass</text>
+
+  <rect x="711" y="412" width="476" height="103" class="compute"/>
+  <text x="949" y="442" text-anchor="middle" class="label">Folded causal Temporal + LayerNorm</text>
+  <text x="949" y="466" text-anchor="middle" class="small">One folded MAC engine · five independent temporal histories</text>
+  <text x="949" y="491" text-anchor="middle" class="tiny">Conv / Temporal / LN are separate HLS IP transactions</text>
+
+  <rect x="711" y="558" width="476" height="103" class="compute"/>
+  <text x="949" y="588" text-anchor="middle" class="label">MABA · four position lanes</text>
+  <text x="949" y="612" text-anchor="middle" class="small">Per-position gated state and convolution history retained</text>
+  <text x="949" y="637" text-anchor="middle" class="tiny">Output features return to DDR for PS readout</text>
+
+  <rect x="344" y="572" width="294" height="130" class="ctrl"/>
+  <text x="491" y="600" text-anchor="middle" class="label">AXI command/control</text>
+  <text x="491" y="624" text-anchor="middle" class="small">PS-fed AXIS FIFO → AXI sequencer</text>
+  <text x="491" y="648" text-anchor="middle" class="small">AXI-Lite config / start / status poll</text>
+  <text x="491" y="678" text-anchor="middle" class="tiny">Descriptor runtime is still to be implemented</text>
+
+  <rect x="24" y="526" width="244" height="100" class="box"/>
+  <text x="146" y="557" text-anchor="middle" class="label">DDR SmartConnect</text>
+  <text x="146" y="581" text-anchor="middle" class="small">Parameters in · MABA features out</text>
+  <text x="146" y="605" text-anchor="middle" class="tiny">Multiple masters grouped into two AXI banks</text>
+
+  <path d="M510 177 L510 205 L492 205 L492 252" class="feature"/>
+  <text x="522" y="205" class="tiny">S_AXI_FEATURE host load</text>
+  <path d="M268 330 L342 330" class="feature"/>
+  <text x="277" y="316" class="tiny">window input</text>
+
+  <path d="M638 297 L707 297" class="feature"/>
+  <text x="645" y="282" class="tiny">read A</text>
+  <path d="M711 341 L642 341" class="feature"/>
+  <text x="651" y="363" class="tiny">write B</text>
+  <path d="M638 352 C674 390 676 430 707 451" class="feature"/>
+  <text x="642" y="415" class="tiny">Temporal reads B</text>
+  <path d="M711 477 C674 493 670 525 638 535" class="feature"/>
+  <text x="641" y="515" class="tiny">write A</text>
+  <path d="M638 552 C672 570 676 606 707 610" class="feature"/>
+  <text x="642" y="586" class="tiny">MABA reads A</text>
+
+  <path d="M268 370 C430 392 550 330 707 330" class="line"/>
+  <text x="370" y="385" class="tiny">DDR weights / reorder map</text>
+  <path d="M268 565 L302 565" class="line"/>
+  <path d="M446 140 L286 140 L286 650 L340 650" class="control"/>
+  <text x="291" y="638" class="tiny">PS AXIS commands</text>
+  <path d="M638 615 C663 615 677 615 707 615" class="control"/>
+  <path d="M638 631 C680 675 680 335 707 335" class="control"/>
+  <path d="M638 647 C674 648 680 465 707 465" class="control"/>
+  <path d="M949 663 L949 696 L268 696 L268 604" class="line"/>
+  <text x="782" y="720" text-anchor="middle" class="tiny">MABA output AXI returns to DDR; PS performs readout</text>
+
+  <rect x="856" y="686" width="330" height="38" class="tag"/>
+  <text x="1021" y="711" text-anchor="middle" class="small">Synthesis candidate · place/route and multi-IP RTL co-sim pending</text>
+
+  <line x1="35" y1="670" x2="78" y2="670" class="feature"/>
+  <text x="88" y="675" class="tiny">On-chip feature traffic</text>
+  <line x1="35" y1="704" x2="78" y2="704" class="control"/>
+  <text x="88" y="709" class="tiny">Control commands</text>
+</svg>

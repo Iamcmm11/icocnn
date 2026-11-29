@@ -1,0 +1,13 @@
+Run from /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2:
+source /mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/settings64.sh
+vivado -mode batch -source r1_block/report_pl_power.tcl -tclargs /mnt/disk2/cmm/IFAN_Edge_outputs/pl_accel_tG5DnS/bram_p2/integrated_synth.dcp /mnt/disk2/cmm/IFAN_Edge_outputs/pl_power_sensitivity_20261120
+python feature_maba/accelerator/analyze_pl_energy.py --power-dir feature_maba/accelerator/artifacts/pl_energy_assessment_20261120/reports --output-dir feature_maba/accelerator/artifacts/pl_energy_assessment_20261120
+
+On a real GTX1650 host with the same frozen checkpoint and fixture data:
+python feature_maba/accelerator/benchmark_gpu_energy.py --require-gtx1650 --nodes convico temporal_norm maba --boundary h2d_d2h --warmup 10 --repeats 30 --duration-s 10 --idle-s 2 --output /path/to/results/gtx1650_nodes_energy_with_io.json
+Repeat with --boundary device for resident-data measurements; --nodes r1_block pl for wider PL boundaries.
+Sensor N/A must remain not_supported. Neither TDP nor RTX6000 substitutes for GTX1650 measurements.
+
+Numerical accounting validation (standard Python, no GPU):
+cd feature_maba/accelerator
+python -m unittest -v test_energy_accounting.py

@@ -1,0 +1,473 @@
+{
+  "date": "2026-11-28",
+  "part": "xczu7ev-ffvc1156-2-e",
+  "clock_target_ns": 5,
+  "tool": "Vitis HLS 2024.2",
+  "scope": "PL internal ablations; no integrated RTL, PS or board measurement",
+  "external_run_root": "/mnt/disk2/cmm/IFAN_Edge_outputs/thesis_supplement_20261128",
+  "experiments": {
+    "conv_indexed": {
+      "status": "passed",
+      "scope": "ConvIco five-block four-window CSim and single-IP HLS synthesis; index ablation",
+      "LUT": 81606,
+      "FF": 33777,
+      "DSP": 86,
+      "BRAM18K": 84,
+      "HLS_cycles": 4864528,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "96546a9d54290433c888b720a3db69a2b0a557908212675dc3c1c125423a45dd",
+      "loop_constraints_satisfied": false,
+      "functional_max_abs": 0.000274226,
+      "raw_log_sha256": {
+        "conv_indexed.console.log": "8ff6c79275f280e24b056cc53ae689b4562807b15508c2cc5063c7068e10c5de"
+      }
+    },
+    "conv_geometry": {
+      "status": "passed",
+      "scope": "ConvIco five-block four-window CSim and single-IP HLS synthesis; index ablation",
+      "LUT": 81403,
+      "FF": 33763,
+      "DSP": 86,
+      "BRAM18K": 84,
+      "HLS_cycles": 1864720,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "9a9983529b9d1c3cf0c0a54a875511aa13302bc481a91740ddaf640937ce04d1",
+      "loop_constraints_satisfied": true,
+      "functional_max_abs": 0.000274226,
+      "raw_log_sha256": {
+        "conv_geometry.console.log": "ed20ac41550ab792ac9264df26e760e413f316ffeb3e40c1ee95db0ae6086a3e"
+      }
+    },
+    "conv_cached_p1": {
+      "status": "passed",
+      "scope": "ConvIco five-block four-window CSim and single-IP HLS synthesis; index ablation",
+      "LUT": 80124,
+      "FF": 31670,
+      "DSP": 82,
+      "BRAM18K": 89,
+      "HLS_cycles": 812193,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "67cb8c68b50e59642389c65cf7536868de8f24791f91311b32d0dca1545b42e2",
+      "loop_constraints_satisfied": true,
+      "functional_max_abs": 0.000274226,
+      "raw_log_sha256": {
+        "conv_cached_p1.console.log": "8b62d95efc0d9e3b46a485649220b28523a7c5db04df99e00f94c2ce232dddd5"
+      }
+    },
+    "conv_cached_p2": {
+      "status": "passed",
+      "scope": "ConvIco five-block four-window CSim and single-IP HLS synthesis; index ablation",
+      "LUT": 98826,
+      "FF": 45626,
+      "DSP": 96,
+      "BRAM18K": 114,
+      "HLS_cycles": 464457,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "b237e9f8db3fb213a987faceb23046a0206ad95d0665fc4c7daabe6d15e2c200",
+      "loop_constraints_satisfied": true,
+      "functional_max_abs": 0.000274226,
+      "raw_log_sha256": {
+        "conv_cached_p2.console.log": "2668a90acfc7f62e1a7c179fce0427ab44bc87ce5fad9984ec7114efe3279b81"
+      }
+    },
+    "maba_fp32": {
+      "status": "passed",
+      "scope": "MABA four-scene CSim and single-IP HLS synthesis; fixed arithmetic, residency ablation",
+      "LUT": 102514,
+      "FF": 54129,
+      "DSP": 230,
+      "BRAM18K": 65,
+      "HLS_cycles": 481674,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "9dd9780becb0f352c0b311247fec283031a3873f67c9a89cff21c2319f5bc2e2",
+      "loop_constraints_satisfied": true,
+      "functional_max_abs": 0.00117707253,
+      "raw_log_sha256": {
+        "maba_fp32.console.log": "27613ad3c722bb51f8fbeb66b22cb5021f759dbc690fd039304bf9327a3a3a3a"
+      }
+    },
+    "maba_fixed": {
+      "status": "passed",
+      "scope": "MABA four-scene CSim and single-IP HLS synthesis; fixed arithmetic, residency ablation",
+      "LUT": 97372,
+      "FF": 53179,
+      "DSP": 230,
+      "BRAM18K": 43,
+      "HLS_cycles": 466408,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "0b9f964bb033bb61016440ba4e636a1c5d98e1d10a53569925989407fd77db82",
+      "loop_constraints_satisfied": true,
+      "functional_max_abs": 0.00117707253,
+      "raw_log_sha256": {
+        "maba_fixed.console.log": "3cda6a485576862cb322cef21aeef5264ece2f767688bef2f38eb042d430faea"
+      }
+    },
+    "temporal_o2_rtl": {
+      "status": "passed",
+      "scope": "single-IP two-window RTL co-simulation",
+      "LUT": 28667,
+      "FF": 12010,
+      "DSP": 37,
+      "BRAM18K": 134,
+      "HLS_cycles": 592669,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "da9ccfad6da20a7ed48705b7fa509da08482ae3d62b1fb462fd07cef89ae1ade",
+      "loop_constraints_satisfied": true,
+      "functional_max_abs": 0.000100136,
+      "raw_log_sha256": {
+        "temporal_o2_rtl.console.log": "cb8367d3bccec1556d929ed20c680b0282468cdc07b8b15617590d02bfcee0a0"
+      },
+      "RTL_latency_min_avg_max": [
+        612382,
+        616265,
+        620148
+      ]
+    },
+    "maba_controls_exact": {
+      "status": "passed",
+      "scope": "native HLS-type MABA storage/control equivalence",
+      "raw_log_sha256": {}
+    },
+    "cached_chain_o1_parallel": {
+      "status": "passed",
+      "scope": "HLS CSim",
+      "functional_max_abs": 0.00263205,
+      "raw_log_sha256": {
+        "cached_chain.console.log": "52e5c9917f86b84410bd37f06a6fde3ac73ebefaf39525de083aae0388420563",
+        "recording_2.csim.log": "6a10a7085505e72aaf45f6cfff079dcd9cdaa809f349c567ac37d54f4e1435ac",
+        "recording_1.csim.log": "ffb4c6dd9554b6f38eca482e9e966e8488973e26d6f9b8b6bdb826ade3e36adc"
+      },
+      "doa": {
+        "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+        "frames": 227,
+        "windows": 39,
+        "recordings": [
+          "task1_recording1",
+          "task3_recording1",
+          "task5_recording1"
+        ],
+        "maba_feature_finite": true,
+        "maba_feature_error_by_recording": [
+          {
+            "recording": "task1_recording1",
+            "frames": 22,
+            "max_abs": 0.001881718635559082,
+            "rmse": 0.00032505837014669474
+          },
+          {
+            "recording": "task3_recording1",
+            "frames": 103,
+            "max_abs": 0.002632051706314087,
+            "rmse": 0.00036900427733432194
+          },
+          {
+            "recording": "task5_recording1",
+            "frames": 102,
+            "max_abs": 0.0023550987243652344,
+            "rmse": 0.00037797028851798054
+          }
+        ],
+        "max_abs_coord": 0.00010243058204650879,
+        "coord_rmse": 2.026683525999536e-05,
+        "max_angle_deg": 0.03166736073615794,
+        "undefined_direction_frames": 0
+      },
+      "cache_comparison": [
+        {
+          "file": "task1_recording1_window0.bin",
+          "sha256": "387ca87f5d2de24059525aeb14c1397ddc0ff8256ec329a177575091f55f1128",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task1_recording1_window1.bin",
+          "sha256": "c371ba5d6fa829958fca00baeb24ab0b30319ea66841f4e7256ef5da7840fff9",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task1_recording1_window2.bin",
+          "sha256": "9257c2af96e0330f9d1e3821a7efea33c8704f7cdbdc27326e2d23f95f1a8feb",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task1_recording1_window3.bin",
+          "sha256": "d335941eddb45e23c8d9f618dfaa56d891e53daea54bdc6526ea79e178ed5d20",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window0.bin",
+          "sha256": "707d120bd7e2fb93127ace74a5c877a44de0254f3aec0ea3d2c4d8ad87b3a33c",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window1.bin",
+          "sha256": "c326e08de99a01cb9978f8803a319382e79946cfea0bd4b718827fd6bcd1b94d",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window10.bin",
+          "sha256": "475455196b8abef94a873d02e94db825f227cdfb30ba04719c692cc1a2d76782",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window11.bin",
+          "sha256": "5c9e6492caf762ce490477abf78f26d5f93eb662827d528a5ac84edb14954325",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window12.bin",
+          "sha256": "722a3fdbb253dcaf81c1c952a2cc8da690da678da06e4589b64a0111539feb03",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window13.bin",
+          "sha256": "f66dc8205e667bf3e54e6947dbe065a05ac5f346b75f7717f37e5027b8f7bc3f",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window14.bin",
+          "sha256": "5f50b292a9374e2332141054e32879b89c862cdfe08fa8a7c2bf80ee2693851c",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window15.bin",
+          "sha256": "bbe556813040c639f305624d6d4f423574b47e1f08e6cc7f051892819c70b45f",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window16.bin",
+          "sha256": "1c99f1170aeb6bf828d8fb2453a2bfb5128ab6cb438718c3bdffdd32e9862e71",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window17.bin",
+          "sha256": "8bd9b21aec86ee27d9ba80005dfbfee7678e9aedfa30c18f887f8418d167262d",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window2.bin",
+          "sha256": "46fdb062ff8a120a53f14409861f74a8553814ad7a326f06bca1749250742e1b",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window3.bin",
+          "sha256": "c0ce2e414f60e9284261241eb89669b178c2af387d75b3534e8d201b4b701447",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window4.bin",
+          "sha256": "aa70fbbae7ddf8b47a3944eeebb7f076920f7132e288f492ed0fc275147af4a6",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window5.bin",
+          "sha256": "1e854ec8899d9f4d67fb40ffc1f35fba2e215b3d2e0840c975793c8b2e9e53b4",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window6.bin",
+          "sha256": "e62a215e5ac15495739811e2aabcbcee60d0fa3c5eff2540b582b40de6d576ce",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window7.bin",
+          "sha256": "57d0aa5de5b2de3c5c39315f8a30bcc8e33936cfeed840cd30c2c9cb792cd500",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window8.bin",
+          "sha256": "2cf7887d66920ce4d0dbef4d7914afce17eaf0e83da2c8f137ce9b19166ba5ad",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task3_recording1_window9.bin",
+          "sha256": "166974811239b9a6cc43fb04d67d1a0c70c1f1e458c6436d87303e2662549774",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window0.bin",
+          "sha256": "25f7af671d1518bd462533120acf4fefb23e45b40355f54c5680f21a8b59eb26",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window1.bin",
+          "sha256": "e1c1974d7a73c9323cc60e41c126452d99d9099e849d0b0fd13b47f900bc5361",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window10.bin",
+          "sha256": "8b80cadf5113ccb606ac3fc3255e700d3d4604b77de8164f5cdc7622fc6ce382",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window11.bin",
+          "sha256": "76071125596a4fc6636d4d570213a88d91752648a2737df9420e6cec518a7c2b",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window12.bin",
+          "sha256": "31b7a8f75ac2ad2d5bd077b2480a65312b8f2d51808d8a4e3875d7bdf592feb0",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window13.bin",
+          "sha256": "1f941672083a93cee8302915f37ea526539cee0fdc4915428909aa573a4831ba",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window14.bin",
+          "sha256": "a0dd4736ef2f30a31b43f28b1ff6eb9ac12ac5996cbe494ea519db24b41a9cb9",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window15.bin",
+          "sha256": "0fc56502d6ccdeaae951b74a5c9491a35505f79103b4a636352b405c3ee3b565",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window16.bin",
+          "sha256": "3236819db209a14909e1c3bad8193ffa1d5b1526648851c3ea135b3fd9b24c61",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window2.bin",
+          "sha256": "5cfdb7a9b0db8bdd4df289e55a367836144ae86b0fc7dd02eb981b4879aeef4f",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window3.bin",
+          "sha256": "017e63a064a2c438788edfb54a57beda1bc568366b9934d921f0a2c7104ad850",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window4.bin",
+          "sha256": "277cecdf4b0625f2a5584b1dd7fb2e428bc1ca9a28cb3f063b7bb2ae4395f12c",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window5.bin",
+          "sha256": "6833f444e15f584e996368ee3ae82db6efcb38cd6706cb21aa596ca39d273027",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window6.bin",
+          "sha256": "8d9379a1fd77ab660ce9d8aa823c59d42d38346ab8db59120b5252cc6aea36a7",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window7.bin",
+          "sha256": "21de2b8d436113b61190df2a1ba9ed82ce2ce7449d8663e90d1ff27f16b99391",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window8.bin",
+          "sha256": "ed3098e0a4d27bba0caf5a06e982a1100b157b33c07561069d2e1afdd282e7b5",
+          "identical_to_uncached": true
+        },
+        {
+          "file": "task5_recording1_window9.bin",
+          "sha256": "aacaaff865b4d420ce2b8b70b75fc85a61121e12ecbb5f66e84cdb952b0d9c51",
+          "identical_to_uncached": true
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "baseline": "conv_indexed",
+      "candidate": "conv_geometry",
+      "files": 20,
+      "byte_identical": true,
+      "output_sha256": {
+        "fusion0_window0.bin": "92e4b42bda1130039bc82684128a12705d93321ad92c10fc19fb934e07bdf576",
+        "fusion1_window1.bin": "532f54689ecb2a08c77d2f36deef64add60a4b9aee0028b83a80dfb97790bc87",
+        "fusion2_window2.bin": "c074c705a6d4f0f06295f4044a4d7497da35533fbf2dd32d0ecd8b836dfc4235",
+        "fusion1_window0.bin": "d6053d24609b81a1dd1438b5e0a55ca56c61baf10664d78476ba950dce04c6cd",
+        "final_window1.bin": "611a79f0963656a5b1ae7675a2613d9879b70c0dcf1b4cd685dbb4e0cef5c7ee",
+        "fusion2_window0.bin": "15d56ed131a5413b547a4ea8756a76a4c74b043705d2d4f78ca7bb306a888493",
+        "fusion3_window0.bin": "0fbf6294ca6d4b6c795600c5a87d5921ff85de9213dd0bc152f0abcebb64761c",
+        "fusion3_window3.bin": "71d0245c75b6d1b12d75e8f063661ca9e5f20d3f3ef1fa6231e8b5289858092c",
+        "fusion2_window1.bin": "4bee438f6e582b76dfbf2a58b2ca659c119796cc023a83708f21aeb44f14e0e0",
+        "fusion0_window1.bin": "5dfa9d791a1fefd21948b77206e30a36c1f3d5658bd91ded1e67a43122ab43e0",
+        "final_window3.bin": "3a39f9cda68288c12f4e1f2d6fca62579b1288a1a3d087175a3dc926ccecfa0a",
+        "final_window2.bin": "3fbcc16e78d895683a091a0bc272f426af230eccf02303aba3676f12a45dcaef",
+        "fusion0_window2.bin": "3fc267152922a6bc860c8ae8e585198ee50a89afe9ea1e74014e411443b88876",
+        "fusion1_window3.bin": "3b43fc3a9ee1ac2ed89ef4285131124753eab94ca3b95ad9330bfa3bf0863839",
+        "final_window0.bin": "e303d62307286104fb208f9cbf3651a9eece5e357bafca58b94ee332cac1f970",
+        "fusion2_window3.bin": "d82b555077042f9f642cfc14932e8bca68baf3dc4ed82a9d47393c3b2f26321e",
+        "fusion1_window2.bin": "b542bfbdc8422d7cd930701561b16f2dcde06d9583f819c8c66cfd187d9a6631",
+        "fusion0_window3.bin": "6272902fe79bdce8d9aece1667a7067cbe0a87cca4835744d1218513270d05d3",
+        "fusion3_window1.bin": "8843d9d855e562d892574db43927b28e5cddb40b977e4913fe6c4db8b6d1416e",
+        "fusion3_window2.bin": "f39f02db3d8080c05c701ae3cace676af2db33cfaf758c618496cca502bf9a0a"
+      }
+    },
+    {
+      "baseline": "conv_indexed",
+      "candidate": "conv_cached_p1",
+      "files": 20,
+      "byte_identical": true,
+      "output_sha256": {
+        "fusion0_window0.bin": "92e4b42bda1130039bc82684128a12705d93321ad92c10fc19fb934e07bdf576",
+        "fusion1_window1.bin": "532f54689ecb2a08c77d2f36deef64add60a4b9aee0028b83a80dfb97790bc87",
+        "fusion2_window2.bin": "c074c705a6d4f0f06295f4044a4d7497da35533fbf2dd32d0ecd8b836dfc4235",
+        "fusion1_window0.bin": "d6053d24609b81a1dd1438b5e0a55ca56c61baf10664d78476ba950dce04c6cd",
+        "final_window1.bin": "611a79f0963656a5b1ae7675a2613d9879b70c0dcf1b4cd685dbb4e0cef5c7ee",
+        "fusion2_window0.bin": "15d56ed131a5413b547a4ea8756a76a4c74b043705d2d4f78ca7bb306a888493",
+        "fusion3_window0.bin": "0fbf6294ca6d4b6c795600c5a87d5921ff85de9213dd0bc152f0abcebb64761c",
+        "fusion3_window3.bin": "71d0245c75b6d1b12d75e8f063661ca9e5f20d3f3ef1fa6231e8b5289858092c",
+        "fusion2_window1.bin": "4bee438f6e582b76dfbf2a58b2ca659c119796cc023a83708f21aeb44f14e0e0",
+        "fusion0_window1.bin": "5dfa9d791a1fefd21948b77206e30a36c1f3d5658bd91ded1e67a43122ab43e0",
+        "final_window3.bin": "3a39f9cda68288c12f4e1f2d6fca62579b1288a1a3d087175a3dc926ccecfa0a",
+        "final_window2.bin": "3fbcc16e78d895683a091a0bc272f426af230eccf02303aba3676f12a45dcaef",
+        "fusion0_window2.bin": "3fc267152922a6bc860c8ae8e585198ee50a89afe9ea1e74014e411443b88876",
+        "fusion1_window3.bin": "3b43fc3a9ee1ac2ed89ef4285131124753eab94ca3b95ad9330bfa3bf0863839",
+        "final_window0.bin": "e303d62307286104fb208f9cbf3651a9eece5e357bafca58b94ee332cac1f970",
+        "fusion2_window3.bin": "d82b555077042f9f642cfc14932e8bca68baf3dc4ed82a9d47393c3b2f26321e",
+        "fusion1_window2.bin": "b542bfbdc8422d7cd930701561b16f2dcde06d9583f819c8c66cfd187d9a6631",
+        "fusion0_window3.bin": "6272902fe79bdce8d9aece1667a7067cbe0a87cca4835744d1218513270d05d3",
+        "fusion3_window1.bin": "8843d9d855e562d892574db43927b28e5cddb40b977e4913fe6c4db8b6d1416e",
+        "fusion3_window2.bin": "f39f02db3d8080c05c701ae3cace676af2db33cfaf758c618496cca502bf9a0a"
+      }
+    },
+    {
+      "baseline": "conv_indexed",
+      "candidate": "conv_cached_p2",
+      "files": 20,
+      "byte_identical": true,
+      "output_sha256": {
+        "fusion0_window0.bin": "92e4b42bda1130039bc82684128a12705d93321ad92c10fc19fb934e07bdf576",
+        "fusion1_window1.bin": "532f54689ecb2a08c77d2f36deef64add60a4b9aee0028b83a80dfb97790bc87",
+        "fusion2_window2.bin": "c074c705a6d4f0f06295f4044a4d7497da35533fbf2dd32d0ecd8b836dfc4235",
+        "fusion1_window0.bin": "d6053d24609b81a1dd1438b5e0a55ca56c61baf10664d78476ba950dce04c6cd",
+        "final_window1.bin": "611a79f0963656a5b1ae7675a2613d9879b70c0dcf1b4cd685dbb4e0cef5c7ee",
+        "fusion2_window0.bin": "15d56ed131a5413b547a4ea8756a76a4c74b043705d2d4f78ca7bb306a888493",
+        "fusion3_window0.bin": "0fbf6294ca6d4b6c795600c5a87d5921ff85de9213dd0bc152f0abcebb64761c",
+        "fusion3_window3.bin": "71d0245c75b6d1b12d75e8f063661ca9e5f20d3f3ef1fa6231e8b5289858092c",
+        "fusion2_window1.bin": "4bee438f6e582b76dfbf2a58b2ca659c119796cc023a83708f21aeb44f14e0e0",
+        "fusion0_window1.bin": "5dfa9d791a1fefd21948b77206e30a36c1f3d5658bd91ded1e67a43122ab43e0",
+        "final_window3.bin": "3a39f9cda68288c12f4e1f2d6fca62579b1288a1a3d087175a3dc926ccecfa0a",
+        "final_window2.bin": "3fbcc16e78d895683a091a0bc272f426af230eccf02303aba3676f12a45dcaef",
+        "fusion0_window2.bin": "3fc267152922a6bc860c8ae8e585198ee50a89afe9ea1e74014e411443b88876",
+        "fusion1_window3.bin": "3b43fc3a9ee1ac2ed89ef4285131124753eab94ca3b95ad9330bfa3bf0863839",
+        "final_window0.bin": "e303d62307286104fb208f9cbf3651a9eece5e357bafca58b94ee332cac1f970",
+        "fusion2_window3.bin": "d82b555077042f9f642cfc14932e8bca68baf3dc4ed82a9d47393c3b2f26321e",
+        "fusion1_window2.bin": "b542bfbdc8422d7cd930701561b16f2dcde06d9583f819c8c66cfd187d9a6631",
+        "fusion0_window3.bin": "6272902fe79bdce8d9aece1667a7067cbe0a87cca4835744d1218513270d05d3",
+        "fusion3_window1.bin": "8843d9d855e562d892574db43927b28e5cddb40b977e4913fe6c4db8b6d1416e",
+        "fusion3_window2.bin": "f39f02db3d8080c05c701ae3cace676af2db33cfaf758c618496cca502bf9a0a"
+      }
+    },
+    {
+      "baseline": "maba_fp32",
+      "candidate": "maba_fixed",
+      "files": 4,
+      "byte_identical": true,
+      "output_sha256": {
+        "scene4.bin": "f5651cfbf6c169f84d206179cef520490ec7d33d71930ee1efd50bee75e7d3df",
+        "scene3.bin": "1eff0276db5896f517738b427d2946a4dbaa9237c0035dd1cad50a382b58ee34",
+        "scene1.bin": "eec4d945757a66644adaf82c6c764a8d746f0db5139b8212ac7deff5c332bbc3",
+        "scene2.bin": "e880879fe7e5120da6585b77e1083aedcb666a0c255bb1bac174708586dae488"
+      }
+    }
+  ],
+  "status": "complete"
+}

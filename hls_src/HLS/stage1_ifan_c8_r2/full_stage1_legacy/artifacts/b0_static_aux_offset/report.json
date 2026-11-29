@@ -1,0 +1,21 @@
+{
+  "checkpoint": "IFAN_Edge/outputs/fusion_diagnosis_20261102_190000/train/ifan_stage3_v14_maba_pre_phat_only_s42_20261102_190133/checkpoints/best_rmsae.pt",
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "feature_input": "IFAN_Edge/outputs/stage1_features/scene_1/dual_maps.npy",
+  "feature_input_sha256": "54e6d51fa25ce33788acca1fb894532172f3fe809ea616d7070e3f610c5e75f4",
+  "frames_checked": 12,
+  "offset_shape": [
+    8,
+    6,
+    5,
+    2,
+    4
+  ],
+  "offset_layout": "[Cout=8,R=6,charts=5,H=2,W=4]",
+  "auxiliary_temporal_spread_max": 0.0,
+  "fusion0_output_max_abs_after_fold": 0.0,
+  "final_logits_max_abs_after_fold": 0.0,
+  "final_logits_rmse_after_fold": 0.0,
+  "proof_scope": "frozen PHAT-only B0; zero LMS plane; exact FP32 PyTorch graph",
+  "interpretation": "The zero-input LMS branch is not zero: its complete contribution through PoolIco and the first affine ConvIco is a fixed spatial map. Add this map before fusion0 ReLU to remove the LMS frontend/attention branch without changing B0 outputs."
+}

@@ -1,0 +1,194 @@
+{
+  "tag": "v2_t16_p1_T6_f8",
+  "mode": "cosim",
+  "variant": 2,
+  "tile": 16,
+  "par": 1,
+  "fifo": 8,
+  "frames": 6,
+  "execution_state": "FINISHED",
+  "returncode": 0,
+  "seconds": 21880.916448116302,
+  "log": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/logs/v2_t16_p1_T6_f8_cosim.log",
+  "log_sha256": "39b6c7d447f4736e16e107cd4aa0724c7e24b008b3d49e96d86d4b9f68b7b896",
+  "source_sha256": {
+    "maba_top.cpp": "c392a1bf57e84289af07c8d14b9d78b5692cb0f6c190a91ef7e17af68cdf7a99",
+    "maba_top.hpp": "07e67c664ce9126762f198369b2e4272db50b826c87b756eadc440467cb7e0de",
+    "test_maba.cpp": "e335f7e390541082d009593c230b88f27ad599963fbdadc4f5c59e604098c0e2",
+    "run_hls.tcl": "b85a725a5f51fdc628f004351b8ad63f81f2d4825c4e270198fdc205cac7f891"
+  },
+  "data_manifest_sha256": "9c45c8e4e9eb86e4b956961a6e41b97360e7ea21bf2dfd27c7861e584ee608e9",
+  "cases": [
+    {
+      "name": "frozen_v14",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.927427803e-07,
+      "passed": true
+    },
+    {
+      "name": "zeros",
+      "max_abs": 4.768371582e-07,
+      "rmse": 1.364061729e-07,
+      "passed": true
+    },
+    {
+      "name": "frozen_repeat",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.927427803e-07,
+      "passed": true
+    },
+    {
+      "name": "last_position",
+      "max_abs": 4.768371582e-07,
+      "rmse": 1.363831208e-07,
+      "passed": true
+    },
+    {
+      "name": "zero_variance",
+      "max_abs": 1.192092896e-07,
+      "rmse": 4.629837983e-08,
+      "passed": true
+    },
+    {
+      "name": "gate_positive",
+      "max_abs": 7.152557373e-07,
+      "rmse": 1.275936977e-07,
+      "passed": true
+    },
+    {
+      "name": "gate_negative",
+      "max_abs": 1.430511475e-06,
+      "rmse": 1.92867342e-07,
+      "passed": true
+    },
+    {
+      "name": "scene2_000",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.74053954e-07,
+      "passed": true
+    },
+    {
+      "name": "scene3_000",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.719089973e-07,
+      "passed": true
+    },
+    {
+      "name": "scene4_000",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.745488406e-07,
+      "passed": true
+    },
+    {
+      "name": "frozen_v14",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.927427803e-07,
+      "passed": true
+    },
+    {
+      "name": "zeros",
+      "max_abs": 4.768371582e-07,
+      "rmse": 1.364061729e-07,
+      "passed": true
+    },
+    {
+      "name": "frozen_repeat",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.927427803e-07,
+      "passed": true
+    },
+    {
+      "name": "frozen_v14",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.927427803e-07,
+      "passed": true
+    },
+    {
+      "name": "zeros",
+      "max_abs": 4.768371582e-07,
+      "rmse": 1.364061729e-07,
+      "passed": true
+    },
+    {
+      "name": "frozen_repeat",
+      "max_abs": 9.536743164e-07,
+      "rmse": 1.927427803e-07,
+      "passed": true
+    }
+  ],
+  "synthesis": {
+    "report": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/_work/v2_t16_p1_T6_f8/sol1/syn/report/maba_top_csynth.xml",
+    "sha256": "a2b88c788fa19d89e3cd963b8f129c0c6f4906309fb0057450ed48e2b40ff2d4",
+    "clock_ns": "4.152",
+    "stages": [
+      {
+        "name": "readout_csynth",
+        "latency_max": "229153",
+        "interval_max": "229153"
+      },
+      {
+        "name": "scan_csynth",
+        "latency_max": "231745",
+        "interval_max": "231745"
+      },
+      {
+        "name": "project_conv_csynth",
+        "latency_max": "118561",
+        "interval_max": "118561"
+      },
+      {
+        "name": "streaming_csynth",
+        "latency_max": "232107",
+        "interval_max": "231746"
+      },
+      {
+        "name": "normalize_csynth",
+        "latency_max": "438",
+        "interval_max": "438"
+      },
+      {
+        "name": "load_csynth",
+        "latency_max": "885",
+        "interval_max": "885"
+      },
+      {
+        "name": "store_csynth",
+        "latency_max": "882",
+        "interval_max": "882"
+      },
+      {
+        "name": "csynth",
+        "latency_max": "3482582",
+        "interval_max": "3482583"
+      },
+      {
+        "name": "entry_proc_csynth",
+        "latency_max": "0",
+        "interval_max": "0"
+      }
+    ],
+    "latency_min": "3482507",
+    "latency_max": "3482582",
+    "interval_min": "3482508",
+    "interval_max": "3482583",
+    "resources": {
+      "DSP": "321",
+      "LUT": "44010",
+      "FF": "58376",
+      "BRAM_18K": "202",
+      "URAM": "0"
+    },
+    "available": {
+      "DSP": "2800",
+      "LUT": "303600",
+      "FF": "607200",
+      "BRAM_18K": "2060",
+      "URAM": "0"
+    }
+  },
+  "cosim": {
+    "report": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/_work/v2_t16_p1_T6_f8/sol1/sim/report/maba_top_cosim.rpt",
+    "sha256": "c32acb1cb83f33d3a5be450aec7737ec1ab3f830df463156d1b6b70a46b82a94",
+    "text": "Report time       : Sun Nov 15 08:28:31 PM CST 2026.\nSolution          : sol1.\nSimulation tool   : xsim.\n\n+----------+----------+-----------------------------------------------+-----------------------------------------------+----------------------+\n|          |          |             Latency(Clock Cycles)             |              Interval(Clock Cycles)           | Total Execution Time |\n+   RTL    +  Status  +-----------------------------------------------+-----------------------------------------------+    (Clock Cycles)    +\n|          |          |      min      |      avg      |      max      |      min      |      avg      |      max      |                      |\n+----------+----------+-----------------------------------------------+-----------------------------------------------+----------------------+\n|      VHDL|        NA|             NA|             NA|             NA|             NA|             NA|             NA|                    NA|\n|   Verilog|      Pass|        5312567|        5312578|        5312602|        5312567|        5312584|        5312602|              15937736|\n+----------+----------+-----------------------------------------------+-----------------------------------------------+----------------------+\n"
+  }
+}

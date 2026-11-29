@@ -1,0 +1,5 @@
+DCP SHA-256=bae2782174f5f386e569d65b7535dd9f21db08e6941a989d123d51075dfd4f66
+hierarchy report=/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/utilization.rpt
+vectorless external input toggle=6.25/12.5/25 percent; static probability=0.5
+synthesis-only; no workload SAIF, placement/routing, clock-tree or PS/DDR board shell
+power values are estimates, not measured power or inference energy

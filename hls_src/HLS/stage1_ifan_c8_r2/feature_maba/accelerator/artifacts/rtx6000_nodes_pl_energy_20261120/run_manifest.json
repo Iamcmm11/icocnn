@@ -1,0 +1,10 @@
+{
+  "source": "/mnt/disk2/cmm/IFAN_Edge_outputs/rtx6000_nodes_pl_energy_20261120.json",
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "scope": "three independent full-recording forwards; FP32; 227 frames; not six-frame GPU streaming",
+  "device": "Quadro RTX 6000",
+  "boundary": "h2d_d2h",
+  "timing_status": "30 synchronized repeated measurements; no other compute processes detected during telemetry",
+  "energy_status": "quality check failed; counter and sampled-power integral inconsistent",
+  "no_fpga_gpu_efficiency_ratio": true
+}

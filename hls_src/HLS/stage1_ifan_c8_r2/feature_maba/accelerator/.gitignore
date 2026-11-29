@@ -9,6 +9,7 @@ artifacts/reports/
 artifacts/comparisons/
 artifacts/*.json
 !artifacts/references.json
+!artifacts/gpu_nodes_rtx6000_20261119.json
 artifacts/*.csv
 artifacts/*.pdf
 artifacts/*.png
@@ -18,3 +19,23 @@ artifacts/*.dll
 *.log
 *.jou
 .Xil/
+
+# Keep curated reports/manifests, and leave generated implementation products
+# and bulk replay tensors in the external experiment archives.
+artifacts/**/*.dcp
+artifacts/**/*.zip
+artifacts/**/*.wdb
+artifacts/**/*.wcfg
+artifacts/**/*.vcd
+artifacts/**/*.saif
+artifacts/**/*.bin
+artifacts/**/*.npy
+artifacts/**/*.npz
+artifacts/**/*.o
+artifacts/**/*.bc
+artifacts/**/*.adb
+artifacts/**/source/
+artifacts/**/ip_repositories/
+artifacts/**/hdl/
+artifacts/**/outputs/
+artifacts/staged_b0/

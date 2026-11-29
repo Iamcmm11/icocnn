@@ -1,0 +1,15 @@
+{
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "frames": 22,
+  "windows_valid_frames": [
+    6,
+    6,
+    6,
+    4
+  ],
+  "maba_feature_finite": true,
+  "max_abs_coord": 0.0010940991342067719,
+  "coord_rmse": 0.0005017218939929617,
+  "max_angle_deg": 0.08321696492428692,
+  "undefined_direction_frames": 0
+}

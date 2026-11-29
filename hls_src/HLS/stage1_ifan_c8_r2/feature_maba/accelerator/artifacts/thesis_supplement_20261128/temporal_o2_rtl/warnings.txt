@@ -1,0 +1,58 @@
+WARNING: [HLS 200-2053] The vitis_hls executable is deprecated. Consider using vitis-run --mode hls --tcl
+WARNING: [HLS 214-167] The program may have out of bound array access on variable 'output' (source/r1_block/ifan_r1_temporal_norm_top.cpp:122:9)
+WARNING: [SYNCHK 200-23] source/r1_block/ifan_r1_temporal_norm_top.cpp:23: variable-indexed range selection may cause suboptimal QoR.
+WARNING: [SYN 201-103] Legalizing function name 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_' to 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s'.
+WARNING: [SYN 201-103] Legalizing function name 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_' to 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s'.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_129_2_VITIS_LOOP_130_3_VITIS_LOOP_s/m_axi_gmem0_0_ARUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'temporal_folded_Pipeline_VITIS_LOOP_19_1_VITIS_LOOP_20_2_VITIS_LOOP_21_3/m_axi_gmem1_0_ARUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_149_8_VITIS_LOOP_150_9_VITIS_LOOP_s/m_axi_gmem2_0_BREADY' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'ifan_r1_temporal_norm_top_Pipeline_VITIS_LOOP_120_1/m_axi_gmem2_0_BREADY' to 0.
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+WARNING: /mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/Vivado/2024.2/tps/lnx64/jre11.0.16_1 does not exist.
+WARNING: [XSIM 43-3431] One or more environment variables have been detected which affect the operation of the C compiler. These are typically not set in standard installations and are not tested by AMD, however they may be appropriate for your system, so the flow will attempt to continue.  If errors occur, try running xelab with the "-mt off -v 1" switches to see more information from the C compiler. The following environment variables have been detected:

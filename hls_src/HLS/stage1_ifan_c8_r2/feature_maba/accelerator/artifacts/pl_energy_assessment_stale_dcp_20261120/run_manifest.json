@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-20",
+  "timezone_for_reporting": "Asia/Shanghai",
+  "source_identity": [
+    {
+      "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/report_pl_power.tcl",
+      "sha256": "1fab5fd8a187034433e95fd8c9780dd38e94d248e376949d52c9e0ed142bc1cc"
+    },
+    {
+      "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/gpu_energy.py",
+      "sha256": "4bba58caad8dd50219e16f1bbd936e7e0e2a5eb63bea9832cc843a474ccd03c2"
+    },
+    {
+      "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/benchmark_gpu_energy.py",
+      "sha256": "98d9e6d109c1cd9795b1e2ddf6e8541859810a5bd12ee53f593494b4013b384c"
+    },
+    {
+      "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/analyze_pl_energy.py",
+      "sha256": "efc5c238d43ce655272686d7f172ef9d91a2643b3456999421f3a84b8800fad8"
+    },
+    {
+      "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/test_energy_accounting.py",
+      "sha256": "e108f6159978670fcc43a7e5bafbe27bf5cf123ab9f07d34e9c69beb61134222"
+    },
+    {
+      "path": "/mnt/disk2/cmm/IFAN_Edge_outputs/pl_accel_tG5DnS/bram_p2/integrated_synth.dcp",
+      "sha256": "9aa67f9ca375bb239d60a227c35e45763a0f5fdf6a4a3e51509eeff5dc6fe6d1"
+    }
+  ],
+  "gpu_sensor_selfcheck": {
+    "device": "Quadro RTX 6000",
+    "usage": "telemetry and golden validation only; NOT a GTX1650 baseline or performance comparison",
+    "source": "/mnt/disk2/cmm/IFAN_Edge_outputs/pl_power_sensitivity_20261120/telemetry_smoke_NOT_GPU_BASELINE.json",
+    "sha256": "26eec894543d4d7628c8f4adc6e6383e6afaf789c1a2a9866c85c72df98dc47b",
+    "status": "measured_no_compute_contention_detected",
+    "active_power_samples": 100,
+    "golden_checks_passed": true
+  },
+  "checks": {
+    "energy_accounting_unittests": 6,
+    "py_compile": "pass",
+    "vivado_power_sweep": "three reports completed",
+    "gtx1650_identity_guard": "correctly rejected Quadro RTX6000"
+  },
+  "gtx1650_measurement": null,
+  "fpga_board_measurement": null
+}

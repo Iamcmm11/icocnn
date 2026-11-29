@@ -1,0 +1,1 @@
+MABA_RESIDENCY_CONTROLS bit_exact=1 valid_zero_state=pass tail4=pass tail1=pass reset_replay=pass weights_reset_only=pass finite=1

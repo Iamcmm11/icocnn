@@ -1,0 +1,45 @@
+WINDOW task1_recording1 index=0 valid=6 maba_max_abs=0.000967026 invalid_tail_max=0 finite=1 pass=1
+WINDOW task1_recording1 index=1 valid=6 maba_max_abs=0.00127733 invalid_tail_max=0 finite=1 pass=1
+WINDOW task1_recording1 index=2 valid=6 maba_max_abs=0.0012818 invalid_tail_max=0 finite=1 pass=1
+WINDOW task1_recording1 index=3 valid=4 maba_max_abs=0.00188172 invalid_tail_max=0 finite=1 pass=1
+RESET_REPLAY task1_recording1 bit_exact=1
+SHARED_R1_MABA_SUMMARY windows=4 max_abs=0.00188172 pass=1
+WINDOW task5_recording1 index=0 valid=6 maba_max_abs=0.00145027 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=1 valid=6 maba_max_abs=0.00138271 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=2 valid=6 maba_max_abs=0.00156012 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=3 valid=6 maba_max_abs=0.00199533 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=4 valid=6 maba_max_abs=0.00200486 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=5 valid=6 maba_max_abs=0.0015575 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=6 valid=6 maba_max_abs=0.00179911 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=7 valid=6 maba_max_abs=0.00148246 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=8 valid=6 maba_max_abs=0.001425 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=9 valid=6 maba_max_abs=0.00175446 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=10 valid=6 maba_max_abs=0.00216615 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=11 valid=6 maba_max_abs=0.00183344 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=12 valid=6 maba_max_abs=0.00181699 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=13 valid=6 maba_max_abs=0.0023551 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=14 valid=6 maba_max_abs=0.00146616 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=15 valid=6 maba_max_abs=0.00211978 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=16 valid=6 maba_max_abs=0.00200367 invalid_tail_max=0 finite=1 pass=1
+RESET_REPLAY task5_recording1 bit_exact=1
+SHARED_R1_MABA_SUMMARY windows=17 max_abs=0.0023551 pass=1
+WINDOW task3_recording1 index=0 valid=6 maba_max_abs=0.00129595 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=1 valid=6 maba_max_abs=0.00146842 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=2 valid=6 maba_max_abs=0.00178087 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=3 valid=6 maba_max_abs=0.00197458 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=4 valid=6 maba_max_abs=0.00169814 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=5 valid=6 maba_max_abs=0.00201082 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=6 valid=6 maba_max_abs=0.00182438 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=7 valid=6 maba_max_abs=0.00144684 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=8 valid=6 maba_max_abs=0.00179714 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=9 valid=6 maba_max_abs=0.00191209 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=10 valid=6 maba_max_abs=0.00263205 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=11 valid=6 maba_max_abs=0.00238109 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=12 valid=6 maba_max_abs=0.00172317 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=13 valid=6 maba_max_abs=0.00226367 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=14 valid=6 maba_max_abs=0.00223321 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=15 valid=6 maba_max_abs=0.00193071 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=16 valid=6 maba_max_abs=0.00146556 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=17 valid=1 maba_max_abs=0.0015626 invalid_tail_max=0 finite=1 pass=1
+RESET_REPLAY task3_recording1 bit_exact=1
+SHARED_R1_MABA_SUMMARY windows=18 max_abs=0.00263205 pass=1

@@ -1,0 +1,15 @@
+{
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "frames": 227,
+  "windows": 39,
+  "recordings": [
+    "task1_recording1",
+    "task3_recording1",
+    "task5_recording1"
+  ],
+  "maba_feature_finite": true,
+  "max_abs_coord": 0.00010243058204650879,
+  "coord_rmse": 2.026683525999536e-05,
+  "max_angle_deg": 0.03166736073615794,
+  "undefined_direction_frames": 0
+}

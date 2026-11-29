@@ -49,9 +49,9 @@ def main():
     if fused and inter and fused["cycles"] and inter["cycles"]:
         lines += [f"位置交错相对融合版的估计周期变化为 {(inter['cycles']/fused['cycles']-1)*100:.6f}%。若变化接近零，结论限定为当前流水瓶颈未被交错显著改善。"]
     lines += ["","## 复现与结论边界","",
-              "README.md 给出命令，METHOD.md 给出推导、缓存公式及公开工作的引用关系；artifacts/references.json 固定参考仓库 commit。",
+              "运行入口见 README.md；MABA 递推误差界见 OPERATOR_METHOD.md；artifacts/references.json 固定参考仓库 commit。",
               "保留原始权重和检查点，不修改 V14 原稿。无新增训练、完整 LOCATA 精度结论、板级吞吐/功耗或整网 RTL 通过声明。",
               "工具中断或重跑记录不代表算法失败，也不计作完成；最后的通过状态以对应原始报告为准。"]
-    (HERE/"REPORT.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
-    print("Wrote "+str(HERE/"REPORT.md"))
+    (A/"REPORT.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    print("Wrote "+str(A/"REPORT.md"))
 if __name__=="__main__":main()

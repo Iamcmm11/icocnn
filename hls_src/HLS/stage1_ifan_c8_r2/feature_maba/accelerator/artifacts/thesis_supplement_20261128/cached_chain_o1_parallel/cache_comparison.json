@@ -1,0 +1,197 @@
+[
+  {
+    "file": "task1_recording1_window0.bin",
+    "sha256": "387ca87f5d2de24059525aeb14c1397ddc0ff8256ec329a177575091f55f1128",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task1_recording1_window1.bin",
+    "sha256": "c371ba5d6fa829958fca00baeb24ab0b30319ea66841f4e7256ef5da7840fff9",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task1_recording1_window2.bin",
+    "sha256": "9257c2af96e0330f9d1e3821a7efea33c8704f7cdbdc27326e2d23f95f1a8feb",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task1_recording1_window3.bin",
+    "sha256": "d335941eddb45e23c8d9f618dfaa56d891e53daea54bdc6526ea79e178ed5d20",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window0.bin",
+    "sha256": "707d120bd7e2fb93127ace74a5c877a44de0254f3aec0ea3d2c4d8ad87b3a33c",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window1.bin",
+    "sha256": "c326e08de99a01cb9978f8803a319382e79946cfea0bd4b718827fd6bcd1b94d",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window10.bin",
+    "sha256": "475455196b8abef94a873d02e94db825f227cdfb30ba04719c692cc1a2d76782",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window11.bin",
+    "sha256": "5c9e6492caf762ce490477abf78f26d5f93eb662827d528a5ac84edb14954325",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window12.bin",
+    "sha256": "722a3fdbb253dcaf81c1c952a2cc8da690da678da06e4589b64a0111539feb03",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window13.bin",
+    "sha256": "f66dc8205e667bf3e54e6947dbe065a05ac5f346b75f7717f37e5027b8f7bc3f",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window14.bin",
+    "sha256": "5f50b292a9374e2332141054e32879b89c862cdfe08fa8a7c2bf80ee2693851c",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window15.bin",
+    "sha256": "bbe556813040c639f305624d6d4f423574b47e1f08e6cc7f051892819c70b45f",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window16.bin",
+    "sha256": "1c99f1170aeb6bf828d8fb2453a2bfb5128ab6cb438718c3bdffdd32e9862e71",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window17.bin",
+    "sha256": "8bd9b21aec86ee27d9ba80005dfbfee7678e9aedfa30c18f887f8418d167262d",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window2.bin",
+    "sha256": "46fdb062ff8a120a53f14409861f74a8553814ad7a326f06bca1749250742e1b",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window3.bin",
+    "sha256": "c0ce2e414f60e9284261241eb89669b178c2af387d75b3534e8d201b4b701447",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window4.bin",
+    "sha256": "aa70fbbae7ddf8b47a3944eeebb7f076920f7132e288f492ed0fc275147af4a6",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window5.bin",
+    "sha256": "1e854ec8899d9f4d67fb40ffc1f35fba2e215b3d2e0840c975793c8b2e9e53b4",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window6.bin",
+    "sha256": "e62a215e5ac15495739811e2aabcbcee60d0fa3c5eff2540b582b40de6d576ce",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window7.bin",
+    "sha256": "57d0aa5de5b2de3c5c39315f8a30bcc8e33936cfeed840cd30c2c9cb792cd500",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window8.bin",
+    "sha256": "2cf7887d66920ce4d0dbef4d7914afce17eaf0e83da2c8f137ce9b19166ba5ad",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task3_recording1_window9.bin",
+    "sha256": "166974811239b9a6cc43fb04d67d1a0c70c1f1e458c6436d87303e2662549774",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window0.bin",
+    "sha256": "25f7af671d1518bd462533120acf4fefb23e45b40355f54c5680f21a8b59eb26",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window1.bin",
+    "sha256": "e1c1974d7a73c9323cc60e41c126452d99d9099e849d0b0fd13b47f900bc5361",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window10.bin",
+    "sha256": "8b80cadf5113ccb606ac3fc3255e700d3d4604b77de8164f5cdc7622fc6ce382",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window11.bin",
+    "sha256": "76071125596a4fc6636d4d570213a88d91752648a2737df9420e6cec518a7c2b",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window12.bin",
+    "sha256": "31b7a8f75ac2ad2d5bd077b2480a65312b8f2d51808d8a4e3875d7bdf592feb0",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window13.bin",
+    "sha256": "1f941672083a93cee8302915f37ea526539cee0fdc4915428909aa573a4831ba",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window14.bin",
+    "sha256": "a0dd4736ef2f30a31b43f28b1ff6eb9ac12ac5996cbe494ea519db24b41a9cb9",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window15.bin",
+    "sha256": "0fc56502d6ccdeaae951b74a5c9491a35505f79103b4a636352b405c3ee3b565",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window16.bin",
+    "sha256": "3236819db209a14909e1c3bad8193ffa1d5b1526648851c3ea135b3fd9b24c61",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window2.bin",
+    "sha256": "5cfdb7a9b0db8bdd4df289e55a367836144ae86b0fc7dd02eb981b4879aeef4f",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window3.bin",
+    "sha256": "017e63a064a2c438788edfb54a57beda1bc568366b9934d921f0a2c7104ad850",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window4.bin",
+    "sha256": "277cecdf4b0625f2a5584b1dd7fb2e428bc1ca9a28cb3f063b7bb2ae4395f12c",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window5.bin",
+    "sha256": "6833f444e15f584e996368ee3ae82db6efcb38cd6706cb21aa596ca39d273027",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window6.bin",
+    "sha256": "8d9379a1fd77ab660ce9d8aa823c59d42d38346ab8db59120b5252cc6aea36a7",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window7.bin",
+    "sha256": "21de2b8d436113b61190df2a1ba9ed82ce2ce7449d8663e90d1ff27f16b99391",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window8.bin",
+    "sha256": "ed3098e0a4d27bba0caf5a06e982a1100b157b33c07561069d2e1afdd282e7b5",
+    "identical_to_uncached": true
+  },
+  {
+    "file": "task5_recording1_window9.bin",
+    "sha256": "aacaaff865b4d420ce2b8b70b75fc85a61121e12ecbb5f66e84cdb952b0d9c51",
+    "identical_to_uncached": true
+  }
+]

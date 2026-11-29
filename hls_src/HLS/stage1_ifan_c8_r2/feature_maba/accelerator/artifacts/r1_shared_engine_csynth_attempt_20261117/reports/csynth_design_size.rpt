@@ -1,0 +1,92 @@
+================================================================
+== Design Size Report
+================================================================
+
+* Total Instructions per Compilation Phase
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Phase         | Step                        | Instructions | Description                                                                            |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Compile/Link  |                             |    41,253    | After all functions are compiled and linked into a single design                       |
+|               |                             |              |                                                                                        |
+| Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
+|               | (1) unroll                  |    47,005    | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |    28,538    | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |    27,635    | user inline pragmas are applied                                                        |
+|               | (4) simplification          |    25,889    | simplification of applied user inline pragmas                                          |
+|               |                             |              |                                                                                        |
+| Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
+|               | (1) array partition         |    35,270    | user array partition pragmas are applied                                               |
+|               | (2) simplification          |    31,875    | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |    31,875    | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |    31,860    | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |    31,925    | array access pattern optmizations                                                      |
+|               |                             |              |                                                                                        |
+| Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
+|               | (1) loop simplification     |    31,921    | loop and instruction simplification                                                    |
+|               | (2) parallelization         |    79,410    | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         | 2,365,272 *  | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |   557,666 *  | simplification of design after performance transformations                             |
+|               |                             |              |                                                                                        |
+| HW Transforms |                             |              | After hardware transfomations                                                          |
+|               | (1) lowering                |   557,831 *  | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |   516,367 *  | high level synthesis optimizations                                                     |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+    * - Exceeded design size warning message threshold
+
+* Instructions per Function for each Compilation Phase
++---------------------------------------+---------------------------------+-----------------+-----------------+-----------------+-------------------+-------------------+
+| Function                              | Location                        | Compile/Link    | Unroll/Inline   | Array/Struct    | Performance       | HW Transforms     |
++---------------------------------------+---------------------------------+-----------------+-----------------+-----------------+-------------------+-------------------+
+| + ifan_r1_shared_engine_top           | ifan_r1_shared_engine_top.cpp:3 | 41,253          | 25,889          | 31,925          | 557,666 *         | 516,367 *         |
+|  + ifan_r1_block_compute              | ifan_r1_block.cpp:82            | 41,042          | 25,778          | 31,595          | 551,386           | 509,922           |
+|   + ico_conv_r1_main_direct_engi...   | ifan_stage1_engines.cpp:1003    | 30,570          |                 |                 |                   |                   |
+|    + ico_conv_r1_main_engine_impl...  | ifan_stage1_engines.cpp:880     | 30,568          |                 |                 |                   |                   |
+|       to_input_t                      | ifan_stage1_engines.cpp:3       |   727           |                 |                 |                   |                   |
+|     + pad_r1_main_frame               | ifan_stage1_engines.cpp:649     | 12,298          |                 |                 |                   |                   |
+|      + smooth_poles_r1_main           | ifan_stage1_engines.cpp:376     | 9,175           |                 |                 |                   |                   |
+|       + vertex_north_r1_main          | ifan_stage1_engines.cpp:301     | 3,049           |                 |                 |                   |                   |
+|          to_data_t                    | ifan_stage1_engines.cpp:15      |   127           |                 |                 |                   |                   |
+|       + vertex_south_r1_main          | ifan_stage1_engines.cpp:318     | 3,049           |                 |                 |                   |                   |
+|          to_data_t                    | ifan_stage1_engines.cpp:15      |   127           |                 |                 |                   |                   |
+|         to_data_t                     | ifan_stage1_engines.cpp:15      |   254 (2 calls) |                 |                 |                   |                   |
+|        decode_src_ri                  | ifan_stage1_engines.cpp:218     |     4           |                 |                 |                   |                   |
+|        decode_src_chart               | ifan_stage1_engines.cpp:222     |     6           |                 |                 |                   |                   |
+|        decode_src_h                   | ifan_stage1_engines.cpp:227     |     7           |                 |                 |                   |                   |
+|        decode_src_w                   | ifan_stage1_engines.cpp:233     |     7           |                 |                 |                   |                   |
+|        to_input_t                     | ifan_stage1_engines.cpp:3       | 2,908 (4 calls) |                 |                 |                   |                   |
+|       init_output_tile_r1             | ifan_stage1_engines.cpp:47      |   779           |                 |                 |                   |                   |
+|     + stage_ico_main_weight_tile_c... | ifan_stage1_engines.cpp:165     | 1,117           |                 |                 |                   |                   |
+|        to_weight_t                    | ifan_stage1_engines.cpp:7       |   727           |                 |                 |                   |                   |
+|     + writeback_output_tile_r1        | ifan_stage1_engines.cpp:87      |   243           |                 |                 |                   |                   |
+|        to_data_t                      | ifan_stage1_engines.cpp:15      |   127           |                 |                 |                   |                   |
+|     + smooth_output_r1_frame          | ifan_stage1_engines.cpp:433     | 12,741          |                 |                 |                   |                   |
+|        to_data_t                      | ifan_stage1_engines.cpp:15      |   254 (2 calls) |                 |                 |                   |                   |
+|   + temporal_conv1d_r1_stateful_...   | ifan_stage1_engines.cpp:1204    | 5,096           |                 |                 |                   |                   |
+|    + temporal_conv1d_r1_stateful_...  | ifan_stage1_engines.cpp:1106    | 5,094           |                 |                 |                   |                   |
+|     + stage_temporal_weight_tile      | ifan_stage1_engines.cpp:201     |   777           |                 |                 |                   |                   |
+|        to_weight_t                    | ifan_stage1_engines.cpp:7       |   727           |                 |                 |                   |                   |
+|       to_data_t                       | ifan_stage1_engines.cpp:15      |   127           |                 |                 |                   |                   |
+|     lnorm_ico_r1_engine               | ifan_stage1_engines.cpp:1257    | 5,169           |   581           |   585           | 24,990            | 23,292            |
+|   + ico_conv_r1_main_engine_impl...   | ifan_stage1_engines.cpp:880     |                 | 5,307           | 10,966          | 333,805           | 333,165           |
+|      to_input_t                       | ifan_stage1_engines.cpp:3       |                 |   142           |   142           |                   |                   |
+|    + pad_r1_main_frame                | ifan_stage1_engines.cpp:649     |                 | 1,311           | 1,573           |  2,846            |  2,845            |
+|     + smooth_poles_r1_main            | ifan_stage1_engines.cpp:376     |                 |   621           |   627           |  1,916            |  1,920            |
+|        vertex_north_r1_main           | ifan_stage1_engines.cpp:301     |                 |   199           |   200           |    740            |    740            |
+|        vertex_south_r1_main           | ifan_stage1_engines.cpp:318     |                 |   199           |   200           |    740            |    740            |
+|       to_input_t                      | ifan_stage1_engines.cpp:3       |                 |   568 (4 calls) |   568 (4 calls) |    284 (2 calls)  |    284 (2 calls)  |
+|      init_output_tile_r1              | ifan_stage1_engines.cpp:47      |                 |   169           | 1,107           |  1,106            |  1,116            |
+|      to_weight_t                      | ifan_stage1_engines.cpp:7       |                 |   284 (2 calls) |   284 (2 calls) |                   |                   |
+|      smooth_output_r1_frame           | ifan_stage1_engines.cpp:433     |                 | 1,769           | 1,773           | 298,662 (6 calls) | 298,686 (6 calls) |
+|   + temporal_conv1d_r1_stateful_...   | ifan_stage1_engines.cpp:1106    |                 | 19,797          | 19,939          | 122,825           | 90,110            |
+|      to_weight_t                      | ifan_stage1_engines.cpp:7       |                 |   284 (2 calls) |   284 (2 calls) |                   |                   |
++---------------------------------------+---------------------------------+-----------------+-----------------+-----------------+-------------------+-------------------+
+    * - Exceeded design size warning message threshold
+
+* Design Size Message Settings
++---------------------------------------------+--------+------------------------------------------------------------------+
+| Message Setting                             | Value  | Description                                                      |
++---------------------------------------------+--------+------------------------------------------------------------------+
+| config_compile -design_size_maximum_warning | 100000 | Show a warning when total design instructions exceeds this value |
++---------------------------------------------+--------+------------------------------------------------------------------+
+
+

@@ -1,0 +1,55 @@
+{
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "state_format": "ap_fixed<18,6,AP_RND,AP_SAT>",
+  "gate_format": "ap_ufixed<16,1,AP_RND,AP_SAT>",
+  "state_step": 0.000244140625,
+  "gate_step": 3.0517578125e-05,
+  "scope": "isolated gated scan with exact FP32-produced q/g inputs",
+  "recurrence": "E_t <= (1-beta_t)E_(t-1) + beta_t|q_t-Q(q_t)| + |beta_t-Q(beta_t)||Q(q_t)-hhat_(t-1)| + half_state_lsb",
+  "cases": [
+    {
+      "name": "scene1",
+      "frames": 103,
+      "max_abs_state_error": 0.0004953862399869058,
+      "max_certified_bound": 0.0011116910833341082,
+      "max_abs_candidate": 2.1433944702148438,
+      "max_abs_state": 2.1156889836742723,
+      "gate_logit_min": -2.2956314086914062,
+      "gate_logit_max": 2.307302236557007,
+      "saturation_count": 0
+    },
+    {
+      "name": "scene2",
+      "frames": 103,
+      "max_abs_state_error": 0.0003685137679215744,
+      "max_certified_bound": 0.0011812858653912667,
+      "max_abs_candidate": 2.175370693206787,
+      "max_abs_state": 2.0901004290680456,
+      "gate_logit_min": -2.3137712478637695,
+      "gate_logit_max": 2.288907766342163,
+      "saturation_count": 0
+    },
+    {
+      "name": "scene3",
+      "frames": 103,
+      "max_abs_state_error": 0.000413216288292384,
+      "max_certified_bound": 0.001211838036050516,
+      "max_abs_candidate": 2.091803550720215,
+      "max_abs_state": 2.042217491506695,
+      "gate_logit_min": -2.243021011352539,
+      "gate_logit_max": 2.282546281814575,
+      "saturation_count": 0
+    },
+    {
+      "name": "scene4",
+      "frames": 103,
+      "max_abs_state_error": 0.00040614591448306925,
+      "max_certified_bound": 0.0012078831031728844,
+      "max_abs_candidate": 2.148022174835205,
+      "max_abs_state": 2.0169574155685113,
+      "gate_logit_min": -2.2669522762298584,
+      "gate_logit_max": 2.2567594051361084,
+      "saturation_count": 0
+    }
+  ]
+}

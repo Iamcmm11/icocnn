@@ -1,184 +1,83 @@
-# VC707 FeatureMABA accelerator
+# IFAN-Edge FeatureMABA HLS
 
-## Current workflow: paired comparisons, one job at a time
+这是冻结 PHAT-only B0 的 pre-readout FeatureMABA 独立 HLS IP。它是 PS/PL 分区验证入口，不是整网加速结果。
 
-The previous parallel RTL batch and monitor were stopped at the user's request.
-See artifacts/interrupted_parallel_jobs.json; interruption is not a numerical failure.
-Start with COMPARISON.md, which compares each change against its immediate predecessor.
-No command in this section launches RTL.
+## 当前候选
 
-From the repository root:
+- 输入与输出 `[T=6,C=8,P=240]`，`P=[R=6,chart=5,H=2,W=4]`。
+- MABA `ACT 20/7, weight 16, accumulator 40/14, variance reciprocal 24/10`；状态 `18/6`，gate `18/1`。LayerNorm 方差累加/rsqrt working format 分别扩展为 signed `42/16` 与 unsigned `36/12`，确保 epsilon `1e-5` 和最高方差范围可表示。227 帧整链 2-lane 和 4-lane split CSim 都通过；ZU7EV hierarchical BD 当前采用 4-lane 资源候选。
+- 状态更新：`h = h_prev + beta * (q - h_prev)`，`beta=1-sigmoid(g)`。
+- `maba_ps_pl_top` 为 PS/PL wrapper：PS 每 6 帧调用，PL 静态保留 state/history；weights 在 `reset=1` 的新录音首窗载入。尾窗以 `valid_frames` 标识。
+- `maba_window_top` 为显式 state/history 外部指针版本；适合独立调用和回归，不用于包装“PS不搬状态”的接口主张。
 
-~~~powershell
-$maba = "hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator"
-python "$maba/compare.py" --step tiling --verify
-python "$maba/compare.py" --step fusion --verify
-python "$maba/compare.py" --step interleave --verify
-python "$maba/compare.py" --step fold --verify
-~~~
+## 已有证据
 
-Add --refresh-synth to regenerate both sides using serial C simulation and synthesis.
-Add --timeout 600 to stop any individual job after ten minutes.
-Defaults use existing synthesis reports and re-run native tests only when --verify is supplied.
-run_all.ps1 now defaults to the tiling pair, not a whole RTL matrix.
-The low-level HLS/resume runners enforce a single-job lock and stop on timeout/failure.
+旧 FP32-state PS/PL wrapper 对四个 103 帧场景和 scene1 双窗 RTL co-sim 通过。epsilon-preserving 4-lane wrapper 对四场景通过 HLS CSim，DOA 坐标最大偏差不超过 `4.56e-5`；VC707 资源为 `100,634 LUT / 78,063 FF / 219 DSP / 43 BRAM18K`、估计 `4.048 ns / 569,932 cycles/window`。2-lane 是早期共享链数值基线；当前 ZU7EV hierarchy 采用的 4-lane 候选也已通过同一 227 帧 split-chain CSim。在 MPSoC MABA-only 对比中，ZU7EV `xczu7ev-ffvc1156-2-e`、5 ns 下，2-lane 为 `75,135 LUT / 42,937 FF / 116 DSP / 43 BRAM18K`、`3.650 ns / 535,108 worst cycles`；4-lane 为 `97,372 LUT / 53,179 FF / 230 DSP / 43 BRAM18K`、`3.650 ns / 466,408 cycles`；四场景 CSim 与 scene1 双窗 RTL co-sim 均通过，最大 feature error `1.1771e-3`、RMSE `3.3923e-4`。ZU9EG `xczu9eg-ffvb1156-2-e` 两档 lane HLS CSynth 也完成，资源相同：2-lane `75,131 LUT / 42,937 FF / 116 DSP / 43 BRAM18K`，4-lane `97,372 LUT / 53,179 FF / 230 DSP / 43 BRAM18K`；estimated period 均为 `3.650 ns`。ZU9EG 数值/RTL 验证尚未运行。上述 MABA-only 资源均不含 R1。
 
-View the active serial job with status.py --watch or artifacts/current_job.json.
-After assessing these comparisons, small RTL tests and one full RTL configuration are separate later steps.
-Reduced RTL models must never be mixed into the full-shape performance table.
+共享 R1+MABA 的 Task 1 四窗和三录音 227 帧/39 窗 HLS C simulation 均通过；2-lane 与 4-lane frozen-readout DOA 最大坐标误差均为 `1.0243e-4`，中间 MABA feature 最大差 `2.6321e-3`，无效尾帧严格为零。valid=0 状态探针和 reset replay 均由拆分链执行；[2-lane](artifacts/shared_split_csim_227_confirm/RESULTS.md) 与 [4-lane ZU7EV 资源候选](artifacts/shared_split_csim_227_l4/RESULTS.md) 的完整复跑数据已归档。ZU7EV hierarchical BD synthesis 已取得 `104,072 LUT / 71,797 FF / 356 DSP / 106.5 BRAM tiles`；5 ns setup slack 为正，但 hold 有 `14,142` 个 failing endpoints，且尚未接入 PS/DDR shell、片上 ping-pong buffers、placement/routing 或整链 RTL co-sim。原整 top VC707 CSynth 首次尝试超过 4 小时后停止且没有 `csynth.xml`；单个 diagnostic/report 不应替代整链实现证据。
 
-This is the existing IFAN_Edge pre-readout **custom MABA**, not a standard Mamba/Mamba2 implementation.
-It preserves the trained checkpoint, LayerNorm epsilon 1e-5, causal K=3 convolution, two residual connections,
-and zero state/zero convolution history at every invocation. No training or cross-window state change is introduced.
+当前已增加独立 R1 shared-engine 接口：Task 1 五个 block × 四窗 HLS CSim 通过（最大节点差 `7.14e-4`、reset replay `3.24e-4`）；ConvIco 与 folded Temporal/LN 各自的 fusion0 两窗 Verilog co-sim 和 AXI sequencer XSim 也通过。R1 shared-engine 单体 CSynth 在 `build-ssdm` 变换阶段运行约 45 分钟后停止，没有资源报告。后续 hierarchical BD 已加入 256 KiB feature scratch BRAM；P2 ConvIco + Temporal/LN + MABA 版本也已综合，但仍无 PS/DDR board shell、descriptor runtime 和多 IP/整链 BD RTL co-sim。详情见 [`r1_block/README.md`](../../r1_block/README.md)、[P2 hierarchy artifact](artifacts/integrated_zu7ev_p2_pingpong_bram_synth_20261119/RESULTS.md) 与 [R1 CSim artifact](artifacts/r1_shared_engine_task1/RESULTS.md)。
 
-## Interface and variants
-
-`maba_top(input, weights, output)` exposes three AXI memory ports and an AXI-Lite control interface.
-Input/output are contiguous FP32 [T,8,6,5,2,4], T=6 for hardware comparisons.
-The packing order is the original 792 model parameters followed by 64 folded state-to-output weights
-and 8 folded biases (864 FP32 values). All variants use the same external shape and weight-load code.
-`export_data.py` generates the binary weights and records their ordering/hash.
-`legacy_adapter.hpp` adapts the existing FeatureMabaWeights/tensor interface without modifying its callers.
-
-| MABA_VARIANT | Behavior |
-|---|---|
-| 0 | Materialized tensors at all main computational boundaries, 240 positions |
-| 1 | Same stages and arithmetic in a position tile |
-| 2 | Load/project+DWConv/norm/scan/readout/store dataflow, position then time |
-| 3 | Same dataflow with time then position within each tile |
-| 4 | Variant 3 plus offline residual projection folding |
-
-Tile sizes 8,16,32 and arithmetic unroll factors 1,2,4 are supported.
-The last tile has a dynamic valid count; tile 32 intentionally tests a 16-position remainder.
-Every frame is written in the original external layout. Load/store transpose buffers and AXI transfers
-are inside the measured top. The native FIFO model is unbounded and proves only functional behavior;
-finite FIFO liveness must be checked using RTL co-simulation.
-
-Explicit FP32 arithmetic is independent of the legacy header's optional ap_fixed detection.
-The legacy header additionally accepts IFAN_FORCE_FP32 for reproducible original-node checks.
-No dependency pragma suppresses a real recurrent dependency. Neither requested unroll nor loop ordering
-is evidence of achieved hardware parallelism: consult synthesis and co-simulation reports.
-
-## Reproduce
-
-### Linux server (Vitis HLS 2024.2)
-
-The HLS source, TCL flow, and Python runner are platform independent. On the server, install the
-Linux Vitis HLS/Vivado 2024.2 distribution supported by AMD, make `vitis_hls` available on `PATH`,
-and install `g++`, Python 3, and `psutil` (used by the serial job guard). No PyTorch install, training checkpoint, or scene data is needed for
-the checked-in RTL smoke fixture.
-
-From the repository root, run one design at a time:
+RTX 6000 同 checkpoint GPU benchmark 已提供可复现脚本 [benchmark_gpu_b0.py](benchmark_gpu_b0.py)。正式 `torch.inference_mode()` 计时：22/103/102 帧分别中位数 `15.223/18.855/18.345 ms`，合计 `52.423 ms`；DOA golden 最大误差 `7.99e-6`。原始样本和设备快照见 `artifacts/gpu_b0_227_rtx6000_inference.json`。初版 `69.062 ms` 未启用 inference mode，已被正式值取代。计入 H2D、完整 B0 推理、同步 D2H，不计 checkpoint 加载和 PHAT 预处理。
 
 ```bash
-maba=hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator
-source /tools/Xilinx/Vitis_HLS/2024.2/settings64.sh  # adjust to the server install path
-python3 -m venv "$HOME/.venvs/maba-hls"
-source "$HOME/.venvs/maba-hls/bin/activate"
-python3 -m pip install psutil
-bash "$maba/run_linux.sh" cosim
+python benchmark_gpu_b0.py \
+  --output artifacts/gpu_b0_227_rtx6000.json \
+  --warmup 2 --repeats 10
 ```
 
-For synthesis-only, use `bash "$maba/run_linux.sh" synth`; `cosim` already includes synthesis, so
-there is no need to run both commands before the RTL check.
+状态递推数学推导、误差界和定点范围见 [OPERATOR_METHOD.md](OPERATOR_METHOD.md)。ConvIco/MABA/整网结果边界见上层 [硬件证据总表](../../HARDWARE_EVIDENCE.md)。
 
-The default is fused variant 2, tile 16, PAR 1. `cosim` performs C simulation and HLS synthesis,
-then runs three RTL transactions (frozen input, zeros, and the repeated frozen input). A successful
-run must end with a Verilog `Pass` report. HLS projects and logs are written under the accelerator's
-ignored `_work/` and `artifacts/` directories. To test all ten curated transactions in RTL, append
-prefix the command with `MABA_RTL_LIMIT=0` to run all cases; this can take substantially longer.
-Set `MABA_DATA_DIR` to use a different dataset,
-or set `MABA_VARIANTS`, `MABA_TILE`, and `MABA_PAR` to select another configuration. For example,
-`MABA_VARIANT=3 MABA_TILE=16 MABA_PAR=1 bash "$maba/run_linux.sh" cosim` selects the interleaved variant.
-The default per-job timeout is 48 hours to avoid cutting off a long RTL run; override it with `MABA_TIMEOUT`.
+## 复现 CSim 与 RTL co-simulation
 
-The smoke inputs, expected outputs, packed weights, and SHA-256 manifest are in
-`testdata/rtl_smoke/`; they are independent of the source machine's absolute paths. The default
-fixture is intentionally small, and is suitable for functional RTL validation rather than reporting
-full-scene accuracy. The complete 84-case native suite and optional scene-based exporter still need
-the repository's frozen golden/checkpoint and scene files, respectively.
+从仓库根目录：
 
-The Vitis install path can be supplied through `XILINX_HLS` or `XILINX_VITIS` when running the
-optional mixed-precision chain check; `validate_chain.py --mixed --vitis-include /path/to/include`
-is also supported. The ordinary MABA RTL flow does not require that check.
-
-### Windows numerical workflow
-
-Use Python with numpy, torch, einops and matplotlib, g++ for native checks, and Vitis HLS 2024.2 on PATH.
-The project-local .maba_env created for this work contains the Python dependencies.
-Run from the repository root (PowerShell):
-
-```powershell
-$maba = "hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator"
-./.maba_env/Scripts/python.exe "$maba/export_data.py" --scenes --output "$maba/artifacts/data_full"
-python "$maba/run.py" native --data "$maba/artifacts/data_full" --tiles 8,16,32 --pars 1,2,4
-python "$maba/make_hls_subset.py"
-python "$maba/compare.py" --step all --verify --refresh-synth --timeout 600
-python "$maba/validate_chain.py"
-python "$maba/validate_chain.py" --mixed
-python "$maba/analyze.py"
+```bash
+source /mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/settings64.sh
+cd hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator
+export MABA_PS_PL=1 MABA_FULL_FIXED=1 MABA_LANES=2
+export MABA_ACT_WIDTH=20 MABA_ACT_INTEGER=7 MABA_WEIGHT_WIDTH=16
+export MABA_ACC_WIDTH=40 MABA_ACC_INTEGER=14
+export MABA_VAR_WIDTH=24 MABA_VAR_INTEGER=10
+export MABA_DATA="$PWD/artifacts/data_b0_window"
+export MABA_WIN_CSIM_WINDOWS=0 MABA_WIN_CSIM_SCENES=4
+export MABA_WIN_MODE=csim
+vitis_hls -nolog -f run_window.tcl
 ```
 
-The mixed-chain script looks for the Vitis include directory from `XILINX_HLS` or `XILINX_VITIS`;
-it fails compilation if `ap_fixed.h` is unavailable instead of silently falling back to float.
-The runner supports csim, synth, cosim and all, records return codes, and checks tool completion markers.
-Each HLS invocation rebuilds its named project; archive artifacts before deliberately repeating a configuration.
-The original V14 manuscript and its frozen evidence are not modified.
+`MABA_WIN_MODE=synth` 会接着跑 C synthesis；`MABA_WIN_MODE=cosim` 会接着对 scene1 两窗口运行 RTL co-simulation。选择目标器件后用 `MABA_PART=<part>` 和 `MABA_CLOCK_NS=<period>` 配置，当前已安装 Zynq MPSoC device support，可用 `xczu7ev-ffvc1156-2-e` 或 `xczu9eg-ffvb1156-2-e` 等 Vivado 可查询 part。
 
-## Running-job status
+构建的临时文件写到忽略目录 `_work/`；场景导出、校验和、原始报告放在 `artifacts/`。设计改动的配对比较报告写入 `artifacts/COMPARISON.md`，资源结果汇总写入 `artifacts/REPORT.md`。
 
-artifacts/runtime_status.json records active tool PIDs and missing RTL results.
-monitor.py refreshes that status every 30 seconds and regenerates figures/REPORT.md periodically.
-The monitor only observes existing jobs; it does not convert synthesis completion into an RTL pass.
-The original XSIM full-FP32 runs are slow on this host: a 10 us diagnostic (1977 clock cycles)
-took about 16.5 seconds of simulation CPU time; O3 did not improve it.
-Therefore no completion-time promise or RTL throughput result should be inferred from a running process.
-The old long simulations and background monitor have now been explicitly stopped.
-For the current serial workflow, artifacts/current_job.json is the live status.
-runtime_status.json is only refreshed when monitor.py is explicitly run; its timestamp must be checked.
+## 2026-11-19 PL acceleration status
 
-Long-sequence regression:
+An initial per-node GPU-vs-PL diagnostic is archived in
+[`PL_NODE_BENCHMARK_RESULTS.md`](../../PL_NODE_BENCHMARK_RESULTS.md). It shows
+the cached ConvIco P2 reduces PL cycles about 4x versus the original ConvIco
+mapping, while folded Temporal/LN trades substantially lower resources for
+about 80% more cycles. MABA 2-to-4 lane reduces estimated cycles by about 13%.
+RTX 6000 node measurements are diagnostic only: another training job raised
+GPU utilization during the sample, and GTX 1650 remains the requested formal
+baseline.
 
-```powershell
-./.maba_env/Scripts/python.exe "$maba/export_data.py" --frames 96 --output "$maba/artifacts/data_long"
-python "$maba/run.py" native --frames 96 --data "$maba/artifacts/data_long"
-```
+Two ConvIco window-weight preload variants are now independently synthesized and
+two-window RTL co-simulated on ZU7EV. P1/P2 RTL latency is 805,620/467,660
+cycles per window; P2 Task 1 CSim covers all five blocks and four windows, with
+max ConvIco node error 2.74226e-4. The same P2 package is now included in a
+hierarchy synthesis with a 256 KiB feature scratch BRAM: 133,530 LUT / 111,303
+FF / 366 DSP / 175 BRAM tiles. Four PL resource classes are below 80%; hold
+timing still fails, and wrapper IOB exceeds the package pin count while
+PS-facing AXI remains external. Multi-IP RTL co-simulation is still pending.
+The base-IP BRAM run is archived separately. Details and archived reports are in
+[PL_ACCELERATION_RESULTS.md](../../PL_ACCELERATION_RESULTS.md).
 
-The default C simulation uses all exported cases; default RTL simulation uses the first three transactions
-(frozen input, zeros, repeated frozen input) to check back-to-back isolation. Use --rtl-limit 0 to run all
-cases, or a separate manifest ordering for focused boundary/held-out RTL checks. C/RTL comparison is distinct
-from the 1e-5 max-abs / 1e-6 RMSE comparison against PyTorch. Invalid/nonfinite outputs fail explicitly.
+The synchronized GTX 1650 benchmark now supports both PL-boundary
+PoolIco-feature-to-MABA-output timing and full B0 input-to-DOA timing on the
+same 227 frames. The server currently exposes only a Quadro RTX 6000, so the
+GTX 1650 runs remain pending.
 
-The complete 84-case native suite is complemented by ten curated HLS cases (three reset transactions,
-tile tail, zero variance, both saturated gates, and one window from each held-out scene).
-Parameter-only synthesis sweeps may use --limit 3 after the same configuration passes the full native suite.
-For finite FIFO occupancy profiling, use resume_rtl.py TAG --profile on an existing synthesis;
-ordinary co-simulation omits profiling for speed. Interrupted runs are not passing evidence.
-
-## Evidence and selection
-
-artifacts contains numerical JSON, raw logs, copied synthesis/co-simulation reports, source hashes,
-data manifests, references, figures, hardware_summary.csv and selection.json.
-Generated binary inputs, executables, output arrays and tool build directories are ignored by Git.
-analyze.py selects only numerical-pass, RTL-pass, <=5 ns configurations, filters resource/latency Pareto
-candidates, and breaks ties by RTL latency, BRAM, DSP, LUT, then FF.
-
-Whole-chain tests report both the incremental change caused by replacing MABA and the total error against
-the software reference. The historical mixed-precision backbone still fails the strict total-error gate.
-An incremental pass does not turn that total failure into a pass.
-
-FP64 software readout comparisons across scenes measure paired direction sensitivity; they are not new
-HLS post-processing implementations or dataset-level localization-accuracy results.
-No board power, achieved place-and-route timing, or full-network RTL result is claimed.
-
-## Attribution
-
-Design ideas were studied in [LightMamba](https://github.com/PKU-SEC-Lab/LightMamba)
-([DATE 2025 paper](https://doi.org/10.23919/DATE64628.2025.10993079)),
-[ViM-Q](https://github.com/shengzhelyu65/ViM-Q-FCCM-2026), and
-[mamba790m_hls](https://github.com/todi-mih/mamba790m_hls).
-Exact repository revisions are recorded in artifacts/references.json.
-This implementation is independently written; no source code was copied from those repositories.
-Generic tiling/FIFO fusion, position interleaving, and affine folding are established techniques.
-The contribution under investigation is their measured combination for 240 independent short
-directional sequences and the specific MABA residual projection, not a claim of inventing those techniques.
+Cross-platform comparison rules and examples from LightMamba, FlightLLM and
+embedded vision studies are summarized in
+[`PL_GPU_COMPARISON_METHOD.md`](../../PL_GPU_COMPARISON_METHOD.md). Cycles are
+converted with each platform's achieved clock for latency; energy claims need
+measured power over the same inference boundary.

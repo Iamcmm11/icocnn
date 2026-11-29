@@ -1,0 +1,35 @@
+{
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "frames": 227,
+  "windows": 39,
+  "recordings": [
+    "task1_recording1",
+    "task3_recording1",
+    "task5_recording1"
+  ],
+  "maba_feature_finite": true,
+  "maba_feature_error_by_recording": [
+    {
+      "recording": "task1_recording1",
+      "frames": 22,
+      "max_abs": 0.001881718635559082,
+      "rmse": 0.00032505837014669474
+    },
+    {
+      "recording": "task3_recording1",
+      "frames": 103,
+      "max_abs": 0.002632051706314087,
+      "rmse": 0.00036900427733432194
+    },
+    {
+      "recording": "task5_recording1",
+      "frames": 102,
+      "max_abs": 0.0023550987243652344,
+      "rmse": 0.00037797028851798054
+    }
+  ],
+  "max_abs_coord": 0.00010243058204650879,
+  "coord_rmse": 2.026683525999536e-05,
+  "max_angle_deg": 0.03166736073615794,
+  "undefined_direction_frames": 0
+}

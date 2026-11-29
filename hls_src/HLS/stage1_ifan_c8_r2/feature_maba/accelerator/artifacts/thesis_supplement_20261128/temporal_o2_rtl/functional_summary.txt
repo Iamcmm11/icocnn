@@ -1,0 +1,10 @@
+TEMP_NORM block=fusion0 window=0 max_abs=9.0003e-05 pass=1
+TEMP_NORM block=fusion0 window=1 max_abs=0.000100136 pass=1
+R1_TEMP_NORM_SUMMARY calls=2 max_abs=0.000100136 pass=1
+TEMP_NORM block=fusion0 window=0 max_abs=9.0003e-05 pass=1
+TEMP_NORM block=fusion0 window=1 max_abs=0.000100136 pass=1
+R1_TEMP_NORM_SUMMARY calls=2 max_abs=0.000100136 pass=1
+TEMP_NORM block=fusion0 window=0 max_abs=9.0003e-05 pass=1
+TEMP_NORM block=fusion0 window=1 max_abs=0.000100136 pass=1
+R1_TEMP_NORM_SUMMARY calls=2 max_abs=0.000100136 pass=1
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***

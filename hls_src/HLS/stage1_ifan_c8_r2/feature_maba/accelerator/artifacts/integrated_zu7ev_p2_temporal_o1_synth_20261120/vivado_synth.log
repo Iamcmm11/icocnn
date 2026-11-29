@@ -1,0 +1,868 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 20 17:46:51 2026
+# Process ID         : 3298415
+# Current directory  : /mnt/disk2/cmm/IFAN_Edge_outputs
+# Command line       : vivado -mode batch -nojournal -log /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/integrated_o1_synth.log -source /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/build_integrated.tcl -tclargs xczu7ev-ffvc1156-2-e /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1 /mnt/disk2/cmm/IFAN_Edge_outputs/pl_accel_tG5DnS/packages_p2/conv /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/packages/temporal_o1 /mnt/disk2/cmm/IFAN_Edge_outputs/pl_accel_tG5DnS/packages_p2/maba bram
+# Log file           : /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/integrated_o1_synth.log
+# Journal file       : 
+# Running On         : 1088
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.4 LTS
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz
+# CPU Frequency      : 4546.354 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 67122 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 69269 MB
+# Available Virtual  : 57313 MB
+#-----------------------------------------------------------
+source /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/build_integrated.tcl
+# if {$argc ni {5 6}} {error "expected PART OUT CONV_IP TEMP_IP MABA_IP ?bram?"}
+# lassign $argv part out conv_ip temp_ip maba_ip feature_mode
+# if {$feature_mode ni {{} bram}} {error "unknown feature mode: $feature_mode"}
+# file mkdir $out
+# create_project -force ifan_integrated $out -part $part
+# set_property ip_repo_paths [list $conv_ip $temp_ip $maba_ip] [current_project]
+# update_ip_catalog
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/mnt/disk2/cmm/IFAN_Edge_outputs/pl_accel_tG5DnS/packages_p2/conv'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/packages/temporal_o1'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/mnt/disk2/cmm/IFAN_Edge_outputs/pl_accel_tG5DnS/packages_p2/maba'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/Vivado/2024.2/data/ip'.
+# add_files [file join [file dirname [file normalize [info script]]] ifan_axi_sequencer.v]
+# create_bd_design ifan_pl
+Wrote  : </mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.srcs/sources_1/bd/ifan_pl/ifan_pl.bd> 
+# set clk [create_bd_port -dir I -type clk -freq_hz 200000000 aclk]
+# set rst [create_bd_port -dir I -type rst aresetn]
+# set_property CONFIG.POLARITY ACTIVE_LOW $rst
+# set conv [create_bd_cell -type ip -vlnv ifan.org:hls:ifan_r1_convico_top:1.0 conv]
+# set temp [create_bd_cell -type ip -vlnv ifan.org:hls:ifan_r1_temporal_norm_top:1.0 temporal]
+# set maba [create_bd_cell -type ip -vlnv ifan.org:hls:maba_ps_pl_top:1.0 maba]
+INFO: [IP_Flow 19-5107] Inferred bus interface 'aclk' of definition 'xilinx.com:signal:clock:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'aclk' of definition 'xilinx.com:signal:clock:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'aresetn' of definition 'xilinx.com:signal:reset:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'aresetn' of definition 'xilinx.com:signal:reset:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'S_AXIS_CMD' of definition 'xilinx.com:interface:axis:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'S_AXIS_CMD' of definition 'xilinx.com:interface:axis:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'M_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'M_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-4728] Bus Interface 'aclk': Added interface parameter 'ASSOCIATED_BUSIF' with value 'S_AXIS_CMD'.
+INFO: [IP_Flow 19-4728] Bus Interface 'aclk': Added interface parameter 'ASSOCIATED_RESET' with value 'aresetn'.
+INFO: [IP_Flow 19-4728] Bus Interface 'aclk': Added interface parameter 'FREQ_HZ' with value '200000000'.
+INFO: [IP_Flow 19-4728] Bus Interface 'aresetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-7067] Note that bus interface 'aclk' has a fixed FREQ_HZ of '200000000'. This value will be respected whenever this IP is instantiated in IP Integrator.
+# set seq [create_bd_cell -type module -reference ifan_axi_sequencer sequencer]
+# set fifo [create_bd_cell -type ip -vlnv xilinx.com:ip:axis_data_fifo:2.0 commands]
+# set_property -dict [list CONFIG.TDATA_NUM_BYTES 16 CONFIG.FIFO_DEPTH 512 CONFIG.HAS_TLAST 0] $fifo
+# make_bd_intf_pins_external [get_bd_intf_pins commands/S_AXIS]
+# connect_bd_intf_net [get_bd_intf_pins commands/M_AXIS] [get_bd_intf_pins sequencer/S_AXIS_CMD]
+# foreach name {window_done error} {
+#     set port [create_bd_port -dir O $name]
+#     connect_bd_net $port [get_bd_pins sequencer/$name]
+# }
+# set ctrl [create_bd_cell -type ip -vlnv xilinx.com:ip:smartconnect:1.0 control]
+# set_property -dict [list CONFIG.NUM_SI 1 CONFIG.NUM_MI 3] $ctrl
+# connect_bd_intf_net [get_bd_intf_pins sequencer/M_AXI] [get_bd_intf_pins control/S00_AXI]
+# set i 0
+# foreach core {conv temporal maba} {
+#     connect_bd_intf_net [get_bd_intf_pins control/M0${i}_AXI] [get_bd_intf_pins $core/s_axi_control]
+#     incr i
+# }
+# set masters {}
+# set feature_masters {}
+# set feature_ports {conv/m_axi_gmem0 conv/m_axi_gmem2 temporal/m_axi_gmem0 temporal/m_axi_gmem2 maba/m_axi_gmem0}
+# foreach core {conv temporal maba} {
+#     foreach pin [get_bd_intf_pins -of_objects [get_bd_cells $core] -filter {MODE == Master}] {
+#         if {$feature_mode eq "bram" && [string trimleft $pin "/"] in $feature_ports} {
+#             lappend feature_masters $pin
+#         } else {
+#             lappend masters $pin
+#         }
+#     }
+# }
+# set count [llength $masters]
+# set fabric [create_bd_cell -type ip -vlnv xilinx.com:ip:smartconnect:1.0 memory]
+# if {$count <= 16} {
+#     set_property -dict [list CONFIG.NUM_SI $count CONFIG.NUM_MI 1] $fabric
+#     set i 0
+#     foreach master $masters {
+#         connect_bd_intf_net $master [get_bd_intf_pins [format "memory/S%02d_AXI" $i]]
+#         incr i
+#     }
+# } else {
+#     # Parameter partitioning may expose more than sixteen HLS AXI masters.
+#     # Fan them into 16-input banks, then converge the banks at the DDR port.
+#     set bank_count [expr {($count + 15) / 16}]
+#     set_property -dict [list CONFIG.NUM_SI $bank_count CONFIG.NUM_MI 1] $fabric
+#     set bank 0
+#     set port 0
+#     while {$port < $count} {
+#         set bank_name [format "ddr_bank_%02d" $bank]
+#         set remaining [expr {$count - $port}]
+#         set bank_inputs [expr {$remaining > 16 ? 16 : $remaining}]
+#         set bank_cell [create_bd_cell -type ip -vlnv xilinx.com:ip:smartconnect:1.0 $bank_name]
+#         set_property -dict [list CONFIG.NUM_SI $bank_inputs CONFIG.NUM_MI 1] $bank_cell
+#         for {set i 0} {$i < $bank_inputs} {incr i} {
+#             set master [lindex $masters [expr {$port + $i}]]
+#             connect_bd_intf_net $master [get_bd_intf_pins [format "%s/S%02d_AXI" $bank_name $i]]
+#         }
+#         connect_bd_intf_net [get_bd_intf_pins [format "%s/M00_AXI" $bank_name]] [get_bd_intf_pins [format "memory/S%02d_AXI" $bank]]
+#         incr port $bank_inputs
+#         incr bank
+#     }
+# }
+# make_bd_intf_pins_external [get_bd_intf_pins memory/M00_AXI]
+# set_property name M_AXI_DDR [get_bd_intf_ports M00_AXI_0]
+# if {$feature_mode eq "bram"} {
+#     # Model the PS DDR aperture for this standalone build. The parent
+#     # platform must allocate parameter and output buffers within it.
+#     set ddr_segment [get_bd_addr_segs M_AXI_DDR/Reg]
+#     foreach master $masters {
+#         assign_bd_address -offset 0 -range 2G -target_address_space [get_bd_addr_spaces -of_objects $master] $ddr_segment
+#     }
+#     if {[llength $feature_masters] != [llength $feature_ports]} {
+#         error "expected dedicated feature-only AXI ports on all three HLS IPs"
+#     }
+#     # One 256 KiB aperture, with feature slots at 0/64/128 KiB. Each slot
+#     # holds 46,080 bytes. S_AXI_FEATURE loads a slot before the command sequence.
+#     # No feature port in this list can access the DDR-facing interconnect.
+#     set feature [create_bd_cell -type ip -vlnv xilinx.com:ip:smartconnect:1.0 feature]
+#     set_property -dict [list CONFIG.NUM_SI 6 CONFIG.NUM_MI 1] $feature
+#     set i 0
+#     foreach master $feature_masters {
+#         connect_bd_intf_net $master [get_bd_intf_pins [format "feature/S%02d_AXI" $i]]
+#         incr i
+#     }
+#     make_bd_intf_pins_external [get_bd_intf_pins feature/S05_AXI]
+#     set_property name S_AXI_FEATURE [get_bd_intf_ports S05_AXI_0]
+#     set controller [create_bd_cell -type ip -vlnv xilinx.com:ip:axi_bram_ctrl:4.1 scratch_ctrl]
+#     set_property -dict [list CONFIG.DATA_WIDTH 32 CONFIG.SINGLE_PORT_BRAM 1 CONFIG.ECC_TYPE 0] $controller
+#     connect_bd_intf_net [get_bd_intf_pins feature/M00_AXI] [get_bd_intf_pins scratch_ctrl/S_AXI]
+#     apply_bd_automation -rule xilinx.com:bd_rule:bram_cntlr -config {BRAM "Auto"} [get_bd_intf_pins scratch_ctrl/BRAM_PORTA]
+#     set feature_segment [get_bd_addr_segs scratch_ctrl/S_AXI/Mem0]
+#     foreach master [concat $feature_masters [get_bd_intf_ports S_AXI_FEATURE]] {
+#         set space [get_bd_addr_spaces -of_objects $master]
+#         if {[llength $space] != 1} {error "expected one AXI address space for $master"}
+#         assign_bd_address -offset 0x40000000 -range 256K -target_address_space $space $feature_segment
+#     }
+# }
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_0' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_0_0' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_0_1' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_0_2' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_0_3' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_0_4' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_0_5' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_0_6' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_1' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_1_0' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_1_1' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_1_2' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_1_3' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_1_4' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_1_5' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/conv/Data_m_axi_gmem1_1_6' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/temporal/Data_m_axi_gmem1' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/maba/Data_m_axi_gmem1' at <0x0000_0000 [ 2G ]>.
+Slave segment '/M_AXI_DDR/Reg' is being assigned into address space '/maba/Data_m_axi_gmem2' at <0x0000_0000 [ 2G ]>.
+INFO: [xilinx.com:ip:axi_bram_ctrl:4.1-2] ifan_pl_scratch_ctrl_0: In IP Integrator, please note that memory depth value gets calculated based on the Data Width of the IP and Address range selected in the Address Editor.Incase a validation error occured on the range of this parameter, please check if the selected Data width and the Address Range are valid. For valid Data width and memory depth values, please refer to the AXI BRAM Controller Product Guide.
+INFO: [xilinx.com:ip:axi_bram_ctrl:4.1-1] ifan_pl_scratch_ctrl_0: In IP Integrator, The Maximum address range supported is 2G. Selecting the address range more than 2G in the address editor may resets the value of Memory depth to default value (1024). please refer to the AXI BRAM Controller Product Guide.
+Slave segment '/scratch_ctrl/S_AXI/Mem0' is being assigned into address space '/conv/Data_m_axi_gmem0' at <0x4000_0000 [ 256K ]>.
+Slave segment '/scratch_ctrl/S_AXI/Mem0' is being assigned into address space '/conv/Data_m_axi_gmem2' at <0x4000_0000 [ 256K ]>.
+Slave segment '/scratch_ctrl/S_AXI/Mem0' is being assigned into address space '/temporal/Data_m_axi_gmem0' at <0x4000_0000 [ 256K ]>.
+Slave segment '/scratch_ctrl/S_AXI/Mem0' is being assigned into address space '/temporal/Data_m_axi_gmem2' at <0x4000_0000 [ 256K ]>.
+Slave segment '/scratch_ctrl/S_AXI/Mem0' is being assigned into address space '/maba/Data_m_axi_gmem0' at <0x4000_0000 [ 256K ]>.
+Slave segment '/scratch_ctrl/S_AXI/Mem0' is being assigned into address space '/S_AXI_FEATURE' at <0x4000_0000 [ 256K ]>.
+# foreach pin [get_bd_pins -hier -filter {TYPE == clk && DIR == I}] {
+#     if {[llength [get_bd_nets -quiet -of_objects $pin]] == 0} {connect_bd_net $clk $pin}
+# }
+# foreach pin [get_bd_pins -hier -filter {TYPE == rst && DIR == I}] {
+#     if {[llength [get_bd_nets -quiet -of_objects $pin]] == 0} {connect_bd_net $rst $pin}
+# }
+# set seq_space [get_bd_addr_spaces -of_objects [get_bd_cells sequencer]]
+# foreach {core base} {conv 0x00010000 temporal 0x00020000 maba 0x00030000} {
+#     assign_bd_address -offset $base -range 64K -target_address_space $seq_space [get_bd_addr_segs $core/s_axi_control/Reg]
+# }
+Slave segment '/conv/s_axi_control/Reg' is being assigned into address space '/sequencer/M_AXI' at <0x0001_0000 [ 64K ]>.
+Slave segment '/temporal/s_axi_control/Reg' is being assigned into address space '/sequencer/M_AXI' at <0x0002_0000 [ 64K ]>.
+Slave segment '/maba/s_axi_control/Reg' is being assigned into address space '/sequencer/M_AXI' at <0x0003_0000 [ 64K ]>.
+# validate_bd_design
+INFO: [BD 5-943] Reserving offset range <0x0001_0000 [ 64K ]> from slave interface '/control/S00_AXI' to master interface '/control/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0002_0000 [ 64K ]> from slave interface '/control/S00_AXI' to master interface '/control/M01_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0003_0000 [ 64K ]> from slave interface '/control/S00_AXI' to master interface '/control/M02_AXI'. This will be used by smartconnect on path for routing.
+INFO: [xilinx.com:ip:smartconnect:1.0-1] ifan_pl_control_0: SmartConnect ifan_pl_control_0 is in Low-Area Mode.
+INFO: [BD 5-943] Reserving offset range <0x4000_0000 [ 256K ]> from slave interface '/feature/S00_AXI' to master interface '/feature/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x4000_0000 [ 256K ]> from slave interface '/feature/S01_AXI' to master interface '/feature/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x4000_0000 [ 256K ]> from slave interface '/feature/S02_AXI' to master interface '/feature/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x4000_0000 [ 256K ]> from slave interface '/feature/S03_AXI' to master interface '/feature/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x4000_0000 [ 256K ]> from slave interface '/feature/S04_AXI' to master interface '/feature/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x4000_0000 [ 256K ]> from slave interface '/feature/S05_AXI' to master interface '/feature/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [xilinx.com:ip:smartconnect:1.0-1] ifan_pl_feature_0: SmartConnect ifan_pl_feature_0 is in High-performance Mode.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S00_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S01_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S02_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S03_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S04_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S05_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S06_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S07_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S08_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S09_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S10_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S11_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S12_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S13_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S14_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_00/S15_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [xilinx.com:ip:smartconnect:1.0-1] ifan_pl_ddr_bank_00_0: SmartConnect ifan_pl_ddr_bank_00_0 is in High-performance Mode.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_01/S00_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_01/S01_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_01/S02_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/ddr_bank_01/S03_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [xilinx.com:ip:smartconnect:1.0-1] ifan_pl_ddr_bank_01_0: SmartConnect ifan_pl_ddr_bank_01_0 is in High-performance Mode.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/memory/S00_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [BD 5-943] Reserving offset range <0x0000_0000 [ 2G ]> from slave interface '/memory/S01_AXI' to master interface '/memory/M00_AXI'. This will be used by smartconnect on path for routing.
+INFO: [xilinx.com:ip:smartconnect:1.0-1] ifan_pl_memory_0: SmartConnect ifan_pl_memory_0 is in High-performance Mode.
+WARNING: [BD 41-2180] Resetting the memory initialization file of </scratch_ctrl_bram> to default.
+validate_bd_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1932.801 ; gain = 409.281 ; free physical = 21914 ; free virtual = 53841
+# save_bd_design
+Wrote  : </mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.srcs/sources_1/bd/ifan_pl/ifan_pl.bd> 
+# generate_target all [get_files ifan_pl.bd]
+INFO: [BD 41-1662] The design 'ifan_pl.bd' is already validated. Therefore parameter propagation will not be re-run.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S00_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S01_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S02_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S03_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S04_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_2_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S05_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_3_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S06_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_4_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S07_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_5_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S08_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_6_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S09_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S10_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S11_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S12_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_2_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S13_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_3_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S14_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_4_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S15_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_5_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_01/S00_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_6_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_01/S01_AXI_arlock'(1) to pin: '/temporal/m_axi_gmem1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_01/S02_AXI_arlock'(1) to pin: '/maba/m_axi_gmem1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_01/S03_AXI_awlock'(1) to pin: '/maba/m_axi_gmem2_AWLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S00_AXI_arlock'(1) to pin: '/conv/m_axi_gmem0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S01_AXI_awlock'(1) to pin: '/conv/m_axi_gmem2_AWLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S02_AXI_arlock'(1) to pin: '/temporal/m_axi_gmem0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S03_AXI_awlock'(1) to pin: '/temporal/m_axi_gmem2_AWLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S04_AXI_arlock'(1) to pin: '/maba/m_axi_gmem0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/scratch_ctrl_bram/addra'(32) to pin: '/scratch_ctrl/bram_addr_a'(18) - Only lower order bits will be connected.
+Verilog Output written to : /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S00_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S01_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S02_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S03_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S04_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_2_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S05_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_3_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S06_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_4_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S07_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_5_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S08_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_0_6_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S09_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S10_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S11_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S12_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_2_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S13_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_3_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S14_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_4_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_00/S15_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_5_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_01/S00_AXI_arlock'(1) to pin: '/conv/m_axi_gmem1_1_6_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_01/S01_AXI_arlock'(1) to pin: '/temporal/m_axi_gmem1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_01/S02_AXI_arlock'(1) to pin: '/maba/m_axi_gmem1_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/ddr_bank_01/S03_AXI_awlock'(1) to pin: '/maba/m_axi_gmem2_AWLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S00_AXI_arlock'(1) to pin: '/conv/m_axi_gmem0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S01_AXI_awlock'(1) to pin: '/conv/m_axi_gmem2_AWLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S02_AXI_arlock'(1) to pin: '/temporal/m_axi_gmem0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S03_AXI_awlock'(1) to pin: '/temporal/m_axi_gmem2_AWLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/feature/S04_AXI_arlock'(1) to pin: '/maba/m_axi_gmem0_ARLOCK'(2) - Only lower order bits will be connected.
+WARNING: [BD 41-2384] Width mismatch when connecting pin: '/scratch_ctrl_bram/addra'(32) to pin: '/scratch_ctrl/bram_addr_a'(18) - Only lower order bits will be connected.
+Verilog Output written to : /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/sim/ifan_pl.v
+Verilog Output written to : /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/hdl/ifan_pl_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block conv .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block temporal .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block maba .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block sequencer .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block commands .
+Exporting to file /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/bd_0/hw_handoff/ifan_pl_control_0.hwh
+Generated Hardware Definition File /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/bd_0/synth/ifan_pl_control_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block control .
+Exporting to file /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/bd_0/hw_handoff/ifan_pl_memory_0.hwh
+Generated Hardware Definition File /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/bd_0/synth/ifan_pl_memory_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block memory .
+Exporting to file /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/bd_0/hw_handoff/ifan_pl_ddr_bank_00_0.hwh
+Generated Hardware Definition File /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/bd_0/synth/ifan_pl_ddr_bank_00_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ddr_bank_00 .
+Exporting to file /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/bd_0/hw_handoff/ifan_pl_ddr_bank_01_0.hwh
+Generated Hardware Definition File /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/bd_0/synth/ifan_pl_ddr_bank_01_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ddr_bank_01 .
+Exporting to file /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/bd_0/hw_handoff/ifan_pl_feature_0.hwh
+Generated Hardware Definition File /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/bd_0/synth/ifan_pl_feature_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block feature .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block scratch_ctrl .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block scratch_ctrl_bram .
+Exporting to file /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/hw_handoff/ifan_pl.hwh
+Generated Hardware Definition File /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.hwdef
+generate_target: Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2107.270 ; gain = 174.469 ; free physical = 21543 ; free virtual = 53637
+# make_wrapper -files [get_files ifan_pl.bd] -top -import
+# set_property top ifan_pl_wrapper [current_fileset]
+# set_property STEPS.SYNTH_DESIGN.ARGS.FLATTEN_HIERARCHY rebuilt [get_runs synth_1]
+# set xdc [open [file join $out clock.xdc] w]
+# puts $xdc {create_clock -name ap_clk -period 5.000 [get_ports aclk]}
+# close $xdc
+# add_files -fileset constrs_1 [file join $out clock.xdc]
+# launch_runs synth_1 -jobs 4
+INFO: [IP_Flow 19-6930] IPCACHE: runCacheChecks() number of threads = 8
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_commands_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_control_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_conv_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_ddr_bank_00_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_ddr_bank_01_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_feature_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_maba_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_memory_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_scratch_ctrl_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_scratch_ctrl_bram_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP ifan_pl_temporal_0
+INFO: [IP_Flow 19-8020] IPCACHE: runCacheChecks() calling threadPool finishWork()
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_commands_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_control_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_conv_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_ddr_bank_00_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_ddr_bank_01_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_feature_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_maba_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_memory_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_scratch_ctrl_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_temporal_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ifan_pl_scratch_ctrl_bram_0
+WARNING: [Vivado 12-7122] Auto Incremental Compile:: No reference checkpoint was found in run synth_1. Auto-incremental flow will not be run, the standard flow will be run instead.
+[Fri Nov 20 17:47:39 2026] Launched ifan_pl_ddr_bank_00_0_synth_1, ifan_pl_scratch_ctrl_0_synth_1, ifan_pl_memory_0_synth_1, ifan_pl_scratch_ctrl_bram_0_synth_1, ifan_pl_feature_0_synth_1, ifan_pl_control_0_synth_1, ifan_pl_ddr_bank_01_0_synth_1, ifan_pl_temporal_0_synth_1, ifan_pl_maba_0_synth_1, ifan_pl_sequencer_0_synth_1, ifan_pl_commands_0_synth_1, ifan_pl_conv_0_synth_1...
+Run output will be captured here:
+ifan_pl_ddr_bank_00_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_ddr_bank_00_0_synth_1/runme.log
+ifan_pl_scratch_ctrl_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_scratch_ctrl_0_synth_1/runme.log
+ifan_pl_memory_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_memory_0_synth_1/runme.log
+ifan_pl_scratch_ctrl_bram_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_scratch_ctrl_bram_0_synth_1/runme.log
+ifan_pl_feature_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_feature_0_synth_1/runme.log
+ifan_pl_control_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_control_0_synth_1/runme.log
+ifan_pl_ddr_bank_01_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_ddr_bank_01_0_synth_1/runme.log
+ifan_pl_temporal_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_temporal_0_synth_1/runme.log
+ifan_pl_maba_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_maba_0_synth_1/runme.log
+ifan_pl_sequencer_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_sequencer_0_synth_1/runme.log
+ifan_pl_commands_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_commands_0_synth_1/runme.log
+ifan_pl_conv_0_synth_1: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/ifan_pl_conv_0_synth_1/runme.log
+[Fri Nov 20 17:47:39 2026] Launched synth_1...
+Run output will be captured here: /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/runme.log
+# wait_on_run synth_1
+[Fri Nov 20 17:47:39 2026] Waiting for synth_1 to finish...
+
+*** Running vivado
+    with args -log ifan_pl_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source ifan_pl_wrapper.tcl
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Fri Nov 20 17:56:47 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source ifan_pl_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/mnt/disk2/cmm/IFAN_Edge_outputs/pl_accel_tG5DnS/packages_p2/conv'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/packages/temporal_o1'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/mnt/disk2/cmm/IFAN_Edge_outputs/pl_accel_tG5DnS/packages_p2/maba'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/Vivado/2024.2/data/ip'.
+add_files: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1445.531 ; gain = 37.086 ; free physical = 23720 ; free virtual = 53186
+Command: synth_design -top ifan_pl_wrapper -part xczu7ev-ffvc1156-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3302740
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2774.398 ; gain = 123.688 ; free physical = 22215 ; free virtual = 51683
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_wrapper' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.srcs/sources_1/imports/hdl/ifan_pl_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:13]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_commands_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_commands_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_commands_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_commands_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_control_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_control_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_control_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_control_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'ifan_pl_control_0' is unconnected for instance 'control' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:851]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'ifan_pl_control_0' is unconnected for instance 'control' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:851]
+WARNING: [Synth 8-7071] port 'M01_AXI_awprot' of module 'ifan_pl_control_0' is unconnected for instance 'control' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:851]
+WARNING: [Synth 8-7071] port 'M01_AXI_arprot' of module 'ifan_pl_control_0' is unconnected for instance 'control' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:851]
+WARNING: [Synth 8-7071] port 'M02_AXI_awprot' of module 'ifan_pl_control_0' is unconnected for instance 'control' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:851]
+WARNING: [Synth 8-7071] port 'M02_AXI_arprot' of module 'ifan_pl_control_0' is unconnected for instance 'control' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:851]
+WARNING: [Synth 8-7023] instance 'control' of module 'ifan_pl_control_0' has 78 connections declared, but only 72 given [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:851]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_conv_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_conv_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_conv_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_conv_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_ARREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWADDR' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWBURST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWCACHE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWLEN' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWLOCK' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWPROT' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWQOS' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWSIZE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_AWVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_BREADY' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WDATA' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WLAST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WSTRB' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem0_WVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_ARREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWADDR' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWBURST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWCACHE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWLEN' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWLOCK' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWPROT' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWQOS' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWSIZE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_AWVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_BREADY' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_WDATA' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_WID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_WLAST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_WSTRB' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_0_WVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_ARREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWADDR' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWBURST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWCACHE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWLEN' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWLOCK' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWPROT' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWQOS' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWSIZE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_AWVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_BREADY' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_WDATA' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_WID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_WLAST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_WSTRB' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_1_WVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_ARREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWADDR' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWBURST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWCACHE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWLEN' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWLOCK' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWPROT' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWQOS' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWSIZE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_AWVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_BREADY' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_WDATA' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_WID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_WLAST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_WSTRB' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_2_WVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_ARREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWADDR' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWBURST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWCACHE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWLEN' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWLOCK' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWPROT' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWQOS' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWSIZE' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_AWVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_BREADY' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_WDATA' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_WID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_WLAST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_WSTRB' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_3_WVALID' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_4_ARREGION' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_4_AWADDR' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+WARNING: [Synth 8-7071] port 'm_axi_gmem1_0_4_AWBURST' of module 'ifan_pl_conv_0' is unconnected for instance 'conv' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+INFO: [Common 17-14] Message 'Synth 8-7071' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-7023] instance 'conv' of module 'ifan_pl_conv_0' has 780 connections declared, but only 441 given [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:924]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_ddr_bank_00_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_ddr_bank_00_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_ddr_bank_00_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_ddr_bank_00_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_ddr_bank_01_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_ddr_bank_01_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_ddr_bank_01_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_ddr_bank_01_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_feature_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_feature_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_feature_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_feature_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'feature' of module 'ifan_pl_feature_0' has 159 connections declared, but only 157 given [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:1776]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_maba_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_maba_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_maba_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_maba_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'maba' of module 'ifan_pl_maba_0' has 140 connections declared, but only 89 given [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:1934]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_memory_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_memory_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_memory_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_memory_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_scratch_ctrl_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_scratch_ctrl_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_scratch_ctrl_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_scratch_ctrl_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_scratch_ctrl_bram_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_scratch_ctrl_bram_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_scratch_ctrl_bram_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_scratch_ctrl_bram_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'scratch_ctrl_bram' of module 'ifan_pl_scratch_ctrl_bram_0' has 8 connections declared, but only 7 given [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:2162]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_sequencer_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_sequencer_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_sequencer_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_sequencer_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ifan_pl_temporal_0' [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_temporal_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_temporal_0' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/.Xil/Vivado-3302643-1088/realtime/ifan_pl_temporal_0_stub.v:6]
+WARNING: [Synth 8-7023] instance 'temporal' of module 'ifan_pl_temporal_0' has 140 connections declared, but only 89 given [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:2197]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/synth/ifan_pl.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'ifan_pl_wrapper' (0#1) [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.srcs/sources_1/imports/hdl/ifan_pl_wrapper.v:13]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2866.367 ; gain = 215.656 ; free physical = 22100 ; free virtual = 51570
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2872.305 ; gain = 221.594 ; free physical = 22100 ; free virtual = 51569
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2872.305 ; gain = 221.594 ; free physical = 22100 ; free virtual = 51569
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2872.305 ; gain = 0.000 ; free physical = 22100 ; free virtual = 51569
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_conv_0/ifan_pl_conv_0/ifan_pl_conv_0_in_context.xdc] for cell 'ifan_pl_i/conv'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_conv_0/ifan_pl_conv_0/ifan_pl_conv_0_in_context.xdc] for cell 'ifan_pl_i/conv'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_temporal_0/ifan_pl_temporal_0/ifan_pl_temporal_0_in_context.xdc] for cell 'ifan_pl_i/temporal'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_temporal_0/ifan_pl_temporal_0/ifan_pl_temporal_0_in_context.xdc] for cell 'ifan_pl_i/temporal'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_maba_0/ifan_pl_maba_0/ifan_pl_maba_0_in_context.xdc] for cell 'ifan_pl_i/maba'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_maba_0/ifan_pl_maba_0/ifan_pl_maba_0_in_context.xdc] for cell 'ifan_pl_i/maba'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_sequencer_0/ifan_pl_sequencer_0/ifan_pl_sequencer_0_in_context.xdc] for cell 'ifan_pl_i/sequencer'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_sequencer_0/ifan_pl_sequencer_0/ifan_pl_sequencer_0_in_context.xdc] for cell 'ifan_pl_i/sequencer'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_commands_0/ifan_pl_commands_0/ifan_pl_commands_0_in_context.xdc] for cell 'ifan_pl_i/commands'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_commands_0/ifan_pl_commands_0/ifan_pl_commands_0_in_context.xdc] for cell 'ifan_pl_i/commands'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/ifan_pl_control_0/ifan_pl_control_0_in_context.xdc] for cell 'ifan_pl_i/control'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/ifan_pl_control_0/ifan_pl_control_0_in_context.xdc] for cell 'ifan_pl_i/control'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/ifan_pl_memory_0/ifan_pl_memory_0_in_context.xdc] for cell 'ifan_pl_i/memory'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/ifan_pl_memory_0/ifan_pl_memory_0_in_context.xdc] for cell 'ifan_pl_i/memory'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/ifan_pl_ddr_bank_00_0/ifan_pl_ddr_bank_00_0_in_context.xdc] for cell 'ifan_pl_i/ddr_bank_00'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/ifan_pl_ddr_bank_00_0/ifan_pl_ddr_bank_00_0_in_context.xdc] for cell 'ifan_pl_i/ddr_bank_00'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/ifan_pl_ddr_bank_01_0/ifan_pl_ddr_bank_01_0_in_context.xdc] for cell 'ifan_pl_i/ddr_bank_01'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/ifan_pl_ddr_bank_01_0/ifan_pl_ddr_bank_01_0_in_context.xdc] for cell 'ifan_pl_i/ddr_bank_01'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/ifan_pl_feature_0/ifan_pl_feature_0_in_context.xdc] for cell 'ifan_pl_i/feature'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/ifan_pl_feature_0/ifan_pl_feature_0_in_context.xdc] for cell 'ifan_pl_i/feature'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_scratch_ctrl_0/ifan_pl_scratch_ctrl_0/ifan_pl_scratch_ctrl_0_in_context.xdc] for cell 'ifan_pl_i/scratch_ctrl'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_scratch_ctrl_0/ifan_pl_scratch_ctrl_0/ifan_pl_scratch_ctrl_0_in_context.xdc] for cell 'ifan_pl_i/scratch_ctrl'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_scratch_ctrl_bram_0/ifan_pl_scratch_ctrl_bram_0/ifan_pl_scratch_ctrl_bram_0_in_context.xdc] for cell 'ifan_pl_i/scratch_ctrl_bram'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_scratch_ctrl_bram_0/ifan_pl_scratch_ctrl_bram_0/ifan_pl_scratch_ctrl_bram_0_in_context.xdc] for cell 'ifan_pl_i/scratch_ctrl_bram'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/clock.xdc]
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/clock.xdc]
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2927.230 ; gain = 0.000 ; free physical = 22075 ; free virtual = 51544
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2927.230 ; gain = 0.000 ; free physical = 22075 ; free virtual = 51544
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'ifan_pl_i/scratch_ctrl_bram' at clock pin 'clka' is different from the actual clock period '5.000', this can lead to different synthesis results.
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2927.230 ; gain = 276.520 ; free physical = 22062 ; free virtual = 51532
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2935.234 ; gain = 284.523 ; free physical = 22062 ; free virtual = 51532
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/conv. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/temporal. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/maba. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/sequencer. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/commands. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/control. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/memory. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/ddr_bank_00. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/ddr_bank_01. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/feature. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/scratch_ctrl. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for ifan_pl_i/scratch_ctrl_bram. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2935.234 ; gain = 284.523 ; free physical = 22062 ; free virtual = 51532
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2935.234 ; gain = 284.523 ; free physical = 22057 ; free virtual = 51528
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2935.234 ; gain = 284.523 ; free physical = 22052 ; free virtual = 51529
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 3568.902 ; gain = 918.191 ; free physical = 21448 ; free virtual = 50925
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 3569.902 ; gain = 919.191 ; free physical = 21447 ; free virtual = 50924
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 3583.762 ; gain = 933.051 ; free physical = 21434 ; free virtual = 50911
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 3748.574 ; gain = 1097.863 ; free physical = 21288 ; free virtual = 50765
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 3748.574 ; gain = 1097.863 ; free physical = 21287 ; free virtual = 50764
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 3748.574 ; gain = 1097.863 ; free physical = 21287 ; free virtual = 50764
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 3748.574 ; gain = 1097.863 ; free physical = 21287 ; free virtual = 50764
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 3748.574 ; gain = 1097.863 ; free physical = 21287 ; free virtual = 50764
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3748.574 ; gain = 1097.863 ; free physical = 21286 ; free virtual = 50763
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------------------+----------+
+|      |BlackBox name               |Instances |
++------+----------------------------+----------+
+|1     |ifan_pl_commands_0          |         1|
+|2     |ifan_pl_control_0           |         1|
+|3     |ifan_pl_conv_0              |         1|
+|4     |ifan_pl_ddr_bank_00_0       |         1|
+|5     |ifan_pl_ddr_bank_01_0       |         1|
+|6     |ifan_pl_feature_0           |         1|
+|7     |ifan_pl_maba_0              |         1|
+|8     |ifan_pl_memory_0            |         1|
+|9     |ifan_pl_scratch_ctrl_0      |         1|
+|10    |ifan_pl_scratch_ctrl_bram_0 |         1|
+|11    |ifan_pl_sequencer_0         |         1|
+|12    |ifan_pl_temporal_0          |         1|
++------+----------------------------+----------+
+
+Report Cell Usage: 
++------+--------------------------+------+
+|      |Cell                      |Count |
++------+--------------------------+------+
+|1     |ifan_pl_commands          |     1|
+|2     |ifan_pl_control           |     1|
+|3     |ifan_pl_conv              |     1|
+|4     |ifan_pl_ddr_bank_00       |     1|
+|5     |ifan_pl_ddr_bank_01       |     1|
+|6     |ifan_pl_feature           |     1|
+|7     |ifan_pl_maba              |     1|
+|8     |ifan_pl_memory            |     1|
+|9     |ifan_pl_scratch_ctrl      |     1|
+|10    |ifan_pl_scratch_ctrl_bram |     1|
+|11    |ifan_pl_sequencer         |     1|
+|12    |ifan_pl_temporal          |     1|
+|13    |IBUF                      |   329|
+|14    |OBUF                      |   201|
++------+--------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3748.574 ; gain = 1097.863 ; free physical = 21286 ; free virtual = 50763
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 3748.574 ; gain = 1042.938 ; free physical = 21284 ; free virtual = 50761
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:21 . Memory (MB): peak = 3748.574 ; gain = 1097.863 ; free physical = 21284 ; free virtual = 50761
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3748.574 ; gain = 0.000 ; free physical = 21453 ; free virtual = 50930
+INFO: [Netlist 29-17] Analyzing 329 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3748.574 ; gain = 0.000 ; free physical = 21451 ; free virtual = 50928
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 329 instances were transformed.
+  IBUF => IBUF (IBUFCTRL, INBUF): 329 instances
+
+Synth Design complete | Checksum: 62052a2e
+INFO: [Common 17-83] Releasing license: Synthesis
+49 Infos, 108 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:29 ; elapsed = 00:00:28 . Memory (MB): peak = 3748.574 ; gain = 2303.043 ; free physical = 21452 ; free virtual = 50929
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3050.870; main = 2864.192; forked = 267.127
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4605.590; main = 3680.766; forked = 924.824
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3748.574 ; gain = 0.000 ; free physical = 21452 ; free virtual = 50929
+INFO: [Common 17-1381] The checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.runs/synth_1/ifan_pl_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file ifan_pl_wrapper_utilization_synth.rpt -pb ifan_pl_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 20 17:57:27 2026...
+[Fri Nov 20 17:57:38 2026] synth_1 finished
+wait_on_runs: Time (s): cpu = 00:27:42 ; elapsed = 00:09:58 . Memory (MB): peak = 2355.391 ; gain = 0.000 ; free physical = 24032 ; free virtual = 53501
+# if {[get_property PROGRESS [get_runs synth_1]] ne "100%"} {error "integrated synthesis failed"}
+# open_run synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xczu7ev-ffvc1156-2-e
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_commands_0/ifan_pl_commands_0.dcp' for cell 'ifan_pl_i/commands'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/ifan_pl_control_0.dcp' for cell 'ifan_pl_i/control'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_conv_0/ifan_pl_conv_0.dcp' for cell 'ifan_pl_i/conv'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/ifan_pl_ddr_bank_00_0.dcp' for cell 'ifan_pl_i/ddr_bank_00'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/ifan_pl_ddr_bank_01_0.dcp' for cell 'ifan_pl_i/ddr_bank_01'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/ifan_pl_feature_0.dcp' for cell 'ifan_pl_i/feature'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_maba_0/ifan_pl_maba_0.dcp' for cell 'ifan_pl_i/maba'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/ifan_pl_memory_0.dcp' for cell 'ifan_pl_i/memory'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_scratch_ctrl_0/ifan_pl_scratch_ctrl_0.dcp' for cell 'ifan_pl_i/scratch_ctrl'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_scratch_ctrl_bram_0/ifan_pl_scratch_ctrl_bram_0.dcp' for cell 'ifan_pl_i/scratch_ctrl_bram'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_sequencer_0/ifan_pl_sequencer_0.dcp' for cell 'ifan_pl_i/sequencer'
+INFO: [Project 1-454] Reading design checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_temporal_0/ifan_pl_temporal_0.dcp' for cell 'ifan_pl_i/temporal'
+Netlist sorting complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 3396.703 ; gain = 6.000 ; free physical = 22755 ; free virtual = 52224
+INFO: [Netlist 29-17] Analyzing 19242 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 3 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/bd_0/ip/ip_1/bd_4e5f_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/control/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/bd_0/ip/ip_1/bd_4e5f_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/control/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/bd_0/ip/ip_1/bd_4e5f_psr_aclk_0.xdc] for cell 'ifan_pl_i/control/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/bd_0/ip/ip_1/bd_4e5f_psr_aclk_0.xdc] for cell 'ifan_pl_i/control/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/smartconnect.xdc] for cell 'ifan_pl_i/control/inst'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_control_0/smartconnect.xdc] for cell 'ifan_pl_i/control/inst'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/bd_0/ip/ip_1/bd_fa22_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/memory/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/bd_0/ip/ip_1/bd_fa22_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/memory/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/bd_0/ip/ip_1/bd_fa22_psr_aclk_0.xdc] for cell 'ifan_pl_i/memory/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/bd_0/ip/ip_1/bd_fa22_psr_aclk_0.xdc] for cell 'ifan_pl_i/memory/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/smartconnect.xdc] for cell 'ifan_pl_i/memory/inst'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_memory_0/smartconnect.xdc] for cell 'ifan_pl_i/memory/inst'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/bd_0/ip/ip_1/bd_9a0e_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/ddr_bank_00/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/bd_0/ip/ip_1/bd_9a0e_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/ddr_bank_00/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/bd_0/ip/ip_1/bd_9a0e_psr_aclk_0.xdc] for cell 'ifan_pl_i/ddr_bank_00/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/bd_0/ip/ip_1/bd_9a0e_psr_aclk_0.xdc] for cell 'ifan_pl_i/ddr_bank_00/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/smartconnect.xdc] for cell 'ifan_pl_i/ddr_bank_00/inst'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_00_0/smartconnect.xdc] for cell 'ifan_pl_i/ddr_bank_00/inst'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/bd_0/ip/ip_1/bd_5a5f_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/ddr_bank_01/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/bd_0/ip/ip_1/bd_5a5f_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/ddr_bank_01/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/bd_0/ip/ip_1/bd_5a5f_psr_aclk_0.xdc] for cell 'ifan_pl_i/ddr_bank_01/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/bd_0/ip/ip_1/bd_5a5f_psr_aclk_0.xdc] for cell 'ifan_pl_i/ddr_bank_01/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/smartconnect.xdc] for cell 'ifan_pl_i/ddr_bank_01/inst'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_ddr_bank_01_0/smartconnect.xdc] for cell 'ifan_pl_i/ddr_bank_01/inst'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/bd_0/ip/ip_1/bd_cf7c_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/feature/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/bd_0/ip/ip_1/bd_cf7c_psr_aclk_0_board.xdc] for cell 'ifan_pl_i/feature/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/bd_0/ip/ip_1/bd_cf7c_psr_aclk_0.xdc] for cell 'ifan_pl_i/feature/inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/bd_0/ip/ip_1/bd_cf7c_psr_aclk_0.xdc] for cell 'ifan_pl_i/feature/inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/smartconnect.xdc] for cell 'ifan_pl_i/feature/inst'
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/ifan_integrated.gen/sources_1/bd/ifan_pl/ip/ifan_pl_feature_0/smartconnect.xdc] for cell 'ifan_pl_i/feature/inst'
+Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/clock.xdc]
+Finished Parsing XDC File [/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/clock.xdc]
+INFO: [Project 1-1714] 414 XPM XDC files have been applied to the design.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 5476.883 ; gain = 0.000 ; free physical = 20880 ; free virtual = 50349
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 11638 instances were transformed.
+  DSP48E1 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 10 instances
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 356 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 329 instances
+  RAM128X1D => RAM128X1D (MUXF7(x2), RAMD64E(x4)): 108 instances
+  RAM128X1S => RAM128X1S (MUXF7, RAMS64E(x2)): 712 instances
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 2437 instances
+  RAM16X1S => RAM32X1S (RAMS32): 5588 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 10 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 564 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 112 instances
+  RAM32X1S => RAM32X1S (RAMS32): 592 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 108 instances
+  RAM64X1S => RAM64X1S (RAMS64E): 712 instances
+
+open_run: Time (s): cpu = 00:01:30 ; elapsed = 00:01:03 . Memory (MB): peak = 5476.883 ; gain = 3121.492 ; free physical = 20878 ; free virtual = 50347
+# report_utilization -hierarchical -file [file join $out utilization_hier.rpt]
+# report_utilization -file [file join $out utilization.rpt]
+# report_timing_summary -file [file join $out timing_synth.rpt]
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Temperature grade: E, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 8 CPUs
+report_timing_summary: Time (s): cpu = 00:01:28 ; elapsed = 00:00:28 . Memory (MB): peak = 6367.750 ; gain = 890.867 ; free physical = 19938 ; free virtual = 49410
+# write_checkpoint -force [file join $out integrated_synth.dcp]
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.29 . Memory (MB): peak = 6416.945 ; gain = 17.180 ; free physical = 19901 ; free virtual = 49413
+INFO: [Common 17-1381] The checkpoint '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/hierarchy_o1/integrated_synth.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:16 ; elapsed = 00:00:11 . Memory (MB): peak = 6440.688 ; gain = 72.938 ; free physical = 19846 ; free virtual = 49375
+# exit
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 20 17:59:23 2026...

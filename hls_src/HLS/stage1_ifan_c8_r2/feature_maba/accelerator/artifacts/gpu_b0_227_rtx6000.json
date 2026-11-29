@@ -1,0 +1,104 @@
+{
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "input_boundary": "precomputed PHAT/LMS feature maps to DOA",
+  "input_ablation_mode": "phat_only; LMS plane explicitly zeroed",
+  "frames": 227,
+  "recordings": [
+    {
+      "recording": "task1_recording1",
+      "frames": 22,
+      "input_shape_bcthw": [
+        1,
+        2,
+        22,
+        5,
+        4,
+        8
+      ],
+      "repeats": 10,
+      "median_ms_including_h2d_inference_d2h": 21.05041907634586,
+      "mean_ms_including_h2d_inference_d2h": 20.63698568381369,
+      "samples_ms": [
+        19.446993013843894,
+        19.398228963837028,
+        19.252026919275522,
+        21.36949193663895,
+        21.157636074349284,
+        21.25609084032476,
+        20.943202078342438,
+        21.635296987369657,
+        20.714560989290476,
+        21.196329034864902
+      ],
+      "max_abs_coord_error_vs_golden": 3.2782554626464844e-07
+    },
+    {
+      "recording": "task3_recording1",
+      "frames": 103,
+      "input_shape_bcthw": [
+        1,
+        2,
+        103,
+        5,
+        4,
+        8
+      ],
+      "repeats": 10,
+      "median_ms_including_h2d_inference_d2h": 24.143034010194242,
+      "mean_ms_including_h2d_inference_d2h": 24.19125868473202,
+      "samples_ms": [
+        24.192353943362832,
+        24.132854072377086,
+        24.050670908764005,
+        24.099505972117186,
+        24.492440978065133,
+        24.4341311044991,
+        24.1532139480114,
+        24.0217219106853,
+        24.361114017665386,
+        23.97457999177277
+      ],
+      "max_abs_coord_error_vs_golden": 5.587935447692871e-07
+    },
+    {
+      "recording": "task5_recording1",
+      "frames": 102,
+      "input_shape_bcthw": [
+        1,
+        2,
+        102,
+        5,
+        4,
+        8
+      ],
+      "repeats": 10,
+      "median_ms_including_h2d_inference_d2h": 23.86858349200338,
+      "mean_ms_including_h2d_inference_d2h": 23.903854237869382,
+      "samples_ms": [
+        23.869963828474283,
+        23.86720315553248,
+        23.85035902261734,
+        24.197987047955394,
+        23.860546061769128,
+        23.915268015116453,
+        23.96390214562416,
+        23.642684100195765,
+        23.858102038502693,
+        24.012526962906122
+      ],
+      "max_abs_coord_error_vs_golden": 7.987022399902344e-06
+    }
+  ],
+  "sum_of_recording_medians_ms": 69.06203657854348,
+  "device": "Quadro RTX 6000",
+  "torch_version": "2.3.1+cu121",
+  "timing_scope": "host input tensor to device, full frozen B0 forward, synchronized output tensor to host; model/checkpoint loading and feature preparation excluded",
+  "warmup_per_recording": 2,
+  "gpu_snapshot_before": {
+    "query": "Quadro RTX 6000, 8, 389"
+  },
+  "gpu_snapshot_after": {
+    "query": "Quadro RTX 6000, 34, 601"
+  },
+  "note": "Run when the GPU is otherwise idle; snapshots help identify contention but do not correct for it."
+}

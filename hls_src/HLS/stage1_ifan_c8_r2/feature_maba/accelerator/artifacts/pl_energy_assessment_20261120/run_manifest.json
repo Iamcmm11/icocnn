@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-20",
+  "tool": "Vivado 2024.2",
+  "part": "xczu7ev-ffvc1156-2-e",
+  "target_clock_ns": 5.0,
+  "flow_stage": "post-synthesis vectorless report_power; no placement/routing",
+  "checkpoint": {
+    "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/integrated_synth.dcp",
+    "sha256": "bae2782174f5f386e569d65b7535dd9f21db08e6941a989d123d51075dfd4f66"
+  },
+  "hierarchy_report": {
+    "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/utilization.rpt",
+    "sha256": "50d0e9b2c4eb4b9427674349cc499d11dac97509d1e999307e6e8c6c2689079e"
+  },
+  "power_reports": {
+    "6p25": {
+      "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/power_toggle_6p25.rpt",
+      "sha256": "9197efc24aa8e8fee0d9f31dfcc5e360d3e8969dbff15a38f40cd1cf7ffc950a"
+    },
+    "12p5": {
+      "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/power_toggle_12p5.rpt",
+      "sha256": "4e2f4c757367456a2c2b7a0ddafb65337af58d53b48b7aa43d6cf36e18921223"
+    },
+    "25p0": {
+      "path": "/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/reports/power_toggle_25p0.rpt",
+      "sha256": "55cb42ea59a460c1cf5b04ed09b39dd2548fae4ebe243d71677e45319641293f"
+    }
+  },
+  "source_identity": {
+    "power_tcl_sha256": "1fab5fd8a187034433e95fd8c9780dd38e94d248e376949d52c9e0ed142bc1cc",
+    "analyzer_sha256": "db6d9e5a981fc2921f8c26a56d89d6cfa3681f422216e151a4d462ddbcae8484",
+    "corrected_temporal_source_sha256": "be644681eb472e62acaaebbd3f17c4bd228d70a037585cf84de61789980b319a"
+  },
+  "summary_identity": {
+    "power_total_w": [
+      3.675,
+      3.688,
+      3.712
+    ],
+    "standalone_cycle_budget_s": 1.38185541,
+    "cycle_budget_is_integrated_transaction": false
+  },
+  "gpu_gtx1650_measurement": null,
+  "fpga_board_measurement": null
+}

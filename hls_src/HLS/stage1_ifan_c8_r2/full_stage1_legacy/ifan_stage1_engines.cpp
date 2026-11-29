@@ -162,6 +162,57 @@ static void stage_ico_main_weight_tile(
     }
 }
 
+static void stage_ico_main_weight_tile_compact(
+    const data_t weight[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_NEIGHBORS],
+    int co_base,
+    int ro,
+    weight_t staged_weight[IFAN_OC_TILE][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_H * IFAN_KERNEL_W],
+    bool staged_valid[IFAN_OC_TILE][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_H * IFAN_KERNEL_W]
+) {
+    static const signed char tap_index[IFAN_R_FULL][IFAN_KERNEL_H * IFAN_KERNEL_W] = {
+        {5, 4, -1, 6, 0, 3, -1, 1, 2},
+        {4, 3, -1, 5, 0, 2, -1, 6, 1},
+        {3, 2, -1, 4, 0, 1, -1, 5, 6},
+        {2, 1, -1, 3, 0, 6, -1, 4, 5},
+        {1, 6, -1, 2, 0, 5, -1, 3, 4},
+        {6, 5, -1, 1, 0, 4, -1, 2, 3}
+    };
+#pragma HLS ARRAY_PARTITION variable=tap_index complete dim=0
+    for (int coo = 0; coo < IFAN_OC_TILE; ++coo) {
+#pragma HLS UNROLL
+        const int co = co_base + coo;
+        for (int ci = 0; ci < IFAN_BRANCH_CHANNELS; ++ci) {
+            for (int ri = 0; ri < IFAN_R_FULL; ++ri) {
+                const int source_ri = (ri - ro + IFAN_R_FULL) % IFAN_R_FULL;
+                for (int k = 0; k < IFAN_KERNEL_H * IFAN_KERNEL_W; ++k) {
+#pragma HLS PIPELINE II=1
+                    const int source_k = tap_index[ro][k];
+                    const bool valid = source_k >= 0;
+                    staged_valid[coo][ci][ri][k] = valid;
+                    staged_weight[coo][ci][ri][k] = valid
+                        ? to_weight_t(weight[co][ci][source_ri][source_k])
+                        : static_cast<weight_t>(0);
+                }
+            }
+        }
+    }
+}
+
+#ifdef IFAN_R1_CACHE_CONV_WEIGHT
+static int r1_weight_tap(int ro, int k) {
+#pragma HLS INLINE
+    // Seven cells of the embedded 3x3 stencil. The outer rotation changes
+    // the source tap but not the order of arithmetic within a stencil.
+    const int taps[6][9] = {
+        {5, 4, -1, 6, 0, 3, -1, 1, 2}, {4, 3, -1, 5, 0, 2, -1, 6, 1},
+        {3, 2, -1, 4, 0, 1, -1, 5, 6}, {2, 1, -1, 3, 0, 6, -1, 4, 5},
+        {1, 6, -1, 2, 0, 5, -1, 3, 4}, {6, 5, -1, 1, 0, 4, -1, 2, 3}
+    };
+#pragma HLS ARRAY_PARTITION variable=taps complete dim=0
+    return taps[ro][k];
+}
+#endif
+
 static void stage_temporal_weight_tile(
     const data_t weight[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_TEMPORAL_KERNEL],
     int co_base,
@@ -397,14 +448,18 @@ static void smooth_output_r2_frame(
 static void smooth_output_r1_frame(
     data_t x[IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1]
 ) {
+#pragma HLS INLINE off
     for (int co = 0; co < IFAN_BRANCH_CHANNELS; co++) {
+#pragma HLS PIPELINE off
         data_t north[IFAN_CHARTS];
         data_t south[IFAN_CHARTS];
         for (int ch = 0; ch < IFAN_CHARTS; ch++) {
+#pragma HLS PIPELINE off
             const int prev_ch = (ch - 1 + IFAN_CHARTS) % IFAN_CHARTS;
             acc_t north_sum = 0;
             acc_t south_sum = 0;
             for (int ro = 0; ro < IFAN_R_FULL; ro++) {
+#pragma HLS PIPELINE off
                 north_sum += static_cast<acc_t>(x[co][ro][ch][1][0]);
                 north_sum += static_cast<acc_t>(x[co][ro][ch][1][1]);
                 north_sum += static_cast<acc_t>(x[co][ro][ch][0][1]);
@@ -841,14 +896,28 @@ void ico_conv_r2_main_engine(
     }
 }
 
-void ico_conv_r1_main_engine(
+template <bool USE_INDEX_TABLE>
+static void ico_conv_r1_main_engine_impl(
     data_t input[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
     const data_t weight[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_NEIGHBORS],
     const data_t bias[IFAN_BRANCH_CHANNELS],
-    const int kernel_idx[IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][9][4],
     const int reorder_idx[IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1 + 2][IFAN_W_R1 + 2],
-    data_t output[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1]
+    data_t output[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    const int kernel_idx[IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][9][4] = nullptr
 ) {
+#ifdef IFAN_R1_CACHE_CONV_WEIGHT
+    static_assert(!USE_INDEX_TABLE, "Index-table ablation must keep the no-cache baseline");
+    weight_t weights[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_NEIGHBORS];
+#pragma HLS ARRAY_PARTITION variable=weights cyclic factor=IFAN_OC_TILE dim=1
+#pragma HLS ARRAY_PARTITION variable=weights complete dim=4
+    for (int co = 0; co < IFAN_BRANCH_CHANNELS; ++co)
+        for (int ci = 0; ci < IFAN_BRANCH_CHANNELS; ++ci)
+            for (int ri = 0; ri < IFAN_R_FULL; ++ri)
+                for (int k = 0; k < IFAN_KERNEL_NEIGHBORS; ++k) {
+#pragma HLS PIPELINE II=1
+                    weights[co][ci][ri][k] = to_weight_t(weight[co][ci][ri][k]);
+                }
+#endif
 #pragma HLS ARRAY_PARTITION variable=weight cyclic factor=IFAN_OC_PAR_FACTOR dim=1
 #pragma HLS ARRAY_PARTITION variable=weight complete dim=4
 #pragma HLS ARRAY_PARTITION variable=bias cyclic factor=IFAN_OC_PAR_FACTOR dim=1
@@ -891,15 +960,39 @@ void ico_conv_r1_main_engine(
 #pragma HLS ARRAY_PARTITION variable=ri_partial complete dim=4
 #pragma HLS ARRAY_PARTITION variable=ri_partial complete dim=5
 
+#ifndef IFAN_R1_CACHE_CONV_WEIGHT
                     weight_t staged_weight[IFAN_OC_TILE][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_H * IFAN_KERNEL_W];
                     bool staged_valid[IFAN_OC_TILE][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_H * IFAN_KERNEL_W];
 #pragma HLS ARRAY_PARTITION variable=staged_weight complete dim=1
 #pragma HLS ARRAY_PARTITION variable=staged_weight complete dim=4
 #pragma HLS ARRAY_PARTITION variable=staged_valid complete dim=1
 #pragma HLS ARRAY_PARTITION variable=staged_valid complete dim=4
-                    stage_ico_main_weight_tile(weight, kernel_idx, co_base, ro, staged_weight, staged_valid);
+                    if (USE_INDEX_TABLE)
+                        stage_ico_main_weight_tile(weight, kernel_idx, co_base, ro, staged_weight, staged_valid);
+                    else
+                        stage_ico_main_weight_tile_compact(weight, co_base, ro, staged_weight, staged_valid);
+#endif
 
                     for (int ri = 0; ri < IFAN_R_FULL; ri++) {
+#ifdef IFAN_R1_CACHE_CONV_WEIGHT
+                        const int source_ri = ri >= ro ? ri - ro : ri + IFAN_R_FULL - ro;
+                        weight_t stencil[IFAN_OC_TILE][IFAN_KERNEL_H * IFAN_KERNEL_W];
+#pragma HLS ARRAY_PARTITION variable=stencil complete dim=0
+                        for (int coo = 0; coo < IFAN_OC_TILE; ++coo) {
+#pragma HLS UNROLL
+                            weight_t taps[IFAN_KERNEL_NEIGHBORS];
+#pragma HLS ARRAY_PARTITION variable=taps complete
+                            for (int tap = 0; tap < IFAN_KERNEL_NEIGHBORS; ++tap) {
+#pragma HLS UNROLL
+                                taps[tap] = weights[co_base + coo][ci][source_ri][tap];
+                            }
+                            for (int k = 0; k < IFAN_KERNEL_H * IFAN_KERNEL_W; ++k) {
+#pragma HLS UNROLL
+                                const int tap = r1_weight_tap(ro, k);
+                                stencil[coo][k] = tap < 0 ? weight_t(0) : taps[tap];
+                            }
+                        }
+#endif
                         for (int sp = 0; sp < IFAN_CHARTS * IFAN_H_R1 * IFAN_W_R1; sp++) {
 #pragma HLS PIPELINE II=1
                             const int ch = sp / (IFAN_H_R1 * IFAN_W_R1);
@@ -915,10 +1008,17 @@ void ico_conv_r1_main_engine(
                                     for (int kw = 0; kw < IFAN_KERNEL_W; kw++) {
 #pragma HLS UNROLL
                                         const int k = kh * IFAN_KERNEL_W + kw;
+#ifdef IFAN_R1_CACHE_CONV_WEIGHT
+                                        if (k != 2 && k != 6) {
+                                            conv += static_cast<acc_t>(padded[ci][ri][ch][h + kh][w + kw]) *
+                                                    static_cast<acc_t>(stencil[coo][k]);
+                                        }
+#else
                                         if (staged_valid[coo][ci][ri][k]) {
                                             conv += static_cast<acc_t>(padded[ci][ri][ch][h + kh][w + kw]) *
                                                     static_cast<acc_t>(staged_weight[coo][ci][ri][k]);
                                         }
+#endif
                                     }
                                 }
                                 ri_partial[coo][ri][ch][h][w] = conv;
@@ -951,6 +1051,32 @@ void ico_conv_r1_main_engine(
         }
         smooth_output_r1_frame(output[t]);
     }
+}
+
+void ico_conv_r1_main_engine(
+    data_t input[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    const data_t weight[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_NEIGHBORS],
+    const data_t bias[IFAN_BRANCH_CHANNELS],
+    const int kernel_idx[IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][9][4],
+    const int reorder_idx[IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1 + 2][IFAN_W_R1 + 2],
+    data_t output[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1]
+) {
+#ifdef IFAN_R1_GENERIC_INDEX
+    ico_conv_r1_main_engine_impl<true>(input, weight, bias, reorder_idx, output, kernel_idx);
+#else
+    (void)kernel_idx;
+    ico_conv_r1_main_engine_impl<false>(input, weight, bias, reorder_idx, output);
+#endif
+}
+
+void ico_conv_r1_main_direct_engine(
+    data_t input[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    const data_t weight[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_KERNEL_NEIGHBORS],
+    const data_t bias[IFAN_BRANCH_CHANNELS],
+    const int reorder_idx[IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1 + 2][IFAN_W_R1 + 2],
+    data_t output[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1]
+) {
+    ico_conv_r1_main_engine_impl<false>(input, weight, bias, reorder_idx, output);
 }
 
 void pool_ico_r2_to_r1_engine(
@@ -1043,6 +1169,118 @@ void temporal_conv1d_r1_engine(
             }
         }
     }
+}
+
+template <typename HistoryT>
+static void temporal_conv1d_r1_stateful_engine_impl(
+    data_t input[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    const data_t weight[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_TEMPORAL_KERNEL],
+    const data_t bias[IFAN_BRANCH_CHANNELS],
+    int valid_frames,
+    int reset,
+    HistoryT history[IFAN_TEMPORAL_KERNEL - 1][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    data_t output[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1]
+) {
+    const int valid = valid_frames < 0 ? 0 : (valid_frames > IFAN_STAGE1_T ? IFAN_STAGE1_T : valid_frames);
+    if (reset) {
+        for (int k = 0; k < IFAN_TEMPORAL_KERNEL - 1; ++k)
+            for (int ci = 0; ci < IFAN_BRANCH_CHANNELS; ++ci)
+                for (int ri = 0; ri < IFAN_R_FULL; ++ri)
+                    for (int ch = 0; ch < IFAN_CHARTS; ++ch)
+                        for (int h = 0; h < IFAN_H_R1; ++h)
+                            for (int w = 0; w < IFAN_W_R1; ++w)
+                                history[k][ci][ri][ch][h][w] = static_cast<HistoryT>(0.0f);
+    }
+
+    for (int ri = 0; ri < IFAN_R_FULL; ++ri) {
+        for (int ch = 0; ch < IFAN_CHARTS; ++ch) {
+            for (int h = 0; h < IFAN_H_R1; ++h) {
+                for (int w = 0; w < IFAN_W_R1; ++w) {
+                    for (int co_base = 0; co_base < IFAN_BRANCH_CHANNELS; co_base += IFAN_OC_TILE) {
+                        weight_t staged_weight[IFAN_OC_TILE][IFAN_BRANCH_CHANNELS][IFAN_TEMPORAL_KERNEL];
+#pragma HLS ARRAY_PARTITION variable=staged_weight complete dim=1
+#pragma HLS ARRAY_PARTITION variable=staged_weight complete dim=3
+                        stage_temporal_weight_tile(weight, co_base, staged_weight);
+
+                        for (int t = 0; t < IFAN_STAGE1_T; ++t) {
+#pragma HLS PIPELINE II=1
+                            for (int coo = 0; coo < IFAN_OC_TILE; ++coo) {
+#pragma HLS UNROLL
+                                const int co = co_base + coo;
+                                acc_t sum = static_cast<acc_t>(bias[co]);
+                                if (t < valid) {
+                                    for (int ci = 0; ci < IFAN_BRANCH_CHANNELS; ++ci) {
+                                        for (int k = 0; k < IFAN_TEMPORAL_KERNEL; ++k) {
+#pragma HLS UNROLL
+                                            const int src_t = t - (IFAN_TEMPORAL_KERNEL - 1) + k;
+                                            data_t sample = 0.0f;
+                                            if (src_t >= 0) {
+                                                sample = input[src_t][ci][ri][ch][h][w];
+                                            } else {
+                                                const int hist_t = src_t + (IFAN_TEMPORAL_KERNEL - 1);
+                                                if (hist_t >= 0)
+                                                    sample = static_cast<data_t>(history[hist_t][ci][ri][ch][h][w]);
+                                            }
+                                            sum += static_cast<acc_t>(sample) *
+                                                   static_cast<acc_t>(staged_weight[coo][ci][k]);
+                                        }
+                                    }
+                                    output[t][co][ri][ch][h][w] = to_data_t(sum);
+                                } else {
+                                    output[t][co][ri][ch][h][w] = 0.0f;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Append only valid samples. A short last window therefore cannot pollute
+    // the state with its zero-filled tail.
+    for (int t = 0; t < valid; ++t) {
+        for (int k = 0; k < IFAN_TEMPORAL_KERNEL - 2; ++k)
+            for (int ci = 0; ci < IFAN_BRANCH_CHANNELS; ++ci)
+                for (int ri = 0; ri < IFAN_R_FULL; ++ri)
+                    for (int ch = 0; ch < IFAN_CHARTS; ++ch)
+                        for (int h = 0; h < IFAN_H_R1; ++h)
+                            for (int w = 0; w < IFAN_W_R1; ++w)
+                                history[k][ci][ri][ch][h][w] = history[k + 1][ci][ri][ch][h][w];
+        for (int ci = 0; ci < IFAN_BRANCH_CHANNELS; ++ci)
+            for (int ri = 0; ri < IFAN_R_FULL; ++ri)
+                for (int ch = 0; ch < IFAN_CHARTS; ++ch)
+                    for (int h = 0; h < IFAN_H_R1; ++h)
+                        for (int w = 0; w < IFAN_W_R1; ++w)
+                            history[IFAN_TEMPORAL_KERNEL - 2][ci][ri][ch][h][w] =
+                                static_cast<HistoryT>(input[t][ci][ri][ch][h][w]);
+    }
+}
+
+void temporal_conv1d_r1_stateful_engine(
+    data_t input[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    const data_t weight[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_TEMPORAL_KERNEL],
+    const data_t bias[IFAN_BRANCH_CHANNELS],
+    int valid_frames,
+    int reset,
+    data_t history[IFAN_TEMPORAL_KERNEL - 1][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    data_t output[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1]
+) {
+    temporal_conv1d_r1_stateful_engine_impl(
+        input, weight, bias, valid_frames, reset, history, output);
+}
+
+void temporal_conv1d_r1_stateful_act_engine(
+    data_t input[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    const data_t weight[IFAN_BRANCH_CHANNELS][IFAN_BRANCH_CHANNELS][IFAN_TEMPORAL_KERNEL],
+    const data_t bias[IFAN_BRANCH_CHANNELS],
+    int valid_frames,
+    int reset,
+    act_t history[IFAN_TEMPORAL_KERNEL - 1][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1],
+    data_t output[IFAN_STAGE1_T][IFAN_BRANCH_CHANNELS][IFAN_R_FULL][IFAN_CHARTS][IFAN_H_R1][IFAN_W_R1]
+) {
+    temporal_conv1d_r1_stateful_engine_impl(
+        input, weight, bias, valid_frames, reset, history, output);
 }
 
 void lnorm_ico_r2_engine(

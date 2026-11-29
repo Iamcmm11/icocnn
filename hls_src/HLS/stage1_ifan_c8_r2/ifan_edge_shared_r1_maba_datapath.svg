@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820" role="img" aria-labelledby="title desc">
+  <title id="title">IFAN-Edge B0 candidate PS/PL data path</title>
+  <desc id="desc">PS prepares features and readout; a candidate PL data path receives six-frame windows through DDR AXI, reuses R1 operators across five blocks, then runs MABA while preserving temporal state across windows. ZU7EV hierarchical synthesis resources are available, but hold timing and board integration remain open.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#334155"/>
+    </marker>
+    <style>
+      .title { font: 700 28px sans-serif; fill: #0f172a; }
+      .subtitle { font: 16px sans-serif; fill: #475569; }
+      .zone { fill: #f8fafc; stroke: #64748b; stroke-width: 2; rx: 18; }
+      .plzone { fill: #eff6ff; stroke: #2563eb; stroke-width: 2.5; rx: 18; }
+      .box { fill: #ffffff; stroke: #475569; stroke-width: 1.8; rx: 12; }
+      .plbox { fill: #dbeafe; stroke: #2563eb; stroke-width: 1.8; rx: 12; }
+      .state { fill: #ecfccb; stroke: #4d7c0f; stroke-width: 1.8; rx: 12; }
+      .zoneTitle { font: 700 20px sans-serif; fill: #0f172a; }
+      .label { font: 600 17px sans-serif; fill: #0f172a; }
+      .small { font: 14px sans-serif; fill: #334155; }
+      .arrow { fill: none; stroke: #334155; stroke-width: 2.4; marker-end: url(#arrow); }
+      .stateArrow { fill: none; stroke: #4d7c0f; stroke-width: 2; stroke-dasharray: 7 5; marker-end: url(#arrow); }
+      .boundary { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 9 7; }
+    </style>
+  </defs>
+
+  <text x="48" y="48" class="title">IFAN-Edge B0：PS/PL 候选数据通路</text>
+  <text x="48" y="76" class="subtitle">PHAT-only B0 · C8 · 6-frame windows · shared R1 scheduler + pre-readout MABA</text>
+
+  <rect x="40" y="110" width="385" height="650" class="zone"/>
+  <text x="65" y="147" class="zoneTitle">PS / DDR（软件与系统调度）</text>
+
+  <rect x="85" y="185" width="295" height="92" class="box"/>
+  <text x="232" y="219" text-anchor="middle" class="label">PHAT 特征准备</text>
+  <text x="232" y="246" text-anchor="middle" class="small">冻结 B0 输入边界</text>
+
+  <path d="M232 278 L232 310" class="arrow"/>
+  <rect x="85" y="316" width="295" height="112" class="box"/>
+  <text x="232" y="352" text-anchor="middle" class="label">R2 learned frontend</text>
+  <text x="232" y="379" text-anchor="middle" class="small">PHAT/LMS stem、残差、注意力、融合</text>
+  <text x="232" y="403" text-anchor="middle" class="small">PHAT-only 下按冻结模型执行</text>
+
+  <path d="M232 429 L232 460" class="arrow"/>
+  <rect x="85" y="466" width="295" height="88" class="box"/>
+  <text x="232" y="500" text-anchor="middle" class="label">PoolIco：R2 → R1</text>
+  <text x="232" y="527" text-anchor="middle" class="small">输出 [6,8,6,5,2,4] 窗口</text>
+
+  <path d="M232 556 L232 588" class="arrow"/>
+  <rect x="85" y="594" width="295" height="115" class="box"/>
+  <text x="232" y="628" text-anchor="middle" class="label">PS readout 与 DOA</text>
+  <text x="232" y="655" text-anchor="middle" class="small">channel projection → region max</text>
+  <text x="232" y="680" text-anchor="middle" class="small">CleanVertices → SoftArgMax</text>
+
+  <line x1="455" y1="110" x2="455" y2="760" class="boundary"/>
+  <text x="472" y="140" class="small">PS/PL 边界：HLS AXI → 外部 shared DDR；PS shell 待集成</text>
+
+  <rect x="500" y="110" width="960" height="650" class="plzone"/>
+  <text x="525" y="147" class="zoneTitle">PL 候选：ConvIco + Temporal/LN + MABA</text>
+
+  <rect x="545" y="190" width="250" height="100" class="plbox"/>
+  <text x="670" y="225" text-anchor="middle" class="label">6 帧特征窗口</text>
+  <text x="670" y="253" text-anchor="middle" class="small">[T=6,C=8,P=240]</text>
+  <text x="670" y="274" text-anchor="middle" class="small">AXI 地址指向 DDR；片上 ping-pong 待实现</text>
+
+  <path d="M795 240 L845 240" class="arrow"/>
+  <rect x="850" y="180" width="340" height="320" class="plbox"/>
+  <text x="1020" y="218" text-anchor="middle" class="label">两类顺序复用 R1 IP</text>
+  <rect x="888" y="241" width="264" height="58" class="box"/>
+  <text x="1020" y="266" text-anchor="middle" class="small">直接几何 ConvIco</text>
+  <text x="1020" y="285" text-anchor="middle" class="small">pole smoothing 用 local BRAM</text>
+  <rect x="888" y="314" width="264" height="58" class="box"/>
+  <text x="1020" y="339" text-anchor="middle" class="small">folded causal Temporal MAC</text>
+  <text x="1020" y="358" text-anchor="middle" class="small">block-indexed history</text>
+  <rect x="888" y="387" width="264" height="58" class="box"/>
+  <text x="1020" y="422" text-anchor="middle" class="small">LayerNorm → optional ReLU</text>
+  <text x="1020" y="474" text-anchor="middle" class="small">ConvIco → Temporal/LN；五组权重顺序选择</text>
+
+  <rect x="850" y="530" width="340" height="88" class="state"/>
+  <text x="1020" y="565" text-anchor="middle" class="label">5 组 Temporal history</text>
+  <text x="1020" y="592" text-anchor="middle" class="small">每 block 独立 4 帧；valid=0 不推进</text>
+  <path d="M1020 500 L1020 527" class="stateArrow"/>
+  <path d="M850 570 C820 570 820 460 850 460" class="stateArrow"/>
+
+  <path d="M1190 340 L1230 340" class="arrow"/>
+  <rect x="1235" y="215" width="190" height="215" class="plbox"/>
+  <text x="1330" y="253" text-anchor="middle" class="label">MABA</text>
+  <text x="1330" y="283" text-anchor="middle" class="small">4 lanes（ZU7EV 综合候选）</text>
+  <text x="1330" y="313" text-anchor="middle" class="small">定点门控递推</text>
+  <text x="1330" y="343" text-anchor="middle" class="small">LayerNorm ε-preserving</text>
+  <text x="1330" y="385" text-anchor="middle" class="small">state + conv history</text>
+  <text x="1330" y="408" text-anchor="middle" class="small">跨窗驻留</text>
+
+  <rect x="1235" y="490" width="190" height="95" class="state"/>
+  <text x="1330" y="526" text-anchor="middle" class="label">MABA 状态</text>
+  <text x="1330" y="554" text-anchor="middle" class="small">reset 清零 / load 权重</text>
+  <path d="M1330 430 L1330 487" class="stateArrow"/>
+  <path d="M1235 535 C1205 500 1205 275 1232 275" class="stateArrow"/>
+
+  <rect x="545" y="650" width="880" height="72" class="box"/>
+  <text x="985" y="680" text-anchor="middle" class="label">跨窗控制语义</text>
+  <text x="985" y="705" text-anchor="middle" class="small">reset / valid_frames 跨窗语义；features/parameters 经外部 DDR AXI</text>
+
+  <path d="M425 510 C465 510 490 240 542 240" class="arrow"/>
+  <text x="454" y="370" transform="rotate(-79 454 370)" class="small">6 帧 R1 feature</text>
+  <path d="M1425 340 L1445 340 L1445 625 L380 625 L380 650" class="arrow"/>
+  <text x="545" y="615" class="small">MABA refined feature → PS readout</text>
+
+  <text x="48" y="780" class="subtitle">验证：split-chain 227 帧 HLS CSim、ConvIco/Temporal 两窗 RTL co-sim 通过；ZU7EV BD synthesis：104,072 LUT / 356 DSP。</text>
+  <text x="48" y="802" class="subtitle">5 ns setup WNS +1.309 ns，hold WHS -0.269 ns 未通过；无 PS shell、片上 ping-pong、布局布线或板级结果。</text>
+</svg>

@@ -1,0 +1,2 @@
+8f157b7be9820ab4d6f87e12c2c20af55e31f6774b697ed656fe759a5d3585f0  /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/zynq_maba_candidate_synth/zu9eg_ffvb1156_2e_l2/csynth.xml
+6ce1be09380afe0e85a12d9ab1392e209c2770b03a788e370a38eee791519a50  /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/zynq_maba_candidate_synth/zu9eg_ffvb1156_2e_l2/maba_ps_pl_top_csynth.rpt

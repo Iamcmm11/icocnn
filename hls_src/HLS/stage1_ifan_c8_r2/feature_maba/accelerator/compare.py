@@ -145,11 +145,11 @@ def main():
         "4. 折叠：检查 readout 的局部收益及 scan 瓶颈，避免宣称整模块同等加速。",
         "5. 仅对确定保留的设计安排小规模 RTL 功能/死锁测试；完整规模 RTL 作为之后独立的一步。",
         "小规模 RTL 的周期不能直接换算完整模型加速比。"]
-    (HERE/"COMPARISON.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    (out/"COMPARISON.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     with (out/"summary.csv").open("w",newline="",encoding="utf-8-sig") as f:
         writer=csv.DictWriter(f,fieldnames=["step","cycles_before","cycles_after","synthesis_speedup","cycle_change_percent"])
         writer.writeheader();writer.writerows({k:r[k] for k in writer.fieldnames} for r in allrows)
-    print("Wrote "+str(HERE/"COMPARISON.md"))
+    print("Wrote "+str(out/"COMPARISON.md"))
     for r in records:
         print(f"{r['step']}: {r['cycles_before']} -> {r['cycles_after']} cycles, estimated {r['synthesis_speedup']:.6f}x")
 if __name__=="__main__":main()

@@ -1,115 +1,24 @@
-# HLS Verification Workspace
+# HLS 工作区入口
 
-This directory is the organized HLS simulation/verification workspace for multi-layer integration.
+本目录含 icoCNN Layer0/1/2-5 的历史 HLS IP，以及当前 IFAN-Edge B0/C8 硬件切片。主线状态先看：
 
-## Directory Layout
+- [IFAN-Edge 主干与 MABA 资源/对齐证据](stage1_ifan_c8_r2/HARDWARE_EVIDENCE.md)
+- [IFAN-Edge PL 硬件链路、数学方法与论文结果](stage1_ifan_c8_r2/PL_HARDWARE_METHOD_AND_RESULTS.md)
+- [ConvIco 主干方法定位](stage1_ifan_c8_r2/BACKBONE_METHOD_POSITION.md)
+- [Zynq MPSoC PS/PL 边界](stage1_ifan_c8_r2/ZYNQ_PS_PL_BOUNDARY.md)
 
-- `layer0/`: Layer0 HLS source, C simulation testbench, debug testbench, bat/tcl scripts.
-- `layer1/`: Layer1 HLS source, C simulation testbench, debug testbench, build script.
-- `stage1_ifan_c8_r2/`: IFAN_C8_R2_MABA pre-readout 第一阶段主干 HLS 顶层、可复用功能块和 smoke test。
-- `common/`: shared helper headers (currently `utils.hpp`).
+## 当前 HLS 入口
 
-## Why split by layer
+| 用途 | 代码/说明 |
+|---|---|
+| B0 整链功能参考（非综合 top） | [full_stage1_legacy](stage1_ifan_c8_r2/full_stage1_legacy/B0_FULL_CHAIN_STATUS.md) |
+| R2 frontend、PoolIco、R1 block 切片 | [stage1 README](stage1_ifan_c8_r2/README.md) |
+| FeatureMABA 窗口 IP 与复现命令 | [MABA HLS README](stage1_ifan_c8_r2/feature_maba/accelerator/README.md) |
+| MABA 算子公式、误差界、定点契约 | [MABA 算子方法](stage1_ifan_c8_r2/feature_maba/accelerator/OPERATOR_METHOD.md) |
+| Layer0/1/2-5 历史单 IP | 各自目录中的 C/C++ testbench 和 `run_hls.tcl` |
 
-Use per-layer folders (`layer0`, `layer1`, ...):
+## 当前目标器件边界
 
-1. Better isolation of per-layer parameters and test vectors.
-2. Easier staged bring-up before integrating a unified top-level IP.
-3. Lower regression risk when optimizing one layer (pragma/pipeline/dataflow changes).
+历史 Layer0/1/2-5 主要针对 Kintex-7 `xc7k325t`；当前独立 IP 也保留 VC707 `xc7vx485t` 结果。候选目标为 ZU7EV `xczu7ev-ffvc1156-2-e`，ZU9EG 作容量备选；服务器已安装并由 Vivado 查询确认 MPSoC part 支持。ZU7EV hierarchy 有 synthesis 资源报告，但 hold 未闭合且没有 PS/DDR shell、placement/routing 或集成 RTL co-sim。不得跨器件或跨 top 累加资源，也不得把 HLS/综合目标周期称为板上结果。
 
-For a future single IP core, keep this structure and add:
-
-1. `top/` with an integration wrapper (`conv_ico_top.cpp/.hpp`).
-2. Shared interfaces in `common/`.
-3. Layer-level csim as smoke tests + top-level csim/cosim for system checks.
-
-## Build and Verify
-
-### Layer0
-
-```bash
-cd hls_src/HLS/layer0
-make clean && make test_ico_conv
-./test_ico_conv
-
-g++ -std=c++11 -O2 -I. -Wall -o test_ico_conv_debug test_ico_conv_debug.cpp ico_conv_layer0.cpp
-./test_ico_conv_debug
-```
-
-### Layer1
-
-```bash
-cd hls_src/HLS/layer1
-make clean && make test_ico_conv_layer1 test_ico_conv_layer1_debug
-./test_ico_conv_layer1
-./test_ico_conv_layer1_debug
-```
-
-### Layer2-5 Shared Block
-
-```bash
-cd hls_src/HLS/layer2-5
-make clean && make test_ico_conv_layer2_5 test_ico_conv_layer2_5_debug
-./test_ico_conv_layer2_5 2
-./test_ico_conv_layer2_5_debug 2
-```
-
-### IFAN_C8_R2_MABA 第一阶段主干顶层
-
-```bash
-cd hls_src/HLS/stage1_ifan_c8_r2
-make clean && make run
-```
-
-Windows:
-
-```bat
-cd hls_src\HLS\stage1_ifan_c8_r2
-build.bat
-test_ifan_stage1.exe
-```
-
-### Layer1 Vitis HLS
-
-```bash
-cd hls_src/HLS/layer1
-run_hls.bat
-run_hls.bat csim
-run_hls.bat synth
-run_hls.bat all
-```
-
-Generated reports are copied to:
-
-- `hls_src/hls_reports/layer1_latest_summary.md`
-- `hls_src/hls_reports/layer1_hls_prj_sol1_<timestamp>/summary.md`
-
-### Layer2-5 Vitis HLS
-
-```bash
-cd hls_src/HLS/layer2-5
-run_hls.bat
-run_hls.bat csim
-run_hls.bat synth
-```
-
-Generated reports are copied to:
-
-- `hls_src/hls_reports/layer2_5_latest_summary.md`
-- `hls_src/hls_reports/layer2_5_hls_prj_sol1_<timestamp>/summary.md`
-
-## Numeric Alignment Notes (Layer0 vs Layer1)
-
-Current measured full-output errors:
-
-- Layer0: `Max Error = 9.53674e-07`, `RMSE = 7.03355e-08`
-- Layer1: `Max Error = 1.23978e-05`, `RMSE = 1.00145e-06`
-
-Reason layer1 usually differs in the last digits while layer0 can look nearly exact:
-
-1. Layer1 accumulation depth is much larger.
-2. Layer1 uses `Cin=32, Rin=6` (many more MAC terms per output) while Layer0 uses `Cin=1, Rin=1`.
-3. Floating-point non-associativity makes tiny rounding differences grow with operation count.
-4. Debug text export precision can amplify apparent tiny mismatch if too few decimals are written.
-
-After fixing layer1 indexing/smoothing logic, remaining difference is in normal float tolerance and now passes verification.
+查看所有摘要：[主线硬件证据](stage1_ifan_c8_r2/HARDWARE_EVIDENCE.md)。

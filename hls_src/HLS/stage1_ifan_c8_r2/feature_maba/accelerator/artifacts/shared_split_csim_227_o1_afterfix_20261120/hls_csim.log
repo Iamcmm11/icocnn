@@ -1,0 +1,109 @@
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.2 (64-bit)
+  **** SW Build 5238294 on Nov  8 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Fri Nov 20 17:15:36 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/Vitis/2024.2/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user 'cmm' on host '1088' (Linux_x86_64 version 6.5.0-35-generic) on Fri Nov 20 17:15:38 CST 2026
+INFO: [HLS 200-10] On os Ubuntu 22.04.4 LTS
+INFO: [HLS 200-10] In directory '/mnt/disk2/cmm/IFAN_Edge_outputs'
+WARNING: [HLS 200-2053] The vitis_hls executable is deprecated. Consider using vitis-run --mode hls --tcl
+Sourcing Tcl script '/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/run_hls.tcl'
+=== Vitis HLS Terminal Flow ===
+Project  : shared_r1_maba_oc1_afterfix_t6
+ProjRoot : /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120
+SrcDir   : /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2
+Solution : sol1
+Top      : ifan_shared_r1_maba_top
+Part     : xczu7ev-ffvc1156-2-e
+Clock(ns): 5.0
+Mode     : csim
+Module   : shared_split
+CppFlags : -DIFAN_SPLIT_PIPELINE=1 -DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1
+TestData : /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/data_b0_full_chain/locata_task135_recording1_227 /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/data_b0_window /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/csim_outputs
+INFO: [HLS 200-1510] Running: open_project -reset /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/shared_r1_maba_oc1_afterfix_t6 
+INFO: [HLS 200-10] Creating and opening project '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/shared_r1_maba_oc1_afterfix_t6'.
+INFO: [HLS 200-1510] Running: set_top ifan_shared_r1_maba_top 
+INFO: [HLS 200-1510] Running: add_files -cflags -DIFAN_SPLIT_PIPELINE=1 -DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1 /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_convico_top.cpp 
+INFO: [HLS 200-10] Adding design file '/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_convico_top.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags -DIFAN_SPLIT_PIPELINE=1 -DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1 /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_temporal_norm_top.cpp 
+INFO: [HLS 200-10] Adding design file '/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_temporal_norm_top.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags -DIFAN_SPLIT_PIPELINE=1 -DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1 /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/maba_fixed_window.cpp 
+INFO: [HLS 200-10] Adding design file '/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/maba_fixed_window.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags -DIFAN_SPLIT_PIPELINE=1 -DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1 /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/maba_ps_pl_top.cpp 
+INFO: [HLS 200-10] Adding design file '/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/maba_ps_pl_top.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -cflags -DIFAN_SPLIT_PIPELINE=1 -DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1 /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/full_stage1_legacy/ifan_stage1_engines.cpp 
+INFO: [HLS 200-10] Adding design file '/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/full_stage1_legacy/ifan_stage1_engines.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb -cflags -DIFAN_SPLIT_PIPELINE=1 -DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1 /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/test_ifan_shared_r1_maba.cpp 
+INFO: [HLS 200-10] Adding test bench file '/home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/test_ifan_shared_r1_maba.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution -reset sol1 
+INFO: [HLS 200-10] Creating and opening solution '/mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/shared_r1_maba_oc1_afterfix_t6/sol1'.
+INFO: [HLS 200-10] Cleaning up the solution database.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1510] Running: set_part xczu7ev-ffvc1156-2-e 
+INFO: [HLS 200-1611] Setting target device to 'xczu7ev-ffvc1156-2-e'
+INFO: [HLS 200-1510] Running: create_clock -period 5.0 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 5ns.
+INFO: [HLS 200-1510] Running: csim_design -O -argv /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/data_b0_full_chain/locata_task135_recording1_227 /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/data_b0_window /mnt/disk2/cmm/IFAN_Edge_outputs/ifan_shared_temporal_afterfix_20261120/csim_outputs 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building optimized C Simulation binaries
+   Compiling ../../../../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/test_ifan_shared_r1_maba.cpp in release mode
+   Compiling ../../../../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/full_stage1_legacy/ifan_stage1_engines.cpp in release mode
+   Compiling ../../../../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/maba_ps_pl_top.cpp in release mode
+   Compiling ../../../../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/maba_fixed_window.cpp in release mode
+   Compiling ../../../../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_temporal_norm_top.cpp in release mode
+   Compiling ../../../../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_convico_top.cpp in release mode
+   Generating csim.exe
+WINDOW task1_recording1 index=0 valid=6 maba_max_abs=0.000967026 invalid_tail_max=0 finite=1 pass=1
+WINDOW task1_recording1 index=1 valid=6 maba_max_abs=0.00127733 invalid_tail_max=0 finite=1 pass=1
+WINDOW task1_recording1 index=2 valid=6 maba_max_abs=0.0012818 invalid_tail_max=0 finite=1 pass=1
+WINDOW task1_recording1 index=3 valid=4 maba_max_abs=0.00188172 invalid_tail_max=0 finite=1 pass=1
+RESET_REPLAY task1_recording1 bit_exact=1
+WINDOW task3_recording1 index=0 valid=6 maba_max_abs=0.00129595 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=1 valid=6 maba_max_abs=0.00146842 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=2 valid=6 maba_max_abs=0.00178087 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=3 valid=6 maba_max_abs=0.00197458 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=4 valid=6 maba_max_abs=0.00169814 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=5 valid=6 maba_max_abs=0.00201082 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=6 valid=6 maba_max_abs=0.00182438 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=7 valid=6 maba_max_abs=0.00144684 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=8 valid=6 maba_max_abs=0.00179714 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=9 valid=6 maba_max_abs=0.00191209 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=10 valid=6 maba_max_abs=0.00263205 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=11 valid=6 maba_max_abs=0.00238109 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=12 valid=6 maba_max_abs=0.00172317 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=13 valid=6 maba_max_abs=0.00226367 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=14 valid=6 maba_max_abs=0.00223321 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=15 valid=6 maba_max_abs=0.00193071 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=16 valid=6 maba_max_abs=0.00146556 invalid_tail_max=0 finite=1 pass=1
+WINDOW task3_recording1 index=17 valid=1 maba_max_abs=0.0015626 invalid_tail_max=0 finite=1 pass=1
+RESET_REPLAY task3_recording1 bit_exact=1
+WINDOW task5_recording1 index=0 valid=6 maba_max_abs=0.00145027 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=1 valid=6 maba_max_abs=0.00138271 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=2 valid=6 maba_max_abs=0.00156012 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=3 valid=6 maba_max_abs=0.00199533 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=4 valid=6 maba_max_abs=0.00200486 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=5 valid=6 maba_max_abs=0.0015575 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=6 valid=6 maba_max_abs=0.00179911 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=7 valid=6 maba_max_abs=0.00148246 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=8 valid=6 maba_max_abs=0.001425 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=9 valid=6 maba_max_abs=0.00175446 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=10 valid=6 maba_max_abs=0.00216615 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=11 valid=6 maba_max_abs=0.00183344 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=12 valid=6 maba_max_abs=0.00181699 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=13 valid=6 maba_max_abs=0.0023551 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=14 valid=6 maba_max_abs=0.00146616 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=15 valid=6 maba_max_abs=0.00211978 invalid_tail_max=0 finite=1 pass=1
+WINDOW task5_recording1 index=16 valid=6 maba_max_abs=0.00200367 invalid_tail_max=0 finite=1 pass=1
+RESET_REPLAY task5_recording1 bit_exact=1
+SHARED_R1_MABA_SUMMARY windows=39 max_abs=0.00263205 pass=1
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-2161] Finished Command csim_design Elapsed time: 00:49:24; Allocated memory: 0.000 MB.
+INFO: [HLS 200-112] Total CPU user time: 2964.92 seconds. Total CPU system time: 1.18 seconds. Total elapsed time: 2968.55 seconds; peak allocated memory: 317.891 MB.

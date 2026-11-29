@@ -1,0 +1,11 @@
+Run from the IFAN-Edge HLS workspace with Vitis/Vivado 2024.2 available:
+
+```bash
+source /mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/settings64.sh
+vivado -mode batch -source r1_block/report_pl_power.tcl -tclargs /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/integrated_synth.dcp /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/pl_energy_assessment_20261120/vivado_reports
+python feature_maba/accelerator/analyze_pl_energy.py --power-dir /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/pl_energy_assessment_20261120/vivado_reports \
+  --hierarchy-dir /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120 --dcp /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/integrated_zu7ev_p2_temporal_o1_synth_20261120/integrated_synth.dcp \
+  --output-dir /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/pl_energy_assessment_20261120
+```
+
+Power reports were generated from DCP SHA-256 `bae2782174f5f386e569d65b7535dd9f21db08e6941a989d123d51075dfd4f66`.

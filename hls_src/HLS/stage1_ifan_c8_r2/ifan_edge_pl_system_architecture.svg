@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1980" height="1220" viewBox="0 0 1980 1220" role="img" aria-labelledby="title desc">
+<title id="title">IFAN-Edge B0 ZU7EV PL hardware data path</title>
+<desc id="desc">System architecture with PS preprocessing and readout, a ZU7EV hierarchy synthesis candidate, an AXI feature BRAM scratchpad with three 64 KiB slots, ConvIco P2 and Temporal/LN reusable IPs, four-lane MABA, generic host-command sequencer, DDR parameter path, and explicit RTL, timing, PS shell, and board-validation limits.</desc>
+<defs>
+ <marker id="dataArrow" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><path d="M0 0L12 5L0 10Z" fill="#25d0c4"/></marker>
+ <marker id="memArrow" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><path d="M0 0L12 5L0 10Z" fill="#bd9cff"/></marker>
+ <marker id="ctrlArrow" markerWidth="12" markerHeight="10" refX="11" refY="5" orient="auto"><path d="M0 0L12 5L0 10Z" fill="#f3ba55"/></marker>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#15304a" stroke-width="1"/></pattern>
+ <style>
+  .bg{fill:#081526}.grid{fill:url(#grid);opacity:.48}.title{font:700 30px sans-serif;fill:#f3f7fd}.subtitle{font:15px sans-serif;fill:#9bb0c7}
+  .zone{fill:#0d2035;stroke:#46627c;stroke-width:2;rx:18}.zoneTitle{font:700 19px sans-serif;fill:#d8e8f7}
+  .box{fill:#132b43;stroke:#5b7892;stroke-width:1.6;rx:12}.mem{fill:#211f3d;stroke:#967bd4;stroke-width:2;rx:12}
+  .compute{fill:#102d39;stroke:#25ac9e;stroke-width:2;rx:12}.controlBox{fill:#352e20;stroke:#d5a344;stroke-width:1.8;rx:12}
+  .warn{fill:#381f2a;stroke:#ca6575;stroke-width:1.8;rx:12}.label{font:700 15px sans-serif;fill:#f1f6fc}.small{font:13px sans-serif;fill:#c1d0df}.tiny{font:11px sans-serif;fill:#94a9bf}.micro{font:10px sans-serif;fill:#94a9bf}
+  .data{fill:none;stroke:#25d0c4;stroke-width:3;marker-end:url(#dataArrow)}.memory{fill:none;stroke:#bd9cff;stroke-width:2.5;stroke-dasharray:4 6;marker-end:url(#memArrow)}
+  .control{fill:none;stroke:#f3ba55;stroke-width:2.4;stroke-dasharray:9 6;marker-end:url(#ctrlArrow)}.pending{fill:none;stroke:#e48691;stroke-width:2;stroke-dasharray:7 6}
+  .pillGreen{fill:#12372f;stroke:#31ba87;stroke-width:1}.pillAmber{fill:#3a2c1a;stroke:#d49a39;stroke-width:1}.pillRed{fill:#381f2a;stroke:#ca6575;stroke-width:1}
+ </style>
+</defs>
+<rect width="1980" height="1220" class="bg"/><rect width="1980" height="1220" class="grid"/>
+<text x="42" y="48" class="title">IFAN-Edge B0 · ZU7EV PL 硬件链路与资源边界</text>
+<text x="42" y="76" class="subtitle">冻结 PHAT-only B0 · checkpoint 00dfc38d… · 目标 xczu7ev-ffvc1156-2-e / 5 ns · 主图为综合候选，不是板级闭合系统</text>
+<rect x="42" y="96" width="14" height="14" rx="3" class="pillGreen"/><text x="64" y="108" class="tiny">独立 IP / 功能验证证据</text>
+<rect x="253" y="96" width="14" height="14" rx="3" class="pillAmber"/><text x="275" y="108" class="tiny">已综合的层次候选</text>
+<rect x="432" y="96" width="14" height="14" rx="3" class="pillRed"/><text x="454" y="108" class="tiny">多 IP 事务、时序或板级待验证</text>
+<line x1="714" y1="103" x2="760" y2="103" class="data"/><text x="772" y="108" class="tiny">特征数据</text>
+<line x1="864" y1="103" x2="910" y2="103" class="memory"/><text x="922" y="108" class="tiny">AXI 存储访问</text>
+<line x1="1046" y1="103" x2="1092" y2="103" class="control"/><text x="1104" y="108" class="tiny">控制 / 命令</text>
+
+<!-- PS -->
+<rect x="32" y="140" width="335" height="900" class="zone"/><text x="56" y="176" class="zoneTitle">PS · 软件侧</text>
+<rect x="62" y="211" width="275" height="157" class="box"/>
+<text x="199" y="245" text-anchor="middle" class="label">特征准备与模型前段</text>
+<text x="199" y="276" text-anchor="middle" class="small">PHAT → R2 learned frontend</text>
+<text x="199" y="301" text-anchor="middle" class="small">R2→R1 PoolIco</text>
+<text x="199" y="333" text-anchor="middle" class="tiny">PHAT-only B0；本阶段留在 PS</text>
+<rect x="62" y="426" width="275" height="147" class="box"/>
+<text x="199" y="460" text-anchor="middle" class="label">PS feature-buffer writer</text>
+<text x="199" y="491" text-anchor="middle" class="small">将 6 帧 R1 feature 写入 slot A</text>
+<text x="199" y="520" text-anchor="middle" class="tiny">S_AXI_FEATURE 运行时尚未接入 PS shell</text>
+<rect x="62" y="698" width="275" height="157" class="box"/>
+<text x="199" y="732" text-anchor="middle" class="label">Post-MABA readout</text>
+<text x="199" y="763" text-anchor="middle" class="small">channel projection → region max</text>
+<text x="199" y="789" text-anchor="middle" class="small">CleanVertices → SoftArgMax</text>
+<text x="199" y="821" text-anchor="middle" class="tiny">输出 DOA 坐标</text>
+<rect x="62" y="902" width="275" height="92" class="warn"/>
+<text x="199" y="936" text-anchor="middle" class="label">未测系统开销</text>
+<text x="199" y="966" text-anchor="middle" class="tiny">DMA / cache fence / PS runtime</text>
+<path d="M199 371V419" class="data"/><path d="M199 577V690" class="data"/>
+<text x="211" y="624" class="tiny">MABA 输出由 PS 读回</text>
+
+<!-- external DDR -->
+<rect x="390" y="140" width="292" height="900" class="zone"/><text x="414" y="176" class="zoneTitle">PS DDR · 外部存储</text>
+<rect x="418" y="225" width="236" height="172" class="mem"/>
+<text x="536" y="260" text-anchor="middle" class="label">B0 parameter images</text>
+<text x="536" y="293" text-anchor="middle" class="small">5 组 Conv / Temporal / LN</text>
+<text x="536" y="321" text-anchor="middle" class="small">reorder table + MABA weights</text>
+<text x="536" y="356" text-anchor="middle" class="tiny">R1 参数按 IP 调用经 AXI 读取</text>
+<rect x="418" y="477" width="236" height="155" class="mem"/>
+<text x="536" y="512" text-anchor="middle" class="label">PS-side feature buffer</text>
+<text x="536" y="545" text-anchor="middle" class="small">[6,8,6,5,2,4] · 46,080 B</text>
+<text x="536" y="575" text-anchor="middle" class="tiny">float32 / data_t · 11,520 elements</text>
+<text x="536" y="602" text-anchor="middle" class="tiny">通过 S_AXI_FEATURE 写入 PL scratch</text>
+<rect x="418" y="719" width="236" height="137" class="mem"/>
+<text x="536" y="754" text-anchor="middle" class="label">MABA refined feature</text>
+<text x="536" y="786" text-anchor="middle" class="small">[6,8,6,5,2,4] → PS readout</text>
+<text x="536" y="821" text-anchor="middle" class="tiny">MABA 输出经 M_AXI_DDR</text>
+<path d="M654 310H690V270H711" class="memory"/><text x="670" y="248" class="micro">参数 / 权重</text>
+<path d="M1900 704H1930V1048H690V786H654" class="memory"/><text x="1640" y="1037" class="micro">MABA output → M_AXI_DDR → PS-side result buffer</text>
+<path d="M418 786H378V778H337" class="data"/><text x="341" y="765" class="micro">PS reads result</text>
+
+
+<!-- PL hierarchy -->
+<rect x="706" y="140" width="1242" height="900" class="zone"/><text x="732" y="176" class="zoneTitle">ZU7EV PL · hierarchical synthesis candidate</text>
+<!-- control strip -->
+<rect x="738" y="204" width="248" height="132" class="controlBox"/>
+<text x="862" y="237" text-anchor="middle" class="label">AXIS command FIFO</text>
+<text x="862" y="266" text-anchor="middle" class="small">128-bit descriptors · depth 512</text>
+<text x="862" y="296" text-anchor="middle" class="tiny">命令由外部 runtime 提交</text>
+<rect x="1020" y="204" width="272" height="132" class="controlBox"/>
+<text x="1156" y="237" text-anchor="middle" class="label">Generic AXI sequencer</text>
+<text x="1156" y="266" text-anchor="middle" class="small">AXI write / poll / response</text>
+<text x="1156" y="296" text-anchor="middle" class="tiny">不是五层网络自动调度 FSM</text>
+<rect x="1325" y="204" width="292" height="132" class="controlBox"/>
+<text x="1471" y="237" text-anchor="middle" class="label">AXI-Lite control fabric</text>
+<text x="1471" y="266" text-anchor="middle" class="small">sequencer → Conv / Temporal / MABA</text>
+<text x="1471" y="296" text-anchor="middle" class="tiny">block 参数与 start/poll 描述待 runtime</text>
+<path d="M337 499H378V187H690V548H738" class="data"/><text x="420" y="200" class="micro">S_AXI_FEATURE · PS writes feature scratch</text>
+<path d="M986 270H1013" class="control"/><path d="M1292 270H1318" class="control"/>
+<path d="M1471 339V365H1635V383" class="control"/>
+<text x="1512" y="358" class="micro">控制三类 IP</text>
+<path d="M654 310H698V364H1655V383" class="memory"/>
+<text x="1110" y="357" class="micro">M_AXI_DDR：参数装载 / 普通外存访问（PS DDR shell 未连接）</text>
+
+<!-- Feature scratch -->
+<rect x="738" y="388" width="326" height="432" class="mem"/>
+<text x="901" y="423" text-anchor="middle" class="label">AXI feature scratch BRAM</text>
+<text x="901" y="451" text-anchor="middle" class="small">256 KiB aperture · 32-bit BRAM controller</text>
+<rect x="766" y="473" width="270" height="52" class="box"/><text x="901" y="505" text-anchor="middle" class="small">slot A · 0x40000000 · 64 KiB</text>
+<rect x="766" y="537" width="270" height="52" class="box"/><text x="901" y="569" text-anchor="middle" class="small">slot B · +64 KiB · 64 KiB</text>
+<rect x="766" y="601" width="270" height="52" class="box"/><text x="901" y="633" text-anchor="middle" class="small">slot C / reserve · +128 KiB</text>
+<text x="901" y="691" text-anchor="middle" class="tiny">Conv / Temporal feature AXI masters</text>
+<text x="901" y="719" text-anchor="middle" class="tiny">经 SmartConnect 汇聚到单口 BRAM</text>
+<text x="901" y="750" text-anchor="middle" class="tiny">A↔B ping-pong 是候选地址序列</text>
+<text x="901" y="779" text-anchor="middle" class="tiny">多 IP 数据事务尚未 RTL 验证</text>
+
+<!-- R1 operator chain -->
+<rect x="1100" y="406" width="315" height="183" class="compute"/>
+<text x="1257" y="440" text-anchor="middle" class="label">ConvIco P2 IP</text>
+<text x="1257" y="471" text-anchor="middle" class="small">几何地址生成 · 七邻域 · OC=2</text>
+<text x="1257" y="501" text-anchor="middle" class="tiny">内部 MAC：18/4 × 20/4 → 40/18</text>
+<text x="1257" y="528" text-anchor="middle" class="tiny">单 IP 两窗 RTL pass</text>
+<text x="1257" y="558" text-anchor="middle" class="tiny">结果经 feature BRAM，不是直连</text>
+<rect x="1100" y="626" width="315" height="183" class="compute"/>
+<text x="1257" y="660" text-anchor="middle" class="label">Temporal + LayerNorm O1 IP</text>
+<text x="1257" y="691" text-anchor="middle" class="small">Conv 后 ReLU → causal MAC → LN</text>
+<text x="1257" y="721" text-anchor="middle" class="tiny">O1 顺序折叠 · 4-frame history / block</text>
+<text x="1257" y="749" text-anchor="middle" class="tiny">fusion0…3 LN 后 ReLU；final bypass</text>
+<text x="1257" y="779" text-anchor="middle" class="tiny">O1 fusion0 双窗 RTL pass；整 BD 未跑</text>
+<path d="M1064 507H1093" class="memory"/>
+<path d="M1100 540H1080V670H1064" class="memory"/>
+<path d="M1064 744H1080V690H1100" class="memory"/>
+<path d="M1100 760H1080V790H1064" class="memory"/>
+<path d="M1064 790V840H1475V810H1695V809" class="memory"/>
+<text x="1067" y="657" class="micro">Conv output → slot B</text>
+<text x="1067" y="733" class="micro">slot B → Temporal</text>
+<text x="1120" y="832" class="micro">final feature → MABA BRAM read; A/B schedule is a synthesis candidate, transaction RTL pending</text>
+
+<!-- MABA -->
+<rect x="1490" y="406" width="410" height="403" class="compute"/>
+<text x="1695" y="440" text-anchor="middle" class="label">FeatureMABA · 4 position lanes</text>
+<text x="1695" y="474" text-anchor="middle" class="small">每 lane 处理 60 个独立位置</text>
+<text x="1695" y="508" text-anchor="middle" class="tiny">固定点投影 / DW causal Conv1d K=3</text>
+<text x="1695" y="536" text-anchor="middle" class="tiny">LN ε=1e−5 / 257 点 sigmoid LUT</text>
+<text x="1695" y="565" text-anchor="middle" class="tiny">差分门控递推 + 残差 readout</text>
+<text x="1695" y="601" text-anchor="middle" class="tiny">state 18/6 · act 20/7 · weight 16/3</text>
+<text x="1695" y="628" text-anchor="middle" class="tiny">variance 42/16 · work 36/12 · invstd 24/10</text>
+<rect x="1521" y="660" width="348" height="103" class="mem"/>
+<text x="1695" y="692" text-anchor="middle" class="small">PL static: 1,920 state + 7,680 conv history</text>
+<text x="1695" y="720" text-anchor="middle" class="tiny">weights reset 时装载；跨窗保持 state/history</text>
+<text x="1695" y="746" text-anchor="middle" class="tiny">独立 MABA RTL pass；多 IP 集成 RTL pending</text>
+<path d="M1415 714H1482" class="memory"/>
+
+<!-- status -->
+<rect x="738" y="858" width="1162" height="136" class="warn"/>
+<text x="1319" y="891" text-anchor="middle" class="label">最新 P2 + corrected O1 层次综合（Vivado 2024.2 · 5 ns）</text>
+<text x="1319" y="923" text-anchor="middle" class="small">133,521 LUT (57.95%) · 111,284 FF (24.15%) · 366 DSP (21.18%) · 175 BRAM tiles (56.09%)</text>
+<text x="1319" y="952" text-anchor="middle" class="small">setup WNS +1.309 ns · hold WHS −0.269 ns / 14,713 failing endpoints · IOB 530/360</text>
+<text x="1319" y="978" text-anchor="middle" class="tiny">hold 未闭合；无 PS/DDR shell、整 BD RTL co-sim、place/route 或上板测量</text>
+
+<!-- final output path -->
+
+<rect x="32" y="1070" width="1916" height="105" class="warn"/>
+<text x="990" y="1105" text-anchor="middle" class="label">证据边界</text>
+<text x="990" y="1136" text-anchor="middle" class="small">227 帧 split-chain HLS CSim：39/39 窗通过，DOA max 坐标误差 1.0243e−4；不是完整 hierarchy RTL 或 FPGA 测量。</text>
+<text x="990" y="1160" text-anchor="middle" class="tiny">O1 拼接周期 1.3819 s/227 帧是 5 ns 目标周期估算；真实 A/B 地址调度、PS runtime、hold 修复、板级时钟与功耗待验证。</text>
+</svg>

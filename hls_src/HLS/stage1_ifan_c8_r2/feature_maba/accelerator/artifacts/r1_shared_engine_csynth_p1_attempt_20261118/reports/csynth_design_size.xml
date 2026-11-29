@@ -1,0 +1,108 @@
+<design_size title="Design Size Report">
+    <item name="Total Instructions per Compilation Phase">
+        <table>
+            <keys size="4">Phase, Step, Instructions, Description</keys>
+            <column name="Compile/Link">,    41253, After all functions are compiled and linked into a single design</column>
+            <column name="">, , </column>
+            <column name="Unroll/Inline">, , After user unroll and inline pragmas are applied</column>
+            <column name="">(1) unroll,    27668, user unroll pragmas are applied</column>
+            <column name="">(2) simplification,    16865, simplification of applied user unroll pragmas</column>
+            <column name="">(3) inline,    16303, user inline pragmas are applied</column>
+            <column name="">(4) simplification,    15273, simplification of applied user inline pragmas</column>
+            <column name="">, , </column>
+            <column name="Array/Struct">, , After user array partition and struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(1) array partition,    19276, user array partition pragmas are applied</column>
+            <column name="">(2) simplification,    18362, simplification of applied user array partition &amp; struct aggregate/disaggregate pragmas</column>
+            <column name="">(3) aggregate/disaggregate ,    18362, user struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(4) array reshape,    18361, apply array reshape pragmas</column>
+            <column name="">(5) access patterns,    18426, array access pattern optmizations</column>
+            <column name="">, , </column>
+            <column name="Performance">, , After transformations are applied to meet performance pragma targets</column>
+            <column name="">(1) loop simplification,    18423, loop and instruction simplification</column>
+            <column name="">(2) parallelization,    65707, loops are unrolled or pipelined to meet performance targets</column>
+            <column name="">(3) array partition, 2094971 *, arrays are partitioned to meet performance targets</column>
+            <column name="">(4) simplification,   499753 *, simplification of design after performance transformations</column>
+            <column name="">, , </column>
+            <column name="HW Transforms">, , After hardware transfomations</column>
+            <column name="">(1) lowering,   499918 *, initial conversion to HW specific instructions</column>
+            <column name="">(2) optimizations,   478068 *, high level synthesis optimizations</column>
+        </table>
+    </item>
+    <item name="Instructions per Function for each Compilation Phase">
+        <hiertable>
+            <header size="7" col0="Function" col1="Location" col2="Compile/Link" col3="Unroll/Inline" col4="Array/Struct" col5="Performance" col6="HW Transforms"/>
+            <rows>
+                <row id="0" col0="ifan_r1_shared_engine_top" col1="ifan_r1_shared_engine_top.cpp:3" col2="41253" col3="15273" col4="18426" col5="499753" col5_note="*" col6="478068" col6_note="*">
+                    <row id="19" col0="ifan_r1_block_compute" col1="ifan_r1_block.cpp:82" col2="41042" col3="15162" col4="18205" col5="493628" col6="471778">
+                        <row id="20" col0="ico_conv_r1_main_direct_engine" col1="ifan_stage1_engines.cpp:1003" col2="30570" col3="" col4="" col5="" col6="">
+                            <row id="13" col0="ico_conv_r1_main_engine_impl" col1="ifan_stage1_engines.cpp:880" col2="30568" col3="" col4="" col5="" col6="">
+                                <row id="7" col0="to_input_t" col1="ifan_stage1_engines.cpp:3" col2="727" col3="" col4="" col5="" col6=""/>
+                                <row id="6" col0="pad_r1_main_frame" col1="ifan_stage1_engines.cpp:649" col2="12298" col3="" col4="" col5="" col6="">
+                                    <row id="5" col0="smooth_poles_r1_main" col1="ifan_stage1_engines.cpp:376" col2="9175" col3="" col4="" col5="" col6="">
+                                        <row id="3" col0="vertex_north_r1_main" col1="ifan_stage1_engines.cpp:301" col2="3049" col3="" col4="" col5="" col6="">
+                                            <row id="15" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="127" col3="" col4="" col5="" col6=""/>
+                                        </row>
+                                        <row id="8" col0="vertex_south_r1_main" col1="ifan_stage1_engines.cpp:318" col2="3049" col3="" col4="" col5="" col6="">
+                                            <row id="15" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="127" col3="" col4="" col5="" col6=""/>
+                                        </row>
+                                        <row id="15" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="254" col2_disp="  254 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                    </row>
+                                    <row id="2" col0="decode_src_ri" col1="ifan_stage1_engines.cpp:218" col2="4" col3="" col4="" col5="" col6=""/>
+                                    <row id="11" col0="decode_src_chart" col1="ifan_stage1_engines.cpp:222" col2="6" col3="" col4="" col5="" col6=""/>
+                                    <row id="14" col0="decode_src_h" col1="ifan_stage1_engines.cpp:227" col2="7" col3="" col4="" col5="" col6=""/>
+                                    <row id="10" col0="decode_src_w" col1="ifan_stage1_engines.cpp:233" col2="7" col3="" col4="" col5="" col6=""/>
+                                    <row id="7" col0="to_input_t" col1="ifan_stage1_engines.cpp:3" col2="2908" col2_disp="2,908 (4 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="16" col0="init_output_tile_r1" col1="ifan_stage1_engines.cpp:47" col2="779" col3="" col4="" col5="" col6=""/>
+                                <row id="1" col0="stage_ico_main_weight_tile_compact" col1="ifan_stage1_engines.cpp:165" col2="1117" col3="" col4="" col5="" col6="">
+                                    <row id="9" col0="to_weight_t" col1="ifan_stage1_engines.cpp:7" col2="727" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="12" col0="writeback_output_tile_r1" col1="ifan_stage1_engines.cpp:87" col2="243" col3="" col4="" col5="" col6="">
+                                    <row id="15" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="127" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="17" col0="smooth_output_r1_frame" col1="ifan_stage1_engines.cpp:433" col2="12741" col3="" col4="" col5="" col6="">
+                                    <row id="15" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="254" col2_disp="  254 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                            </row>
+                        </row>
+                        <row id="18" col0="temporal_conv1d_r1_stateful_act_engine" col1="ifan_stage1_engines.cpp:1204" col2="5096" col3="" col4="" col5="" col6="">
+                            <row id="22" col0="temporal_conv1d_r1_stateful_engine_impl&lt;ap_fixed&lt;24, 8, AP_RND, AP_SAT, 0&gt; &gt;" col1="ifan_stage1_engines.cpp:1106" col2="5094" col3="" col4="" col5="" col6="">
+                                <row id="21" col0="stage_temporal_weight_tile" col1="ifan_stage1_engines.cpp:201" col2="777" col3="" col4="" col5="" col6="">
+                                    <row id="9" col0="to_weight_t" col1="ifan_stage1_engines.cpp:7" col2="727" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="15" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="127" col3="" col4="" col5="" col6=""/>
+                            </row>
+                        </row>
+                        <row id="4" col0="lnorm_ico_r1_engine" col1="ifan_stage1_engines.cpp:1257" col2="5169" col3="581" col4="585" col5="24990" col6="23292"/>
+                        <row id="13" col0="ico_conv_r1_main_engine_impl" col1="ifan_stage1_engines.cpp:880" col2="" col3="4444" col4="7413" col5="330262" col6="329948">
+                            <row id="7" col0="to_input_t" col1="ifan_stage1_engines.cpp:3" col2="" col3="142" col4="142" col5="" col6=""/>
+                            <row id="6" col0="pad_r1_main_frame" col1="ifan_stage1_engines.cpp:649" col2="" col3="1311" col4="1573" col5="2846" col6="2845">
+                                <row id="5" col0="smooth_poles_r1_main" col1="ifan_stage1_engines.cpp:376" col2="" col3="621" col4="627" col5="1916" col6="1920">
+                                    <row id="3" col0="vertex_north_r1_main" col1="ifan_stage1_engines.cpp:301" col2="" col3="199" col4="200" col5="740" col6="740"/>
+                                    <row id="8" col0="vertex_south_r1_main" col1="ifan_stage1_engines.cpp:318" col2="" col3="199" col4="200" col5="740" col6="740"/>
+                                </row>
+                                <row id="7" col0="to_input_t" col1="ifan_stage1_engines.cpp:3" col2="" col3="568" col3_disp="  568 (4 calls)" col4="568" col4_disp="  568 (4 calls)" col5="284" col5_disp="   284 (2 calls)" col6="284" col6_disp="   284 (2 calls)"/>
+                            </row>
+                            <row id="16" col0="init_output_tile_r1" col1="ifan_stage1_engines.cpp:47" col2="" col3="163" col4="577" col5="577" col6="584"/>
+                            <row id="9" col0="to_weight_t" col1="ifan_stage1_engines.cpp:7" col2="" col3="142" col4="142" col5="" col6=""/>
+                            <row id="17" col0="smooth_output_r1_frame" col1="ifan_stage1_engines.cpp:433" col2="" col3="1769" col4="1773" col5="298662" col5_disp="298,662 (6 calls)" col6="298686" col6_disp="298,686 (6 calls)"/>
+                        </row>
+                        <row id="22" col0="temporal_conv1d_r1_stateful_engine_impl&lt;ap_fixed&lt;24, 8, AP_RND, AP_SAT, 0&gt; &gt;" col1="ifan_stage1_engines.cpp:1106" col2="" col3="10044" col4="10102" col5="68610" col6="55183">
+                            <row id="9" col0="to_weight_t" col1="ifan_stage1_engines.cpp:7" col2="" col3="142" col4="142" col5="" col6=""/>
+                        </row>
+                    </row>
+                </row>
+            </rows>
+            <notes>
+                <note name="*" desc="Exceeded design size warning message threshold"/>
+            </notes>
+        </hiertable>
+    </item>
+    <item name="Design Size Message Settings">
+        <table>
+            <keys size="3">Message Setting, Value, Description</keys>
+            <column name="config_compile -design_size_maximum_warning">100000, Show a warning when total design instructions exceeds this value</column>
+        </table>
+    </item>
+</design_size>
+

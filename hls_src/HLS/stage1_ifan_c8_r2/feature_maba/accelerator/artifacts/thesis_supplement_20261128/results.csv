@@ -1,0 +1,10 @@
+experiment,status,scope,LUT,FF,DSP,BRAM18K,HLS_cycles,estimated_clock_ns,RTL_min,RTL_avg,RTL_max
+conv_indexed,passed,ConvIco five-block four-window CSim and single-IP HLS synthesis; index ablation,81606,33777,86,84,4864528,3.65,,,
+conv_geometry,passed,ConvIco five-block four-window CSim and single-IP HLS synthesis; index ablation,81403,33763,86,84,1864720,3.65,,,
+conv_cached_p1,passed,ConvIco five-block four-window CSim and single-IP HLS synthesis; index ablation,80124,31670,82,89,812193,3.65,,,
+conv_cached_p2,passed,ConvIco five-block four-window CSim and single-IP HLS synthesis; index ablation,98826,45626,96,114,464457,3.65,,,
+maba_fp32,passed,"MABA four-scene CSim and single-IP HLS synthesis; fixed arithmetic, residency ablation",102514,54129,230,65,481674,3.65,,,
+maba_fixed,passed,"MABA four-scene CSim and single-IP HLS synthesis; fixed arithmetic, residency ablation",97372,53179,230,43,466408,3.65,,,
+temporal_o2_rtl,passed,single-IP two-window RTL co-simulation,28667,12010,37,134,592669,3.65,612382,616265,620148
+maba_controls_exact,passed,native HLS-type MABA storage/control equivalence,,,,,,,,,
+cached_chain_o1_parallel,passed,HLS CSim,,,,,,,,,

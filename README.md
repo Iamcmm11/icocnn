@@ -9,6 +9,7 @@ If you're only looking for our Pytorch implementation of the Icosahedral CNNs, y
 - [Datasets](#datasets)
 - [Other source files](#other-source-files)
 - [Pretrained models](#pretrained-models)
+- [IFAN-Edge hardware notes](#ifan-edge-hardware-notes)
 - [References](#references)
 
 ## Dependencies
@@ -49,6 +50,16 @@ with his code and the pretrained models.
 
 The pretrained models and the test results can be found in the [models](https://github.com/DavidDiazGuerra/icoDOA/tree/master/models)
 and [results](https://github.com/DavidDiazGuerra/icoDOA/tree/master/results) folders.
+
+## IFAN-Edge hardware notes
+
+The workspace also contains an IFAN-Edge B0 HLS study. Its thesis-facing entry
+documents the ConvIco geometry mapping, shared R1 operator chain, MABA fixed-point
+recurrence, ZU7EV synthesis evidence, and unresolved integration boundaries:
+[PL hardware method and results](hls_src/HLS/stage1_ifan_c8_r2/PL_HARDWARE_METHOD_AND_RESULTS.md).
+The accompanying [system datapath](hls_src/HLS/stage1_ifan_c8_r2/ifan_edge_pl_system_architecture.svg)
+and [operator datapath](hls_src/HLS/stage1_ifan_c8_r2/ifan_edge_pl_operator_datapath.svg)
+show the current hierarchy candidate and its validation limits.
 
 ## Other source files
 

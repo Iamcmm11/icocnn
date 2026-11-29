@@ -1,0 +1,42 @@
+{
+  "checkpoint_sha256": "00dfc38d64feb4c4a425da74978a58659905de7dd129b592edfdcede14a38c13",
+  "scope": "B0 MABA output -> original PyTorch readout -> DOA; scene features only",
+  "cases": [
+    {
+      "name": "scene1",
+      "frames": 103,
+      "output_sha256": "2fde534b737091d4ac9f871e65d1bca33eafa302166c8b981e450c8974d9b831",
+      "max_abs_coord": 1.9155442714691162e-05,
+      "coord_rmse": 5.427027098630452e-06,
+      "max_angle_deg": 0.005409108997038785,
+      "undefined_direction_frames": 0
+    },
+    {
+      "name": "scene2",
+      "frames": 103,
+      "output_sha256": "50dbe4eb059ad354eea76f1307af5c6f7b15c566909c4ed4c932cb27f04aad95",
+      "max_abs_coord": 2.2590160369873047e-05,
+      "coord_rmse": 5.8461237154450484e-06,
+      "max_angle_deg": 0.0018762147437963541,
+      "undefined_direction_frames": 0
+    },
+    {
+      "name": "scene3",
+      "frames": 103,
+      "output_sha256": "49b69da8d5879d79b9dfd845ac687d88e06515838a6d179a9ab46a775b7b28f7",
+      "max_abs_coord": 2.3931264877319336e-05,
+      "coord_rmse": 4.547180885770513e-06,
+      "max_angle_deg": 0.018835580782282344,
+      "undefined_direction_frames": 0
+    },
+    {
+      "name": "scene4",
+      "frames": 103,
+      "output_sha256": "5576608b76b3efeb06a81fa7968f8770d20e6bce938d4c845a201dccb6482103",
+      "max_abs_coord": 2.4050474166870117e-05,
+      "coord_rmse": 6.206228937114519e-06,
+      "max_angle_deg": 0.001910883133169886,
+      "undefined_direction_frames": 0
+    }
+  ]
+}

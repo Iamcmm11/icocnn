@@ -1,0 +1,4 @@
+7ef4b0c4e01301f36776cd6462e25b4be9944c2de20ab2d2a8b0d667c08b58f0  /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_convico_top.cpp
+02ad6c538e8014b14936cf0edc779a009293a7e77227db4f42eb66bcd9913aef  /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_convico_top.hpp
+90028472f2f1e7d30aa4193e294714985e244f8376b7830a3ea23986f1b3a07b  /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/test_ifan_r1_convico.cpp
+80304f078ea0d599072c0907da52f17c79a2b1b316d96d555d2f0663aab56f55  /home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/full_stage1_legacy/ifan_stage1_engines.cpp

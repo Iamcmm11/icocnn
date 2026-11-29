@@ -1,0 +1,29 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/test_ifan_r1_temporal_norm.cpp in release mode
+   Compiling ../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/full_stage1_legacy/ifan_stage1_engines.cpp in release mode
+   Compiling ../../../../../../home/cmm/icocnn/hls_src/HLS/stage1_ifan_c8_r2/r1_block/ifan_r1_temporal_norm_top.cpp in release mode
+   Generating csim.exe
+TEMP_NORM block=fusion0 window=0 max_abs=9.0003e-05 pass=1
+TEMP_NORM block=fusion0 window=1 max_abs=0.000100136 pass=1
+TEMP_NORM block=fusion0 window=2 max_abs=9.46224e-05 pass=1
+TEMP_NORM block=fusion0 window=3 max_abs=0.000111938 pass=1
+TEMP_NORM block=fusion1 window=0 max_abs=0.000158489 pass=1
+TEMP_NORM block=fusion1 window=1 max_abs=0.000169605 pass=1
+TEMP_NORM block=fusion1 window=2 max_abs=0.000154942 pass=1
+TEMP_NORM block=fusion1 window=3 max_abs=0.00015327 pass=1
+TEMP_NORM block=fusion2 window=0 max_abs=0.000205815 pass=1
+TEMP_NORM block=fusion2 window=1 max_abs=0.000170112 pass=1
+TEMP_NORM block=fusion2 window=2 max_abs=0.000178039 pass=1
+TEMP_NORM block=fusion2 window=3 max_abs=0.000162065 pass=1
+TEMP_NORM block=fusion3 window=0 max_abs=0.000193238 pass=1
+TEMP_NORM block=fusion3 window=1 max_abs=0.000184536 pass=1
+TEMP_NORM block=fusion3 window=2 max_abs=0.000179648 pass=1
+TEMP_NORM block=fusion3 window=3 max_abs=0.000174522 pass=1
+TEMP_NORM block=final window=0 max_abs=0.000214279 pass=1
+TEMP_NORM block=final window=1 max_abs=0.000223875 pass=1
+TEMP_NORM block=final window=2 max_abs=0.000188112 pass=1
+TEMP_NORM block=final window=3 max_abs=0.000200987 pass=1
+R1_TEMP_NORM_SUMMARY calls=20 max_abs=0.000223875 pass=1
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

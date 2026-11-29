@@ -1,0 +1,57 @@
+================================================================
+== Design Size Report
+================================================================
+
+* Total Instructions per Compilation Phase
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Phase         | Step                        | Instructions | Description                                                                            |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Compile/Link  |                             | 10,507       | After all functions are compiled and linked into a single design                       |
+|               |                             |              |                                                                                        |
+| Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
+|               | (1) unroll                  | 19,143       | user unroll pragmas are applied                                                        |
+|               | (2) simplification          | 11,849       | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  | 11,466       | user inline pragmas are applied                                                        |
+|               | (4) simplification          | 10,741       | simplification of applied user inline pragmas                                          |
+|               |                             |              |                                                                                        |
+| Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
+|               | (1) array partition         | 10,961       | user array partition pragmas are applied                                               |
+|               | (2) simplification          | 10,801       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  | 10,801       | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           | 10,801       | apply array reshape pragmas                                                            |
+|               | (5) access patterns         | 10,840       | array access pattern optmizations                                                      |
+|               |                             |              |                                                                                        |
+| Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
+|               | (1) loop simplification     | 10,840       | loop and instruction simplification                                                    |
+|               | (2) parallelization         | 10,833       | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         | 15,553       | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          | 12,712       | simplification of design after performance transformations                             |
+|               |                             |              |                                                                                        |
+| HW Transforms |                             |              | After hardware transfomations                                                          |
+|               | (1) lowering                | 12,738       | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           | 12,685       | high level synthesis optimizations                                                     |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+
+* Instructions per Function for each Compilation Phase
++-------------------------------------+---------------------------------+--------------+---------------+--------------+-------------+---------------+
+| Function                            | Location                        | Compile/Link | Unroll/Inline | Array/Struct | Performance | HW Transforms |
++-------------------------------------+---------------------------------+--------------+---------------+--------------+-------------+---------------+
+| + ifan_r1_temporal_norm_top         | ifan_r1_temporal_norm_top.cpp:4 | 10,507       | 10,741        | 10,840       | 12,712      | 12,685        |
+|  + temporal_conv1d_r1_stateful_...  | ifan_stage1_engines.cpp:1204    | 5,096        |               |              |             |               |
+|   + temporal_conv1d_r1_stateful_... | ifan_stage1_engines.cpp:1106    | 5,094        |               |              |             |               |
+|    + stage_temporal_weight_tile     | ifan_stage1_engines.cpp:201     |   777        |               |              |             |               |
+|       to_weight_t                   | ifan_stage1_engines.cpp:7       |   727        |               |              |             |               |
+|      to_data_t                      | ifan_stage1_engines.cpp:15      |   127        |               |              |             |               |
+|    lnorm_ico_r1_engine              | ifan_stage1_engines.cpp:1257    | 5,169        |   581         |   589        |   585       |   621         |
+|  + temporal_conv1d_r1_stateful_...  | ifan_stage1_engines.cpp:1106    |              | 10,044        | 10,104       | 11,412      | 11,318        |
+|     to_weight_t                     | ifan_stage1_engines.cpp:7       |              |   142         |   142        |             |               |
++-------------------------------------+---------------------------------+--------------+---------------+--------------+-------------+---------------+
+
+* Design Size Message Settings
++---------------------------------------------+--------+------------------------------------------------------------------+
+| Message Setting                             | Value  | Description                                                      |
++---------------------------------------------+--------+------------------------------------------------------------------+
+| config_compile -design_size_maximum_warning | 100000 | Show a warning when total design instructions exceeds this value |
++---------------------------------------------+--------+------------------------------------------------------------------+
+
+

@@ -1,0 +1,124 @@
+<design_size title="Design Size Report">
+    <item name="Total Instructions per Compilation Phase">
+        <table>
+            <keys size="4">Phase, Step, Instructions, Description</keys>
+            <column name="Compile/Link">,   302748 *, After all functions are compiled and linked into a single design</column>
+            <column name="">, , </column>
+            <column name="Unroll/Inline">, , After user unroll and inline pragmas are applied</column>
+            <column name="">(1) unroll,   115269 *, user unroll pragmas are applied</column>
+            <column name="">(2) simplification,    66002, simplification of applied user unroll pragmas</column>
+            <column name="">(3) inline,    64064, user inline pragmas are applied</column>
+            <column name="">(4) simplification,    60260, simplification of applied user inline pragmas</column>
+            <column name="">, , </column>
+            <column name="Array/Struct">, , After user array partition and struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(1) array partition,    78879, user array partition pragmas are applied</column>
+            <column name="">(2) simplification,    72061, simplification of applied user array partition &amp; struct aggregate/disaggregate pragmas</column>
+            <column name="">(3) aggregate/disaggregate ,    72061, user struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(4) array reshape,    72031, apply array reshape pragmas</column>
+            <column name="">(5) access patterns,    72105, array access pattern optmizations</column>
+            <column name="">, , </column>
+            <column name="Performance">, , After transformations are applied to meet performance pragma targets</column>
+            <column name="">(1) loop simplification,    72103, loop and instruction simplification</column>
+            <column name="">(2) parallelization,   169564 *, loops are unrolled or pipelined to meet performance targets</column>
+            <column name="">(3) array partition, 4740064 *, arrays are partitioned to meet performance targets</column>
+            <column name="">(4) simplification, 1122095 *, simplification of design after performance transformations</column>
+            <column name="">, , </column>
+            <column name="HW Transforms">, , After hardware transfomations</column>
+            <column name="">(1) lowering, 1122291 *, initial conversion to HW specific instructions</column>
+            <column name="">(2) optimizations, 1039050 *, high level synthesis optimizations</column>
+        </table>
+    </item>
+    <item name="Instructions per Function for each Compilation Phase">
+        <hiertable>
+            <header size="7" col0="Function" col1="Location" col2="Compile/Link" col3="Unroll/Inline" col4="Array/Struct" col5="Performance" col6="HW Transforms"/>
+            <rows>
+                <row id="0" col0="ifan_shared_r1_maba_top" col1="ifan_shared_r1_maba_top.cpp:3" col2="302748" col2_note="*" col3="60260" col4="72105" col5="1122095" col5_note="*" col6="1039050" col6_note="*">
+                    <row id="27" col0="load_weights" col1="maba_fixed_window.cpp:92" col2="9061" col3="1828" col4="1826" col5="2086" col6="2160"/>
+                    <row id="33" col0="ifan_r1_block_compute" col1="ifan_r1_block.cpp:82" col2="82084" col2_disp="82,084 (2 calls)" col3="51556" col3_disp="51,556 (2 calls)" col4="63142" col4_disp="63,142 (2 calls)" col5="1102728" col5_disp="1,102,728 (2 calls)" col6="1019826" col6_disp="1,019,826 (2 calls)">
+                        <row id="9" col0="ico_conv_r1_main_direct_engine" col1="ifan_stage1_engines.cpp:1003" col2="61140" col2_disp="61,140 (2 calls)" col3="" col4="" col5="" col6="">
+                            <row id="25" col0="ico_conv_r1_main_engine_impl" col1="ifan_stage1_engines.cpp:880" col2="61136" col2_disp="61,136 (2 calls)" col3="" col4="" col5="" col6="">
+                                <row id="18" col0="to_input_t" col1="ifan_stage1_engines.cpp:3" col2="1454" col2_disp=" 1,454 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                <row id="19" col0="pad_r1_main_frame" col1="ifan_stage1_engines.cpp:649" col2="24596" col2_disp="24,596 (2 calls)" col3="" col4="" col5="" col6="">
+                                    <row id="15" col0="smooth_poles_r1_main" col1="ifan_stage1_engines.cpp:376" col2="18350" col2_disp="18,350 (2 calls)" col3="" col4="" col5="" col6="">
+                                        <row id="7" col0="vertex_north_r1_main" col1="ifan_stage1_engines.cpp:301" col2="6098" col2_disp=" 6,098 (2 calls)" col3="" col4="" col5="" col6="">
+                                            <row id="23" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="254" col2_disp="   254 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                        </row>
+                                        <row id="5" col0="vertex_south_r1_main" col1="ifan_stage1_engines.cpp:318" col2="6098" col2_disp=" 6,098 (2 calls)" col3="" col4="" col5="" col6="">
+                                            <row id="23" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="254" col2_disp="   254 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                        </row>
+                                        <row id="23" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="508" col2_disp="   508 (4 calls)" col3="" col4="" col5="" col6=""/>
+                                    </row>
+                                    <row id="13" col0="decode_src_ri" col1="ifan_stage1_engines.cpp:218" col2="8" col2_disp="     8 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                    <row id="11" col0="decode_src_chart" col1="ifan_stage1_engines.cpp:222" col2="12" col2_disp="    12 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                    <row id="10" col0="decode_src_h" col1="ifan_stage1_engines.cpp:227" col2="14" col2_disp="    14 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                    <row id="8" col0="decode_src_w" col1="ifan_stage1_engines.cpp:233" col2="14" col2_disp="    14 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                    <row id="18" col0="to_input_t" col1="ifan_stage1_engines.cpp:3" col2="5816" col2_disp=" 5,816 (8 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="28" col0="init_output_tile_r1" col1="ifan_stage1_engines.cpp:47" col2="1558" col2_disp=" 1,558 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                <row id="26" col0="stage_ico_main_weight_tile_compact" col1="ifan_stage1_engines.cpp:165" col2="2234" col2_disp=" 2,234 (2 calls)" col3="" col4="" col5="" col6="">
+                                    <row id="32" col0="to_weight_t" col1="ifan_stage1_engines.cpp:7" col2="1454" col2_disp=" 1,454 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="1" col0="writeback_output_tile_r1" col1="ifan_stage1_engines.cpp:87" col2="486" col2_disp="   486 (2 calls)" col3="" col4="" col5="" col6="">
+                                    <row id="23" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="254" col2_disp="   254 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="12" col0="smooth_output_r1_frame" col1="ifan_stage1_engines.cpp:433" col2="25482" col2_disp="25,482 (2 calls)" col3="" col4="" col5="" col6="">
+                                    <row id="23" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="508" col2_disp="   508 (4 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                            </row>
+                        </row>
+                        <row id="24" col0="temporal_conv1d_r1_stateful_act_engine" col1="ifan_stage1_engines.cpp:1204" col2="10192" col2_disp="10,192 (2 calls)" col3="" col4="" col5="" col6="">
+                            <row id="16" col0="temporal_conv1d_r1_stateful_engine_impl&lt;ap_fixed&lt;24, 8, AP_RND, AP_SAT, 0&gt; &gt;" col1="ifan_stage1_engines.cpp:1106" col2="10188" col2_disp="10,188 (2 calls)" col3="" col4="" col5="" col6="">
+                                <row id="17" col0="stage_temporal_weight_tile" col1="ifan_stage1_engines.cpp:201" col2="1554" col2_disp=" 1,554 (2 calls)" col3="" col4="" col5="" col6="">
+                                    <row id="32" col0="to_weight_t" col1="ifan_stage1_engines.cpp:7" col2="1454" col2_disp=" 1,454 (2 calls)" col3="" col4="" col5="" col6=""/>
+                                </row>
+                                <row id="23" col0="to_data_t" col1="ifan_stage1_engines.cpp:15" col2="254" col2_disp="   254 (2 calls)" col3="" col4="" col5="" col6=""/>
+                            </row>
+                        </row>
+                        <row id="21" col0="lnorm_ico_r1_engine" col1="ifan_stage1_engines.cpp:1257" col2="10338" col2_disp="10,338 (2 calls)" col3="1162" col3_disp="1,162 (2 calls)" col4="1170" col4_disp="1,170 (2 calls)" col5="49980" col5_disp=" 49,980 (2 calls)" col6="46584" col6_disp=" 46,584 (2 calls)"/>
+                        <row id="25" col0="ico_conv_r1_main_engine_impl" col1="ifan_stage1_engines.cpp:880" col2="" col3="10614" col3_disp="10,614 (2 calls)" col4="21908" col4_disp="21,908 (2 calls)" col5="667590" col5_disp="667,590 (2 calls)" col6="666320" col6_disp="666,320 (2 calls)">
+                            <row id="18" col0="to_input_t" col1="ifan_stage1_engines.cpp:3" col2="" col3="284" col3_disp="  284 (2 calls)" col4="284" col4_disp="  284 (2 calls)" col5="" col6=""/>
+                            <row id="19" col0="pad_r1_main_frame" col1="ifan_stage1_engines.cpp:649" col2="" col3="2622" col3_disp="2,622 (2 calls)" col4="3146" col4_disp="3,146 (2 calls)" col5="5692" col5_disp="  5,692 (2 calls)" col6="5690" col6_disp="  5,690 (2 calls)">
+                                <row id="15" col0="smooth_poles_r1_main" col1="ifan_stage1_engines.cpp:376" col2="" col3="1242" col3_disp="1,242 (2 calls)" col4="1254" col4_disp="1,254 (2 calls)" col5="3832" col5_disp="  3,832 (2 calls)" col6="3840" col6_disp="  3,840 (2 calls)">
+                                    <row id="7" col0="vertex_north_r1_main" col1="ifan_stage1_engines.cpp:301" col2="" col3="398" col3_disp="  398 (2 calls)" col4="400" col4_disp="  400 (2 calls)" col5="1480" col5_disp="  1,480 (2 calls)" col6="1480" col6_disp="  1,480 (2 calls)"/>
+                                    <row id="5" col0="vertex_south_r1_main" col1="ifan_stage1_engines.cpp:318" col2="" col3="398" col3_disp="  398 (2 calls)" col4="400" col4_disp="  400 (2 calls)" col5="1480" col5_disp="  1,480 (2 calls)" col6="1480" col6_disp="  1,480 (2 calls)"/>
+                                </row>
+                                <row id="18" col0="to_input_t" col1="ifan_stage1_engines.cpp:3" col2="" col3="1136" col3_disp="1,136 (8 calls)" col4="1136" col4_disp="1,136 (8 calls)" col5="568" col5_disp="    568 (4 calls)" col6="568" col6_disp="    568 (4 calls)"/>
+                            </row>
+                            <row id="28" col0="init_output_tile_r1" col1="ifan_stage1_engines.cpp:47" col2="" col3="338" col3_disp="  338 (2 calls)" col4="2214" col4_disp="2,214 (2 calls)" col5="2212" col5_disp="  2,212 (2 calls)" col6="2232" col6_disp="  2,232 (2 calls)"/>
+                            <row id="32" col0="to_weight_t" col1="ifan_stage1_engines.cpp:7" col2="" col3="568" col3_disp="  568 (4 calls)" col4="568" col4_disp="  568 (4 calls)" col5="" col6=""/>
+                            <row id="12" col0="smooth_output_r1_frame" col1="ifan_stage1_engines.cpp:433" col2="" col3="3538" col3_disp="3,538 (2 calls)" col4="3546" col4_disp="3,546 (2 calls)" col5="597324" col5_disp="597,324 (12 calls)" col6="597372" col6_disp="597,372 (12 calls)"/>
+                        </row>
+                        <row id="16" col0="temporal_conv1d_r1_stateful_engine_impl&lt;ap_fixed&lt;24, 8, AP_RND, AP_SAT, 0&gt; &gt;" col1="ifan_stage1_engines.cpp:1106" col2="" col3="39594" col3_disp="39,594 (2 calls)" col4="39878" col4_disp="39,878 (2 calls)" col5="245650" col5_disp="245,650 (2 calls)" col6="180220" col6_disp="180,220 (2 calls)">
+                            <row id="32" col0="to_weight_t" col1="ifan_stage1_engines.cpp:7" col2="" col3="568" col3_disp="  568 (4 calls)" col4="568" col4_disp="  568 (4 calls)" col5="" col6=""/>
+                        </row>
+                    </row>
+                    <row id="22" col0="run_window_engine" col1="maba_fixed_window.cpp:129" col2="211347" col3="6746" col4="6774" col5="10876" col6="10492">
+                        <row id="20" col0="linear&lt;8, 16&gt;" col1="maba_fixed_window.cpp:14" col2="923" col3="" col4="" col5="" col6=""/>
+                        <row id="34" col0="normalize" col1="maba_fixed_window.cpp:112" col2="11555" col3="" col4="" col5="" col6="">
+                            <row id="31" col0="inverse_std_from_variance_sum" col1="maba_fixed_window.cpp:103" col2="7909" col3="" col4="" col5="" col6=""/>
+                        </row>
+                        <row id="6" col0="linear&lt;16, 16&gt;" col1="maba_fixed_window.cpp:14" col2="923" col3="" col4="" col5="" col6=""/>
+                        <row id="3" col0="beta_from_logit" col1="maba_fixed_window.cpp:24" col2="189422" col3="" col4="" col5="" col6=""/>
+                        <row id="35" col0="readout" col1="maba_fixed_window.cpp:79" col2="2652" col3="" col4="" col5="" col6="">
+                            <row id="20" col0="linear&lt;8, 16&gt;" col1="maba_fixed_window.cpp:14" col2="923" col3="" col4="" col5="" col6=""/>
+                            <row id="30" col0="linear&lt;16, 8&gt;" col1="maba_fixed_window.cpp:14" col2="923" col3="" col4="" col5="" col6=""/>
+                        </row>
+                        <row id="4" col0="rsqrt_fixed&lt;37, 13&gt;" col1="hls_sqrt_apfixed.h:365" col2="" col3="4268" col3_disp="4,268 (2 calls)" col4="4172" col4_disp="4,172 (2 calls)" col5="4172" col5_disp="  4,172 (2 calls)" col6="4170" col6_disp="  4,170 (2 calls)">
+                            <row id="14" col0="sqrt_fixed&lt;50, 26&gt;" col1="hls_sqrt_apfixed.h:16" col2="" col3="4194" col3_disp="4,194 (2 calls)" col4="4098" col4_disp="4,098 (2 calls)" col5="4098" col5_disp="  4,098 (2 calls)" col6="4100" col6_disp="  4,100 (2 calls)"/>
+                        </row>
+                    </row>
+                </row>
+            </rows>
+            <notes>
+                <note name="*" desc="Exceeded design size warning message threshold"/>
+            </notes>
+        </hiertable>
+    </item>
+    <item name="Design Size Message Settings">
+        <table>
+            <keys size="3">Message Setting, Value, Description</keys>
+            <column name="config_compile -design_size_maximum_warning">100000, Show a warning when total design instructions exceeds this value</column>
+        </table>
+    </item>
+</design_size>
+
