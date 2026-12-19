@@ -2,6 +2,8 @@
 
 论文主线的算子数学论证、数据通路图和结果边界已集中整理于 [PL 硬件链路与方法论](PL_HARDWARE_METHOD_AND_RESULTS.md)。本文保留细分 HLS 资源、周期与验证数据。
 
+服务器补实验的背景、优先顺序、执行入口和验收口径见 [V19 硬件补实验计划](V19_HARDWARE_VALIDATION_PLAN.md)。
+
 ## 当前论文主对照：PL 内部消融（2026-11-28）
 
 硬件章节服务于模型的 FPGA 映射，以正确初始实现与优化实现的资源、周期和误差对照为主。PS/DMA、上板与 GPU 超越目标不列为当前验收条件；下文 GPU、板级与历史进度按原实验范围保留。11/28已新增同器件几何索引和MABA驻留格式消融、重跑缓存候选综合，并完成Temporal O2双窗RTL。设计、原始XML、宏/源码/输入哈希与汇总见[本轮实验归档](feature_maba/accelerator/artifacts/thesis_supplement_20261128/RESULTS.md)。
