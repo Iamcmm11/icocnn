@@ -1,0 +1,83 @@
+{
+  "source_commit": "0b66f885504053f97735c0b6a564365cb8d05587",
+  "runner_sha256": "96a3a907907714bdb4fcf7774b0f29e2e5d5146586f3acea4467158cea21bfd1",
+  "cpu": 6,
+  "torch": "2.3.1+cu121",
+  "window_samples": 4096,
+  "hop_samples": 3072,
+  "sample_rate": 16000,
+  "channels": 12,
+  "checkpoints": {
+    "F1-C32": {
+      "checkpoint": "1dd5f0b618901ed782b5a234d58a69be11fd8f75409ab57209e30a3e105c5078",
+      "epoch": 80,
+      "parameters": 500096,
+      "state_sha256": "b513d489294c73b65cd633c8b5613226b08d017634e04353127a6c036d9ccf05"
+    },
+    "C8 without MABA": {
+      "checkpoint": "ec75b19cebc0b3300bb9eb00114ee27029bb7e2a642df32ae15274b5c5c51189",
+      "epoch": 64,
+      "parameters": 31561,
+      "state_sha256": "a968b43af9e4ce526cac548d06fce8facaacef461540e68ac90233f0ccf81e1b",
+      "training": {
+        "seed": 42,
+        "epochs": 80,
+        "phase1_epochs": 20,
+        "ifan_init_checkpoint_path": null,
+        "batch_size_phase1": 1,
+        "batch_size_phase2": 10,
+        "lr_phase1": 0.0001,
+        "lr_phase2": 1e-05,
+        "input_ablation_mode": "none"
+      }
+    },
+    "C8 pre-MABA": {
+      "checkpoint": "62e55c426f7139eeef96f0ae84f635d9a37cc3f05f528bb967bf73b81816a843",
+      "epoch": 52,
+      "parameters": 32353,
+      "state_sha256": "cbc50253527fb337328e904a6157d99c0f5b17af6925f222b2e00770b9c69bd9",
+      "training": {
+        "seed": 42,
+        "epochs": 80,
+        "phase1_epochs": 20,
+        "ifan_init_checkpoint_path": "",
+        "batch_size_phase1": 1,
+        "batch_size_phase2": 10,
+        "lr_phase1": 0.0001,
+        "lr_phase2": 1e-05,
+        "input_ablation_mode": "none"
+      }
+    },
+    "Neural-SRP omni": {
+      "checkpoint": "56e66db6e6a66d84e0c4b35f99e54fb1d2c48a413beddf2e1ec6caf8603b62f6",
+      "parameters": 923792
+    }
+  },
+  "input_manifest_sha256": "b1be59c2c8646729f61ad780df96194cd8cc250be01917123004af6c629f0a96",
+  "score_rule": "reference activity >= 2/3",
+  "eval_recordings": [
+    "task1_recording1_benchmark2",
+    "task1_recording6_benchmark2",
+    "task1_recording10_benchmark2",
+    "task1_recording11_benchmark2",
+    "task1_recording12_benchmark2",
+    "task1_recording13_benchmark2",
+    "task1_recording2_benchmark2",
+    "task1_recording3_benchmark2",
+    "task1_recording4_benchmark2",
+    "task1_recording5_benchmark2",
+    "task1_recording7_benchmark2",
+    "task1_recording8_benchmark2",
+    "task1_recording9_benchmark2",
+    "task3_recording1_benchmark2",
+    "task3_recording2_benchmark2",
+    "task3_recording3_benchmark2",
+    "task3_recording4_benchmark2",
+    "task3_recording5_benchmark2",
+    "task5_recording1_benchmark2",
+    "task5_recording2_benchmark2",
+    "task5_recording3_benchmark2",
+    "task5_recording4_benchmark2",
+    "task5_recording5_benchmark2"
+  ]
+}

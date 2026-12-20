@@ -1,0 +1,140 @@
+[
+  {
+    "recording": "task1_recording1_benchmark2",
+    "task": 1,
+    "path": "task1_recording1_benchmark2.npz",
+    "sha256": "9d3effbbd33685e9c7dd5371245158bac0c3c0a6f3a2603c413683790c692fe0"
+  },
+  {
+    "recording": "task1_recording6_benchmark2",
+    "task": 1,
+    "path": "task1_recording6_benchmark2.npz",
+    "sha256": "08120f6fcfda0ea648fbb7541694cdf63b41c7b60121c31b8b73a4dd2b5fda2f"
+  },
+  {
+    "recording": "task1_recording10_benchmark2",
+    "task": 1,
+    "path": "task1_recording10_benchmark2.npz",
+    "sha256": "527297858d5e9b288c3706bdce3cb8f690eafabed89172be60472869b976324f"
+  },
+  {
+    "recording": "task1_recording11_benchmark2",
+    "task": 1,
+    "path": "task1_recording11_benchmark2.npz",
+    "sha256": "35c8963c07a90f25aeebacee74a6559d44655c13952ed29730ebe81fbe533ff9"
+  },
+  {
+    "recording": "task1_recording12_benchmark2",
+    "task": 1,
+    "path": "task1_recording12_benchmark2.npz",
+    "sha256": "608f0669568b989ba7d94201b38b8eb72adff49e542b7ad54d05fd38858485d4"
+  },
+  {
+    "recording": "task1_recording13_benchmark2",
+    "task": 1,
+    "path": "task1_recording13_benchmark2.npz",
+    "sha256": "f37056d9e4a5fef06b2bd3c96808c06b6614000009699a27e3446cf5b8c00053"
+  },
+  {
+    "recording": "task1_recording2_benchmark2",
+    "task": 1,
+    "path": "task1_recording2_benchmark2.npz",
+    "sha256": "af032fd85d89d7247d6246e94df3e7c28e69e93fc521eeeee35aa7466e53947d"
+  },
+  {
+    "recording": "task1_recording3_benchmark2",
+    "task": 1,
+    "path": "task1_recording3_benchmark2.npz",
+    "sha256": "5ba34d828221ee22b2589e86d323b6c8f538dcc0f9de777e70fb0e682790de2e"
+  },
+  {
+    "recording": "task1_recording4_benchmark2",
+    "task": 1,
+    "path": "task1_recording4_benchmark2.npz",
+    "sha256": "204835c6c153929519f8aee860237a94e05fc4b4de41ab0b660bbdae63860696"
+  },
+  {
+    "recording": "task1_recording5_benchmark2",
+    "task": 1,
+    "path": "task1_recording5_benchmark2.npz",
+    "sha256": "afecd4ccfbc09e4b4b76fb1eddaca45601fc2674b6db4d703f521b3f55a77bb6"
+  },
+  {
+    "recording": "task1_recording7_benchmark2",
+    "task": 1,
+    "path": "task1_recording7_benchmark2.npz",
+    "sha256": "85ed50a660d590673d5ff92752a6624a45084f9c9b2871cb706a3b82bfade662"
+  },
+  {
+    "recording": "task1_recording8_benchmark2",
+    "task": 1,
+    "path": "task1_recording8_benchmark2.npz",
+    "sha256": "66146c529ff8eb5ee6da86dcec9ea980cc780ea1eaead89163b09f6d9bc136ff"
+  },
+  {
+    "recording": "task1_recording9_benchmark2",
+    "task": 1,
+    "path": "task1_recording9_benchmark2.npz",
+    "sha256": "fbc9a6b8708369791158ccdc1196ec944b611031125d169d35db305ae3f537f9"
+  },
+  {
+    "recording": "task3_recording1_benchmark2",
+    "task": 3,
+    "path": "task3_recording1_benchmark2.npz",
+    "sha256": "72bac064013df27aeaa98251418e1bc3e1f2eff44e2a046532e2c2dc4f723868"
+  },
+  {
+    "recording": "task3_recording2_benchmark2",
+    "task": 3,
+    "path": "task3_recording2_benchmark2.npz",
+    "sha256": "0a47469ef0f6467360fcc38f29590e8972bd6f4bd7b70b8288398e2b8d223ded"
+  },
+  {
+    "recording": "task3_recording3_benchmark2",
+    "task": 3,
+    "path": "task3_recording3_benchmark2.npz",
+    "sha256": "e5a80ab140505e479eb0e1c383d865502331a41f60e67fe4deab90cc50877d89"
+  },
+  {
+    "recording": "task3_recording4_benchmark2",
+    "task": 3,
+    "path": "task3_recording4_benchmark2.npz",
+    "sha256": "e8afdadae721d439eb740dc0eaddc40d59681d210243e8cbea8dd8d88d3f10d5"
+  },
+  {
+    "recording": "task3_recording5_benchmark2",
+    "task": 3,
+    "path": "task3_recording5_benchmark2.npz",
+    "sha256": "2a35314bdcc580925458ccd25d2e97b53d126a0bcc3053a91c44e9af727e9929"
+  },
+  {
+    "recording": "task5_recording1_benchmark2",
+    "task": 5,
+    "path": "task5_recording1_benchmark2.npz",
+    "sha256": "b93252bb2376b523e7ab2715acb474f43f755ea96210ecf8396e226d1ae66d97"
+  },
+  {
+    "recording": "task5_recording2_benchmark2",
+    "task": 5,
+    "path": "task5_recording2_benchmark2.npz",
+    "sha256": "3a7c14f4de3136d0da9bb2db5870a76b26017fe80d4e88329dd699756f7a6e2a"
+  },
+  {
+    "recording": "task5_recording3_benchmark2",
+    "task": 5,
+    "path": "task5_recording3_benchmark2.npz",
+    "sha256": "ce56a7ddb3b5abdce62e9be48ed530891ecb151bca2abd9e8a0f580b2b08a002"
+  },
+  {
+    "recording": "task5_recording4_benchmark2",
+    "task": 5,
+    "path": "task5_recording4_benchmark2.npz",
+    "sha256": "28970d0515e480bf919dc79778f0792c1a4dd761c0f2fb07505c118ce2151db0"
+  },
+  {
+    "recording": "task5_recording5_benchmark2",
+    "task": 5,
+    "path": "task5_recording5_benchmark2.npz",
+    "sha256": "b0d011fcdb72dff05ec7c3a1370edc9ae4350958511d0bae502a45a6a4df20be"
+  }
+]

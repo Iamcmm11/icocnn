@@ -1,0 +1,13 @@
+{
+  "split": "dev",
+  "scope": "Benchmark2 12ch Tasks 1,3,5",
+  "recordings": 9,
+  "model": "C8 pre-MABA",
+  "criterion": "minimum per-recording macro spherical MAE on common valid reference-active native windows",
+  "tie_break": "array_webrtc",
+  "macro_sphere_mae_deg": {
+    "array_webrtc": 10.918946215073094,
+    "pass": 7.6202789122302255
+  },
+  "selected": "pass"
+}

@@ -1,6 +1,15 @@
 # LOCATA 论文对比中的定位精度与部署成本
 
-V20 的输入门控诊断、固定 C8 的 MABA 对照和因果跟踪补实验见 [服务器执行说明](V20_LOCATA_COMPARISON_SERVER_GUIDE.md)。
+## 2026-12-20 补实验结论
+
+V20 补实验覆盖 Task 1 的 13 段门控诊断、全部 23 段录音的同宽与外部对照，以及 Task 3/5 十段录音的增量跟踪。已将结果写进论文第 5.5、5.6 节的更新稿。这份稿件包含门控消融、同宽比较、实际可用方向对照和 GAMF-H 静态定位表。 [论文更新稿](../outputs/v20_locata_comparison_20261220/paper_tables_zh.md) · [逐项结果](../outputs/v20_locata_comparison_20261220/RESULTS.md) · [核验记录](../outputs/v20_locata_comparison_20261220/audit.json) · [服务器执行说明](V20_LOCATA_COMPARISON_SERVER_GUIDE.md)
+
+- **输入门控。** 固定 C8 pre-MABA 在相同 52 个 Task 1 活动点上，阵列 WebRTC 输入门控为 15.00°，关闭输入门控为 6.26°，参考源语音门控为 5.56°。独立开发集上前两个配置为 10.92° 与 7.62°，因此正式重评锁定关闭特征图输入门控。 [开发集决策](../outputs/v20_locata_comparison_20261220/gate_decision.json) · [逐录音诊断](../outputs/v20_locata_comparison_20261220/p0_per_recording.csv)
+- **离线同点评分。** 261 个共同活动点上，F1-C32、无 MABA 的 C8、C8 pre-MABA 和 Neural-SRP 的球面 MAE 分别为 5.82°、6.67°、7.31° 和 3.38°。C8 pre-MABA 的 P90 为 10.91°，低于无 MABA 的 11.98°。历史模型配对均值差为 +0.64°，95% 录音自举区间为 [−0.25°, +1.83°]。同一增强检查点内旁路 MABA 后为 9.51°。 [精度表](../outputs/v20_locata_comparison_20261220/p1_summary.csv) · [配对区间](../outputs/v20_locata_comparison_20261220/p1_paired_bootstrap.json)
+- **动态跟踪。** 从相同的 16 kHz 波形起点按真实 CPU 增量服务时间回放，每 192 ms 使用当时最新可用的方向。在 922 个共同活动查询上，C8 pre-MABA 和 Neural-SRP 的球面 MAE 分别为 10.76° 与 18.04°，可用覆盖率为 99.14% 与 88.23%，估计信息年龄中位数为 192 ms 与 3072 ms。两者首个输出的 CPU 回放中位数约为 278 ms 与 3162 ms。40 条增量轨迹与整段结果的最大角差为 0.02602°。 [增量跟踪表](../outputs/v20_locata_comparison_20261220/p2_summary.csv) · [轨迹校验](../outputs/v20_locata_comparison_20261220/stream/offline_parity.csv)
+- **静态三维文献对照。** 在锁定的阵列输入规则下，12 通道 C8 pre-MABA 的 Task 1 球面 MAE 为 6.10°。GAMF-H 的 6 通道和 8 通道原文为 5.23° 与 3.76°。比较表保留了录音数、分段、质心参考与通道条件。 [静态对照表](../outputs/v20_locata_comparison_20261220/gamf_task1_summary.csv) · [GAMF-H 原文](https://arxiv.org/html/2609.34216v1#S3)
+
+## 2026-12-19 初次统一重评与成本归档
 
 统一重评与 CPU 实验已完成。可直接引用的正文、表 A 至 E 及表注见[论文结果稿](../outputs/locata_thesis_comparison_20261219/paper_tables_zh.md)。对应数据覆盖 23 段录音、三模型共同的 261 个活动时间点和 690 次正式计时。下文保留实验设计和历史结果的核对信息。 [核验记录](../outputs/locata_thesis_comparison_20261219/audit.json)
 

@@ -1,0 +1,21 @@
+{
+  "state": "verified",
+  "task1_recordings": 13,
+  "eval_recordings": 23,
+  "dynamic_recordings": 10,
+  "incremental_traces": 40,
+  "max_stream_offline_angle_deg": 0.026015069105926387,
+  "sha256": {
+    "RESULTS.md": "8b364e8e23e42ab5c4c98bcd0da14a16e5a0143ac4b2bf0cab702f543721b9d1",
+    "paper_tables_zh.md": "dcc04947fff4c2910286a562cff619ce2216e66022f3b79aefc641ff22ef4f48",
+    "p1_summary.csv": "1a109065e510cd1685301aacfcb68b2b0fa42b29e78d9cbc72b1bdad992e2e52",
+    "p2_summary.csv": "41268a4d385fca53f34e652e0bacc99de0a2dcfd4e8d1d8853edbc5f39ecf708",
+    "gamf_task1_summary.csv": "6525d5b090202720ddd63fcab9c01a9db55979918c78fd1a2de264293771dfda",
+    "p0_gate_per_window.csv": "8c68ff86c4a819ddddff946c311acb8503cb56b5c6e1278cbd236356a6bc9a23",
+    "p0_array_replay.csv": "cd1beec59c8b81000e6087279f9a57ba231487d8797415eb9ebd096355e98c55",
+    "p1_paired_per_recording.csv": "479d6502d0b96b20f311b1a9f3582213f466bedb1b410ea61ecc6273183b6198",
+    "stream/query_results.csv": "8421cf13d4c59e146e35f8c93d3eb0bedf65d22c6017f9aa52eb293458cfd625",
+    "stream/incremental_timings.csv": "29095348fe48ed43b3917365ce0cda539e19191a1be3b4045e9f6de0dc7d3f5f",
+    "stream/offline_parity.csv": "ff096f3de1177deae4f8dbb70c9e3f993aef97ef4d38a21f1b9181ec11e4ac38"
+  }
+}

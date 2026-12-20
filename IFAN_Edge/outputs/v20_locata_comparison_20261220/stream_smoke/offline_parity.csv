@@ -1,0 +1,5 @@
+﻿recording,model,outputs,max_offline_difference_deg
+task3_recording1_benchmark2,F1-C32,103,0.0038692284528604164
+task3_recording1_benchmark2,C8 without MABA,103,0.00428316255792216
+task3_recording1_benchmark2,C8 pre-MABA,103,0.002699554770214615
+task3_recording1_benchmark2,Neural-SRP omni,20,0.0012155062850126525

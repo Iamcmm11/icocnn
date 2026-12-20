@@ -1,0 +1,825 @@
+﻿recording,task,model,rule,query_index,query_s,active,rapid_turn,speech_recovery,available,all_models_available,sphere_error_deg,estimate_age_ms,first_available_ms
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,0,0.128,1,0,0,0,0,,,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,1,0.32,1,0,0,1,0,2.1071176908927307,192.0,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,2,0.512,1,0,0,1,0,1.7031906349742276,192.0,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,3,0.704,1,0,0,1,0,2.3595059863335486,191.99999999999994,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,4,0.896,1,0,0,1,0,2.2021962011949676,192.00000000000006,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,5,1.088,1,0,0,1,0,1.9632090794308474,192.00000000000006,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,6,1.28,1,0,0,1,0,2.046350913694353,191.99999999999994,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,7,1.472,1,0,0,1,0,2.570003102379346,191.99999999999994,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,8,1.664,1,0,0,1,0,2.213667358947336,191.99999999999994,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,9,1.856,1,0,0,1,0,2.169656269621865,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,10,2.048,0,0,0,1,0,2.5514804390284556,191.99999999999994,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,11,2.24,0,0,0,1,0,2.2873206948479274,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,12,2.432,0,0,0,1,0,1.7703397530539773,191.99999999999972,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,13,2.624,1,0,1,1,0,1.6528752810987473,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,14,2.816,1,0,1,1,0,3.313214454385746,191.99999999999972,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,15,3.008,1,0,1,1,0,3.799093587262962,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,16,3.2,1,0,0,1,1,3.5478962106005123,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,17,3.392,1,0,0,1,1,3.1902078220239236,191.99999999999972,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,18,3.584,1,0,0,1,1,2.7999122497819475,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,19,3.776,1,0,0,1,1,2.468200043541009,191.99999999999972,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,20,3.968,1,0,0,1,1,2.408318177690681,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,21,4.16,1,0,0,1,1,2.4709913256325993,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,22,4.352,1,0,0,1,1,3.857000432626689,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,23,4.544,1,0,0,1,1,4.416015555054416,191.9999999999993,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,24,4.736,0,0,0,1,1,4.194870493735253,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,25,4.928,0,0,0,1,1,4.293991706914418,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,26,5.12,0,0,0,1,1,2.8467791276889436,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,27,5.312,1,0,1,1,1,2.506974502527171,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,28,5.504,1,0,1,1,1,2.2013189873615766,191.9999999999993,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,29,5.696,1,0,1,1,1,3.1449860739403293,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,30,5.888,1,0,0,1,1,2.927768608067093,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,31,6.08,1,0,0,1,1,2.5864996023943454,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,32,6.272,1,0,0,1,1,1.9249270663246916,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,33,6.464,1,0,0,1,1,1.8382792119454434,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,34,6.656,1,0,0,1,1,3.4175044123786815,191.9999999999993,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,35,6.848,1,0,0,1,1,5.698514957789611,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,36,7.04,1,0,0,1,1,8.122965790486633,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,37,7.232,1,0,0,1,1,7.827616396983792,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,38,7.424,1,0,0,1,1,7.386389528936627,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,39,7.616,1,0,0,1,1,5.719519946645957,191.9999999999993,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,40,7.808,1,0,0,1,1,4.612135070353214,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,41,8.0,1,0,0,1,1,3.199448027103125,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,42,8.192,0,0,0,1,1,0.9088659476077189,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,43,8.384,0,0,0,1,1,3.3446005320403547,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,44,8.576,0,0,0,1,1,9.62770950711286,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,45,8.768,0,0,0,1,1,27.937731369086027,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,46,8.96,1,0,1,1,1,9.749571914861821,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,47,9.152,1,0,1,1,1,7.663721202243095,191.9999999999984,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,48,9.344,1,0,1,1,1,8.526060605982815,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,49,9.536,1,0,0,1,1,8.700984519084402,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,50,9.728,1,0,0,1,1,7.0169125946691935,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,51,9.92,1,0,0,1,1,5.3584084889585455,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,52,10.112,1,0,0,1,1,3.068703355915076,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,53,10.304,0,0,0,1,1,2.2266812600552623,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,54,10.496,0,0,0,1,1,6.112579846694238,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,55,10.688,0,0,0,1,1,11.87820908845612,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,56,10.88,0,0,0,1,1,10.618792648251116,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,57,11.072,0,0,0,1,1,14.349336467377917,191.9999999999984,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,58,11.264,0,0,0,1,1,52.65499169355105,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,59,11.456,0,0,0,1,1,58.14295305707506,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,60,11.648,1,0,1,1,1,58.862805472527896,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,61,11.84,1,0,1,1,1,54.026559758878165,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,62,12.032,1,0,1,1,1,47.4305901734616,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,63,12.224,1,0,0,1,1,48.220635342741275,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,64,12.416,1,0,0,1,1,14.626935517710306,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,65,12.608,1,0,0,1,1,10.355724615222186,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,66,12.8,1,0,0,1,1,7.953053966385914,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,67,12.992,1,0,0,1,1,5.185211327444568,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,68,13.184,1,0,0,1,1,4.85260470738558,191.9999999999984,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,69,13.376,1,0,0,1,1,4.4130960905342285,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,70,13.568,1,0,0,1,1,3.996522285352286,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,71,13.76,1,0,0,1,1,2.1546438366301492,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,72,13.952,1,0,0,1,1,1.6864517856731842,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,73,14.144,1,0,0,1,1,1.7244299448783744,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,74,14.336,0,0,0,1,1,4.274626103693253,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,75,14.528,0,0,0,1,1,7.516474216975957,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,76,14.72,0,0,0,1,1,7.830653919926527,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,77,14.912,0,0,0,1,1,7.1801245719714215,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,78,15.104,1,0,1,1,1,6.315259639064187,191.9999999999984,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,79,15.296,1,0,1,1,1,6.6197032479210325,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,80,15.488,1,0,1,1,1,8.2093068608281,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,81,15.68,1,0,0,1,1,9.05783190492579,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,82,15.872,1,0,0,1,1,10.01586541218611,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,83,16.064,1,0,0,1,1,10.006356105565132,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,84,16.256,1,0,0,1,1,11.08835653047917,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,85,16.448,1,0,0,1,1,10.81256068458269,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,86,16.64,1,0,0,1,1,11.457778435481883,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,87,16.832,1,0,0,1,1,6.805141195732038,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,88,17.024,1,0,0,1,1,7.726838338485369,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,89,17.216,1,0,0,1,1,1.5126585270642097,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,90,17.408,1,0,0,1,1,1.664124474821627,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,91,17.6,1,0,0,1,1,1.9407948678749576,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,92,17.792,1,0,0,1,1,2.295108475082192,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,93,17.984,0,0,0,1,1,2.2355733285173423,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,94,18.176,0,0,0,1,1,3.6448889854284094,191.99999999999662,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,95,18.368,0,0,0,1,1,3.465765251812527,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,96,18.56,0,0,0,1,1,4.644481038073516,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,97,18.752,1,0,1,1,1,3.938475331646213,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,98,18.944,1,0,1,1,1,3.1944212133440466,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,99,19.136,1,0,1,1,1,5.214596628747229,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,100,19.328,1,0,0,1,1,6.839973595707057,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,101,19.52,1,0,0,1,1,7.169193243992378,192.00000000000017,256.0
+task3_recording1_benchmark2,3,F1-C32,audio_requirement,102,19.712,1,0,0,1,1,7.291959454492559,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,0,0.128,1,0,0,0,0,,,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,1,0.32,1,0,0,1,0,6.694675399788328,192.0,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,2,0.512,1,0,0,1,0,3.963765020834553,192.0,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,3,0.704,1,0,0,1,0,1.13813893849242,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,4,0.896,1,0,0,1,0,2.745947219470445,192.00000000000006,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,5,1.088,1,0,0,1,0,2.305579341743402,192.00000000000006,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,6,1.28,1,0,0,1,0,2.3839768939248582,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,7,1.472,1,0,0,1,0,2.2312982008227538,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,8,1.664,1,0,0,1,0,2.9245454511147253,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,9,1.856,1,0,0,1,0,2.0380327365522226,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,10,2.048,0,0,0,1,0,2.259007946753012,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,11,2.24,0,0,0,1,0,0.9739640045740956,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,12,2.432,0,0,0,1,0,3.091199190117776,191.99999999999972,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,13,2.624,1,0,1,1,0,1.1799798473927599,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,14,2.816,1,0,1,1,0,1.7697500980204366,191.99999999999972,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,15,3.008,1,0,1,1,0,4.137283145828499,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,16,3.2,1,0,0,1,1,5.921349248028282,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,17,3.392,1,0,0,1,1,4.7034408702971815,191.99999999999972,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,18,3.584,1,0,0,1,1,3.3787407835018035,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,19,3.776,1,0,0,1,1,3.5290172521218484,191.99999999999972,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,20,3.968,1,0,0,1,1,2.7689299276780845,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,21,4.16,1,0,0,1,1,3.878126076095378,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,22,4.352,1,0,0,1,1,5.01046197423559,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,23,4.544,1,0,0,1,1,4.241060668704022,191.9999999999993,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,24,4.736,0,0,0,1,1,3.891083165297683,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,25,4.928,0,0,0,1,1,3.3906006859971396,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,26,5.12,0,0,0,1,1,9.486836174114705,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,27,5.312,1,0,1,1,1,11.698120473378259,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,28,5.504,1,0,1,1,1,1.337318515584812,191.9999999999993,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,29,5.696,1,0,1,1,1,1.9994575153252006,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,30,5.888,1,0,0,1,1,4.543131771971027,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,31,6.08,1,0,0,1,1,3.2079681109998486,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,32,6.272,1,0,0,1,1,3.6014745440676657,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,33,6.464,1,0,0,1,1,2.7344369515418836,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,34,6.656,1,0,0,1,1,4.716535271025642,191.9999999999993,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,35,6.848,1,0,0,1,1,6.495695703715997,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,36,7.04,1,0,0,1,1,7.591087758240646,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,37,7.232,1,0,0,1,1,7.0126273814819315,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,38,7.424,1,0,0,1,1,5.953797155276019,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,39,7.616,1,0,0,1,1,6.1783485980740425,191.9999999999993,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,40,7.808,1,0,0,1,1,4.703114707063651,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,41,8.0,1,0,0,1,1,3.4369487256018862,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,42,8.192,0,0,0,1,1,1.7176918486915178,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,43,8.384,0,0,0,1,1,4.318849873536716,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,44,8.576,0,0,0,1,1,9.592142295649612,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,45,8.768,0,0,0,1,1,35.702208503882034,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,46,8.96,1,0,1,1,1,31.986325737053228,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,47,9.152,1,0,1,1,1,11.384762979622575,191.9999999999984,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,48,9.344,1,0,1,1,1,10.844000914346806,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,49,9.536,1,0,0,1,1,12.685411299700531,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,50,9.728,1,0,0,1,1,13.194548620228973,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,51,9.92,1,0,0,1,1,5.112965717687053,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,52,10.112,1,0,0,1,1,3.404612712573486,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,53,10.304,0,0,0,1,1,2.317362908132038,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,54,10.496,0,0,0,1,1,2.003098891321106,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,55,10.688,0,0,0,1,1,11.834702156880592,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,56,10.88,0,0,0,1,1,14.56419611857912,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,57,11.072,0,0,0,1,1,20.915900029180925,191.9999999999984,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,58,11.264,0,0,0,1,1,43.55468522878858,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,59,11.456,0,0,0,1,1,56.63269121704676,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,60,11.648,1,0,1,1,1,59.239857559322495,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,61,11.84,1,0,1,1,1,58.953750878572855,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,62,12.032,1,0,1,1,1,55.816123003813225,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,63,12.224,1,0,0,1,1,51.44910379132215,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,64,12.416,1,0,0,1,1,17.19430369248154,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,65,12.608,1,0,0,1,1,13.962596825268871,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,66,12.8,1,0,0,1,1,9.809011923133253,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,67,12.992,1,0,0,1,1,6.494626268962113,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,68,13.184,1,0,0,1,1,0.6461752765525753,191.9999999999984,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,69,13.376,1,0,0,1,1,0.6436366524499888,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,70,13.568,1,0,0,1,1,0.8088264656791452,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,71,13.76,1,0,0,1,1,3.44105828774864,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,72,13.952,1,0,0,1,1,3.7528266620865005,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,73,14.144,1,0,0,1,1,3.8465695816562775,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,74,14.336,0,0,0,1,1,3.9238693935361484,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,75,14.528,0,0,0,1,1,5.262308728846496,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,76,14.72,0,0,0,1,1,3.361972354266899,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,77,14.912,0,0,0,1,1,3.959755168866035,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,78,15.104,1,0,1,1,1,4.021455948659154,191.9999999999984,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,79,15.296,1,0,1,1,1,8.811314929011797,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,80,15.488,1,0,1,1,1,11.6473198246325,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,81,15.68,1,0,0,1,1,11.389274154715958,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,82,15.872,1,0,0,1,1,14.465270666927747,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,83,16.064,1,0,0,1,1,14.481325276548727,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,84,16.256,1,0,0,1,1,13.36829136275709,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,85,16.448,1,0,0,1,1,12.890286017971528,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,86,16.64,1,0,0,1,1,12.807393885954948,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,87,16.832,1,0,0,1,1,12.330938397827456,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,88,17.024,1,0,0,1,1,10.597589097264477,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,89,17.216,1,0,0,1,1,8.650774186571448,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,90,17.408,1,0,0,1,1,4.674013898391163,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,91,17.6,1,0,0,1,1,3.0842364482650435,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,92,17.792,1,0,0,1,1,2.209435938623052,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,93,17.984,0,0,0,1,1,1.8905943218993995,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,94,18.176,0,0,0,1,1,4.098687603265119,191.99999999999662,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,95,18.368,0,0,0,1,1,5.476488278635466,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,96,18.56,0,0,0,1,1,5.332704642997819,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,97,18.752,1,0,1,1,1,5.260838685826586,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,98,18.944,1,0,1,1,1,4.745477989142425,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,99,19.136,1,0,1,1,1,9.71818362606721,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,100,19.328,1,0,0,1,1,14.368032436006327,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,101,19.52,1,0,0,1,1,13.496254492394453,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 without MABA,audio_requirement,102,19.712,1,0,0,1,1,16.665883022220832,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,0,0.128,1,0,0,0,0,,,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,1,0.32,1,0,0,1,0,5.747039659176391,192.0,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,2,0.512,1,0,0,1,0,2.6434052265269004,192.0,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,3,0.704,1,0,0,1,0,1.2943475771899229,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,4,0.896,1,0,0,1,0,1.8841861381280967,192.00000000000006,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,5,1.088,1,0,0,1,0,1.5521942676058738,192.00000000000006,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,6,1.28,1,0,0,1,0,2.0115637300926124,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,7,1.472,1,0,0,1,0,2.692123562224385,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,8,1.664,1,0,0,1,0,2.915331929845074,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,9,1.856,1,0,0,1,0,3.2132042399354854,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,10,2.048,0,0,0,1,0,0.4343851275525291,191.99999999999994,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,11,2.24,0,0,0,1,0,2.119711284909007,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,12,2.432,0,0,0,1,0,0.7363773293745255,191.99999999999972,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,13,2.624,1,0,1,1,0,1.7330462498698025,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,14,2.816,1,0,1,1,0,2.8113254917398898,191.99999999999972,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,15,3.008,1,0,1,1,0,4.957816112584172,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,16,3.2,1,0,0,1,1,5.7400471877273676,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,17,3.392,1,0,0,1,1,5.658237806225518,191.99999999999972,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,18,3.584,1,0,0,1,1,4.56813100368514,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,19,3.776,1,0,0,1,1,2.794327145361835,191.99999999999972,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,20,3.968,1,0,0,1,1,3.5158638922127543,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,21,4.16,1,0,0,1,1,4.065566831797956,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,22,4.352,1,0,0,1,1,5.296897545052258,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,23,4.544,1,0,0,1,1,5.347814385879454,191.9999999999993,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,24,4.736,0,0,0,1,1,5.128490851692613,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,25,4.928,0,0,0,1,1,4.672078630018795,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,26,5.12,0,0,0,1,1,5.672609257711706,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,27,5.312,1,0,1,1,1,22.3466392656993,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,28,5.504,1,0,1,1,1,0.25432343052197337,191.9999999999993,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,29,5.696,1,0,1,1,1,3.306819518041746,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,30,5.888,1,0,0,1,1,3.1445438363549085,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,31,6.08,1,0,0,1,1,3.8915038940254125,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,32,6.272,1,0,0,1,1,3.1871784561156367,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,33,6.464,1,0,0,1,1,2.8277531542629495,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,34,6.656,1,0,0,1,1,2.6676866137898125,191.9999999999993,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,35,6.848,1,0,0,1,1,4.817278196028666,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,36,7.04,1,0,0,1,1,6.104373222873666,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,37,7.232,1,0,0,1,1,6.395093307867712,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,38,7.424,1,0,0,1,1,6.913646296026926,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,39,7.616,1,0,0,1,1,5.183157719715204,191.9999999999993,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,40,7.808,1,0,0,1,1,2.672733588241092,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,41,8.0,1,0,0,1,1,2.052654824918787,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,42,8.192,0,0,0,1,1,2.62272038752084,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,43,8.384,0,0,0,1,1,5.936689435329121,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,44,8.576,0,0,0,1,1,7.697565620573002,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,45,8.768,0,0,0,1,1,29.274750204757936,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,46,8.96,1,0,1,1,1,32.49169826236151,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,47,9.152,1,0,1,1,1,12.343781528666918,191.9999999999984,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,48,9.344,1,0,1,1,1,7.063358882939345,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,49,9.536,1,0,0,1,1,4.276967209194541,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,50,9.728,1,0,0,1,1,3.702827835057317,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,51,9.92,1,0,0,1,1,3.474548395524995,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,52,10.112,1,0,0,1,1,1.5141126275617336,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,53,10.304,0,0,0,1,1,2.7457213223392745,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,54,10.496,0,0,0,1,1,2.2720861711595375,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,55,10.688,0,0,0,1,1,4.359929050703968,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,56,10.88,0,0,0,1,1,6.779628385961269,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,57,11.072,0,0,0,1,1,13.74109335818265,191.9999999999984,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,58,11.264,0,0,0,1,1,57.85058135342017,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,59,11.456,0,0,0,1,1,60.11409149200898,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,60,11.648,1,0,1,1,1,60.28718754041568,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,61,11.84,1,0,1,1,1,60.23820529126893,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,62,12.032,1,0,1,1,1,58.65955194555007,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,63,12.224,1,0,0,1,1,54.88197115746851,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,64,12.416,1,0,0,1,1,13.11868826167314,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,65,12.608,1,0,0,1,1,8.191559139763235,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,66,12.8,1,0,0,1,1,4.932754192834263,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,67,12.992,1,0,0,1,1,4.270439096243595,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,68,13.184,1,0,0,1,1,3.944280301852603,191.9999999999984,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,69,13.376,1,0,0,1,1,2.183821394737497,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,70,13.568,1,0,0,1,1,2.607679754055857,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,71,13.76,1,0,0,1,1,2.1653363638214618,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,72,13.952,1,0,0,1,1,3.0754530372636397,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,73,14.144,1,0,0,1,1,2.3969987179439123,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,74,14.336,0,0,0,1,1,1.8088487749763047,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,75,14.528,0,0,0,1,1,2.758513159608697,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,76,14.72,0,0,0,1,1,1.065871200497199,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,77,14.912,0,0,0,1,1,2.3413359128946034,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,78,15.104,1,0,1,1,1,3.660375139958656,191.9999999999984,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,79,15.296,1,0,1,1,1,7.4123179993654835,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,80,15.488,1,0,1,1,1,11.51625177822133,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,81,15.68,1,0,0,1,1,18.24837472319568,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,82,15.872,1,0,0,1,1,16.01982683304105,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,83,16.064,1,0,0,1,1,13.895328546921332,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,84,16.256,1,0,0,1,1,6.389946650923436,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,85,16.448,1,0,0,1,1,5.651021705574955,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,86,16.64,1,0,0,1,1,9.918850425866166,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,87,16.832,1,0,0,1,1,5.978998157223321,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,88,17.024,1,0,0,1,1,6.445168609234111,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,89,17.216,1,0,0,1,1,1.3222878180570017,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,90,17.408,1,0,0,1,1,1.1733331765473516,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,91,17.6,1,0,0,1,1,1.653194455988879,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,92,17.792,1,0,0,1,1,2.3359533764856923,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,93,17.984,0,0,0,1,1,0.7696315382519046,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,94,18.176,0,0,0,1,1,3.2150636989216648,191.99999999999662,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,95,18.368,0,0,0,1,1,4.181192041343439,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,96,18.56,0,0,0,1,1,4.777417590016687,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,97,18.752,1,0,1,1,1,4.575135924418674,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,98,18.944,1,0,1,1,1,1.317825105911621,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,99,19.136,1,0,1,1,1,8.295215942458517,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,100,19.328,1,0,0,1,1,9.889019446695801,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,101,19.52,1,0,0,1,1,10.636676103235006,192.00000000000017,256.0
+task3_recording1_benchmark2,3,C8 pre-MABA,audio_requirement,102,19.712,1,0,0,1,1,14.327453440042715,192.00000000000017,256.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,0,0.128,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,1,0.32,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,2,0.512,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,3,0.704,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,4,0.896,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,5,1.088,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,6,1.28,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,7,1.472,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,8,1.664,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,9,1.856,1,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,10,2.048,0,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,11,2.24,0,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,12,2.432,0,0,0,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,13,2.624,1,0,1,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,14,2.816,1,0,1,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,15,3.008,1,0,1,0,0,,,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,16,3.2,1,0,0,1,1,3.2253751850080827,2688.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,17,3.392,1,0,0,1,1,3.007697171372452,2880.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,18,3.584,1,0,0,1,1,2.397719662061814,3072.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,19,3.776,1,0,0,1,1,1.5403860829145555,3264.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,20,3.968,1,0,0,1,1,0.8322982729186474,3456.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,21,4.16,1,0,0,1,1,0.9124839366436096,2688.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,22,4.352,1,0,0,1,1,0.8566705866151452,2880.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,23,4.544,1,0,0,1,1,1.0435029906028512,3071.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,24,4.736,0,0,0,1,1,1.4668755718045565,3264.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,25,4.928,0,0,0,1,1,1.9626425106689191,3456.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,26,5.12,0,0,0,1,1,1.5442277339588795,2688.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,27,5.312,1,0,1,1,1,1.5271648343100919,2880.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,28,5.504,1,0,1,1,1,1.3239347210410313,3071.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,29,5.696,1,0,1,1,1,1.0436677347227639,3264.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,30,5.888,1,0,0,1,1,1.5190575525731218,3456.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,31,6.08,1,0,0,1,1,3.7472251903046807,2688.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,32,6.272,1,0,0,1,1,5.01613678567547,2880.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,33,6.464,1,0,0,1,1,5.8775639112094025,3072.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,34,6.656,1,0,0,1,1,6.451175539278405,3264.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,35,6.848,1,0,0,1,1,6.7529883188760325,3456.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,36,7.04,1,0,0,1,1,6.244557444431281,2687.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,37,7.232,1,0,0,1,1,6.418852205385794,2880.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,38,7.424,1,0,0,1,1,6.61149229816827,3072.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,39,7.616,1,0,0,1,1,7.303060575897922,3263.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,40,7.808,1,0,0,1,1,8.8302209120599,3455.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,41,8.0,1,0,0,1,1,11.707855356040259,2687.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,42,8.192,0,0,0,1,1,15.802335910484729,2880.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,43,8.384,0,0,0,1,1,20.518157432468076,3072.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,44,8.576,0,0,0,1,1,24.39206552899488,3264.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,45,8.768,0,0,0,1,1,27.269935676506364,3456.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,46,8.96,1,0,1,1,1,27.17601569386623,2688.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,47,9.152,1,0,1,1,1,30.399217958236605,2879.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,48,9.344,1,0,1,1,1,34.281857660786855,3071.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,49,9.536,1,0,0,1,1,38.300813596757706,3263.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,50,9.728,1,0,0,1,1,42.02058041087428,3455.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,51,9.92,1,0,0,1,1,41.7443300003598,2687.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,52,10.112,1,0,0,1,1,45.15476249314956,2880.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,53,10.304,0,0,0,1,1,48.591779106862965,3072.0,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,54,10.496,0,0,0,1,1,51.898002598724275,3264.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,55,10.688,0,0,0,1,1,54.44966401164389,3456.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,56,10.88,0,0,0,1,1,47.479939487785835,2688.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,57,11.072,0,0,0,1,1,49.32452688096569,2879.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,58,11.264,0,0,0,1,1,51.269345688340366,3071.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,59,11.456,0,0,0,1,1,52.69727672967833,3263.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,60,11.648,1,0,1,1,1,52.71991099267796,3455.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,61,11.84,1,0,1,1,1,29.730329739138764,2688.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,62,12.032,1,0,1,1,1,27.227307707905858,2880.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,63,12.224,1,0,0,1,1,23.794550391063545,3072.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,64,12.416,1,0,0,1,1,19.98518434271683,3264.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,65,12.608,1,0,0,1,1,16.263616935614447,3456.0000000000014,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,66,12.8,1,0,0,1,1,4.801140161437041,2688.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,67,12.992,1,0,0,1,1,5.796234976167324,2880.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,68,13.184,1,0,0,1,1,6.938823545496026,3071.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,69,13.376,1,0,0,1,1,7.994589989190403,3263.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,70,13.568,1,0,0,1,1,9.00879748708121,3455.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,71,13.76,1,0,0,1,1,24.98138834399882,2688.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,72,13.952,1,0,0,1,1,25.5434507392831,2880.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,73,14.144,1,0,0,1,1,26.09740888581652,3072.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,74,14.336,0,0,0,1,1,26.80948778344196,3264.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,75,14.528,0,0,0,1,1,27.89552349360906,3456.0000000000014,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,76,14.72,0,0,0,1,1,15.685538416239051,2688.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,77,14.912,0,0,0,1,1,17.44997457062117,2880.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,78,15.104,1,0,1,1,1,18.17762701479152,3071.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,79,15.296,1,0,1,1,1,17.953727121418854,3263.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,80,15.488,1,0,1,1,1,16.96932013763872,3455.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,81,15.68,1,0,0,1,1,8.12216111627755,2687.9999999999986,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,82,15.872,1,0,0,1,1,6.579014504480087,2879.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,83,16.064,1,0,0,1,1,5.494602404461625,3071.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,84,16.256,1,0,0,1,1,4.781929000752213,3263.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,85,16.448,1,0,0,1,1,4.311192494964323,3455.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,86,16.64,1,0,0,1,1,0.3442725707405907,2688.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,87,16.832,1,0,0,1,1,0.5618936525527192,2880.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,88,17.024,1,0,0,1,1,1.3364215230034802,3072.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,89,17.216,1,0,0,1,1,2.440824947570307,3264.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,90,17.408,1,0,0,1,1,3.340216147860001,3456.0000000000014,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,91,17.6,1,0,0,1,1,1.716137521206461,2688.0000000000005,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,92,17.792,1,0,0,1,1,1.983460515184653,2880.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,93,17.984,0,0,0,1,1,2.0572243146511355,3072.000000000001,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,94,18.176,0,0,0,1,1,2.277252568251722,3263.9999999999977,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,95,18.368,0,0,0,1,1,2.862467707093724,3455.9999999999977,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,96,18.56,0,0,0,1,1,3.843983754707548,2687.9999999999986,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,97,18.752,1,0,1,1,1,5.690165731871153,2879.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,98,18.944,1,0,1,1,1,8.338938308343344,3071.999999999999,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,99,19.136,1,0,1,1,1,11.193558486089023,3263.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,100,19.328,1,0,0,1,1,13.67514350755652,3455.9999999999995,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,101,19.52,1,0,0,1,1,16.659618321805265,2687.9999999999986,3136.0
+task3_recording1_benchmark2,3,Neural-SRP omni,audio_requirement,102,19.712,1,0,0,1,1,17.995920948373417,2879.999999999999,3136.0
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,0,0.128,1,0,0,0,0,,,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,1,0.32,1,0,0,0,0,,,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,2,0.512,1,0,0,1,0,2.0478452570030736,384.0,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,3,0.704,1,0,0,1,0,1.5763851019536201,383.99999999999994,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,4,0.896,1,0,0,1,0,2.3248980863103856,384.0,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,5,1.088,1,0,0,1,0,2.144528232368457,384.0000000000001,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,6,1.28,1,0,0,1,0,1.911408118602019,384.0,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,7,1.472,1,0,0,1,0,2.097061568942707,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,8,1.664,1,0,0,1,0,2.7580343468351005,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,9,1.856,1,0,0,1,0,2.218804706424632,384.0000000000001,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,10,2.048,0,0,0,1,0,2.209920619294179,384.0000000000001,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,11,2.24,0,0,0,1,0,2.470024709479117,384.0000000000001,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,12,2.432,0,0,0,1,0,2.246548991210964,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,13,2.624,1,0,1,1,0,1.7413517304388242,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,14,2.816,1,0,1,1,0,1.9913340928971215,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,15,3.008,1,0,1,1,0,3.885240069602037,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,16,3.2,1,0,0,1,1,4.029603577973787,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,17,3.392,1,0,0,1,1,3.499979136062977,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,18,3.584,1,0,0,1,1,2.9105185333681116,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,19,3.776,1,0,0,1,1,2.4941284094143743,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,20,3.968,1,0,0,1,1,2.4875821078531013,383.9999999999999,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,21,4.16,1,0,0,1,1,2.343926943874487,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,22,4.352,1,0,0,1,1,2.5283009389800126,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,23,4.544,1,0,0,1,1,4.101047966399758,383.99999999999943,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,24,4.736,0,0,0,1,1,4.727413892668199,383.99999999999943,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,25,4.928,0,0,0,1,1,4.573598719435281,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,26,5.12,0,0,0,1,1,4.630799269098439,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,27,5.312,1,0,1,1,1,2.9079971221380885,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,28,5.504,1,0,1,1,1,2.5244341198268314,383.99999999999943,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,29,5.696,1,0,1,1,1,2.010275957835888,383.99999999999943,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,30,5.888,1,0,0,1,1,2.2044840553222436,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,31,6.08,1,0,0,1,1,1.7396265805291373,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,32,6.272,1,0,0,1,1,1.7614694528138584,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,33,6.464,1,0,0,1,1,2.3989237981090783,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,34,6.656,1,0,0,1,1,1.868323763670546,383.99999999999943,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,35,6.848,1,0,0,1,1,3.2108541660925924,383.99999999999943,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,36,7.04,1,0,0,1,1,5.476267129486216,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,37,7.232,1,0,0,1,1,7.965308818922299,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,38,7.424,1,0,0,1,1,7.635837543097723,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,39,7.616,1,0,0,1,1,6.672277137842968,383.99999999999943,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,40,7.808,1,0,0,1,1,4.211035087482476,383.99999999999943,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,41,8.0,1,0,0,1,1,2.292983079700785,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,42,8.192,0,0,0,1,1,1.6542144161920145,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,43,8.384,0,0,0,1,1,4.440583624918126,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,44,8.576,0,0,0,1,1,7.194592625858934,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,45,8.768,0,0,0,1,1,10.626290952430693,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,46,8.96,1,0,1,1,1,28.610888658354387,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,47,9.152,1,0,1,1,1,9.748198517214373,383.9999999999986,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,48,9.344,1,0,1,1,1,9.833865837420687,383.9999999999986,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,49,9.536,1,0,0,1,1,11.898256252612331,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,50,9.728,1,0,0,1,1,11.87600629553553,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,51,9.92,1,0,0,1,1,9.834781205912154,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,52,10.112,1,0,0,1,1,8.507126093426011,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,53,10.304,0,0,0,1,1,6.488144128217284,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,54,10.496,0,0,0,1,1,4.339878891034641,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,55,10.688,0,0,0,1,1,6.800197006593855,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,56,10.88,0,0,0,1,1,12.597503285991664,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,57,11.072,0,0,0,1,1,11.547432199791029,383.9999999999986,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,58,11.264,0,0,0,1,1,15.799832787396479,383.9999999999986,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,59,11.456,0,0,0,1,1,52.67571356716571,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,60,11.648,1,0,1,1,1,57.75365828694917,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,61,11.84,1,0,1,1,1,58.83073261012182,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,62,12.032,1,0,1,1,1,54.10517960373406,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,63,12.224,1,0,0,1,1,47.54574421395112,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,64,12.416,1,0,0,1,1,48.65835840108585,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,65,12.608,1,0,0,1,1,14.969517754585889,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,66,12.8,1,0,0,1,1,10.157940247987558,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,67,12.992,1,0,0,1,1,5.940401971168684,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,68,13.184,1,0,0,1,1,5.172782799472129,383.9999999999986,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,69,13.376,1,0,0,1,1,3.400372475360418,383.9999999999986,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,70,13.568,1,0,0,1,1,3.4066533709899556,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,71,13.76,1,0,0,1,1,3.1177395592903228,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,72,13.952,1,0,0,1,1,1.2727331244079931,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,73,14.144,1,0,0,1,1,0.7767400145674233,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,74,14.336,0,0,0,1,1,1.2104684948607514,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,75,14.528,0,0,0,1,1,3.0064110373074437,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,76,14.72,0,0,0,1,1,5.648730676634028,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,77,14.912,0,0,0,1,1,6.054537859227227,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,78,15.104,1,0,1,1,1,6.442885446174117,383.9999999999986,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,79,15.296,1,0,1,1,1,6.50278919762779,383.9999999999986,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,80,15.488,1,0,1,1,1,7.607885734319586,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,81,15.68,1,0,0,1,1,9.699126027158739,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,82,15.872,1,0,0,1,1,10.571157197610626,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,83,16.064,1,0,0,1,1,11.051650787351138,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,84,16.256,1,0,0,1,1,10.66477293950181,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,85,16.448,1,0,0,1,1,11.553553615311126,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,86,16.64,1,0,0,1,1,10.93942643576667,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,87,16.832,1,0,0,1,1,11.09487281341405,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,88,17.024,1,0,0,1,1,5.997940049618519,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,89,17.216,1,0,0,1,1,6.625335748458615,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,90,17.408,1,0,0,1,1,1.9945437505068013,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,91,17.6,1,0,0,1,1,2.131118291459773,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,92,17.792,1,0,0,1,1,2.082131388443732,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,93,17.984,0,0,0,1,1,2.3418080062152558,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,94,18.176,0,0,0,1,1,2.273268049663137,383.9999999999968,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,95,18.368,0,0,0,1,1,3.174611603534415,383.9999999999968,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,96,18.56,0,0,0,1,1,2.6548258620101284,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,97,18.752,1,0,1,1,1,2.9138854361032784,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,98,18.944,1,0,1,1,1,1.436121257839247,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,99,19.136,1,0,1,1,1,5.0582688512396325,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,100,19.328,1,0,0,1,1,7.40352604016946,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,101,19.52,1,0,0,1,1,8.596858105785687,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,F1-C32,cpu_replay,102,19.712,1,0,0,1,1,8.45603461136833,384.00000000000034,340.616981
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,0,0.128,1,0,0,0,0,,,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,1,0.32,1,0,0,1,0,6.694675399788328,192.0,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,2,0.512,1,0,0,1,0,3.963765020834553,192.0,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,3,0.704,1,0,0,1,0,1.13813893849242,191.99999999999994,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,4,0.896,1,0,0,1,0,2.745947219470445,192.00000000000006,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,5,1.088,1,0,0,1,0,2.305579341743402,192.00000000000006,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,6,1.28,1,0,0,1,0,2.3839768939248582,191.99999999999994,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,7,1.472,1,0,0,1,0,2.2312982008227538,191.99999999999994,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,8,1.664,1,0,0,1,0,2.9245454511147253,191.99999999999994,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,9,1.856,1,0,0,1,0,2.0380327365522226,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,10,2.048,0,0,0,1,0,2.259007946753012,191.99999999999994,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,11,2.24,0,0,0,1,0,0.9739640045740956,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,12,2.432,0,0,0,1,0,3.091199190117776,191.99999999999972,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,13,2.624,1,0,1,1,0,1.1799798473927599,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,14,2.816,1,0,1,1,0,1.7697500980204366,191.99999999999972,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,15,3.008,1,0,1,1,0,4.137283145828499,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,16,3.2,1,0,0,1,1,5.921349248028282,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,17,3.392,1,0,0,1,1,4.7034408702971815,191.99999999999972,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,18,3.584,1,0,0,1,1,3.3787407835018035,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,19,3.776,1,0,0,1,1,3.5290172521218484,191.99999999999972,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,20,3.968,1,0,0,1,1,2.7689299276780845,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,21,4.16,1,0,0,1,1,3.878126076095378,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,22,4.352,1,0,0,1,1,5.01046197423559,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,23,4.544,1,0,0,1,1,4.241060668704022,191.9999999999993,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,24,4.736,0,0,0,1,1,3.891083165297683,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,25,4.928,0,0,0,1,1,3.3906006859971396,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,26,5.12,0,0,0,1,1,9.486836174114705,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,27,5.312,1,0,1,1,1,11.698120473378259,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,28,5.504,1,0,1,1,1,1.337318515584812,191.9999999999993,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,29,5.696,1,0,1,1,1,1.9994575153252006,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,30,5.888,1,0,0,1,1,4.543131771971027,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,31,6.08,1,0,0,1,1,3.2079681109998486,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,32,6.272,1,0,0,1,1,3.6014745440676657,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,33,6.464,1,0,0,1,1,2.7344369515418836,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,34,6.656,1,0,0,1,1,4.716535271025642,191.9999999999993,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,35,6.848,1,0,0,1,1,6.495695703715997,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,36,7.04,1,0,0,1,1,7.591087758240646,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,37,7.232,1,0,0,1,1,7.0126273814819315,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,38,7.424,1,0,0,1,1,5.953797155276019,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,39,7.616,1,0,0,1,1,6.1783485980740425,191.9999999999993,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,40,7.808,1,0,0,1,1,4.703114707063651,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,41,8.0,1,0,0,1,1,3.4369487256018862,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,42,8.192,0,0,0,1,1,1.7176918486915178,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,43,8.384,0,0,0,1,1,4.318849873536716,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,44,8.576,0,0,0,1,1,9.592142295649612,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,45,8.768,0,0,0,1,1,35.702208503882034,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,46,8.96,1,0,1,1,1,31.986325737053228,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,47,9.152,1,0,1,1,1,11.384762979622575,191.9999999999984,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,48,9.344,1,0,1,1,1,10.844000914346806,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,49,9.536,1,0,0,1,1,12.685411299700531,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,50,9.728,1,0,0,1,1,13.194548620228973,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,51,9.92,1,0,0,1,1,5.112965717687053,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,52,10.112,1,0,0,1,1,3.404612712573486,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,53,10.304,0,0,0,1,1,2.317362908132038,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,54,10.496,0,0,0,1,1,2.003098891321106,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,55,10.688,0,0,0,1,1,11.834702156880592,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,56,10.88,0,0,0,1,1,14.56419611857912,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,57,11.072,0,0,0,1,1,20.915900029180925,191.9999999999984,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,58,11.264,0,0,0,1,1,43.55468522878858,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,59,11.456,0,0,0,1,1,56.63269121704676,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,60,11.648,1,0,1,1,1,59.239857559322495,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,61,11.84,1,0,1,1,1,58.953750878572855,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,62,12.032,1,0,1,1,1,55.816123003813225,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,63,12.224,1,0,0,1,1,51.44910379132215,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,64,12.416,1,0,0,1,1,17.19430369248154,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,65,12.608,1,0,0,1,1,13.962596825268871,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,66,12.8,1,0,0,1,1,9.809011923133253,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,67,12.992,1,0,0,1,1,6.494626268962113,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,68,13.184,1,0,0,1,1,0.6461752765525753,191.9999999999984,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,69,13.376,1,0,0,1,1,0.6436366524499888,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,70,13.568,1,0,0,1,1,0.8088264656791452,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,71,13.76,1,0,0,1,1,3.44105828774864,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,72,13.952,1,0,0,1,1,3.7528266620865005,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,73,14.144,1,0,0,1,1,3.8465695816562775,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,74,14.336,0,0,0,1,1,3.9238693935361484,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,75,14.528,0,0,0,1,1,5.262308728846496,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,76,14.72,0,0,0,1,1,3.361972354266899,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,77,14.912,0,0,0,1,1,3.959755168866035,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,78,15.104,1,0,1,1,1,4.021455948659154,191.9999999999984,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,79,15.296,1,0,1,1,1,8.811314929011797,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,80,15.488,1,0,1,1,1,11.6473198246325,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,81,15.68,1,0,0,1,1,11.389274154715958,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,82,15.872,1,0,0,1,1,14.465270666927747,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,83,16.064,1,0,0,1,1,14.481325276548727,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,84,16.256,1,0,0,1,1,13.36829136275709,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,85,16.448,1,0,0,1,1,12.890286017971528,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,86,16.64,1,0,0,1,1,12.807393885954948,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,87,16.832,1,0,0,1,1,12.330938397827456,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,88,17.024,1,0,0,1,1,10.597589097264477,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,89,17.216,1,0,0,1,1,8.650774186571448,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,90,17.408,1,0,0,1,1,4.674013898391163,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,91,17.6,1,0,0,1,1,3.0842364482650435,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,92,17.792,1,0,0,1,1,2.209435938623052,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,93,17.984,0,0,0,1,1,1.8905943218993995,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,94,18.176,0,0,0,1,1,4.098687603265119,191.99999999999662,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,95,18.368,0,0,0,1,1,5.476488278635466,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,96,18.56,0,0,0,1,1,5.332704642997819,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,97,18.752,1,0,1,1,1,5.260838685826586,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,98,18.944,1,0,1,1,1,4.745477989142425,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,99,19.136,1,0,1,1,1,9.71818362606721,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,100,19.328,1,0,0,1,1,14.368032436006327,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,101,19.52,1,0,0,1,1,13.496254492394453,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 without MABA,cpu_replay,102,19.712,1,0,0,1,1,16.665883022220832,192.00000000000017,281.415311
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,0,0.128,1,0,0,0,0,,,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,1,0.32,1,0,0,1,0,5.747039659176391,192.0,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,2,0.512,1,0,0,1,0,2.6434052265269004,192.0,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,3,0.704,1,0,0,1,0,1.2943475771899229,191.99999999999994,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,4,0.896,1,0,0,1,0,1.8841861381280967,192.00000000000006,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,5,1.088,1,0,0,1,0,1.5521942676058738,192.00000000000006,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,6,1.28,1,0,0,1,0,2.0115637300926124,191.99999999999994,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,7,1.472,1,0,0,1,0,2.692123562224385,191.99999999999994,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,8,1.664,1,0,0,1,0,2.915331929845074,191.99999999999994,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,9,1.856,1,0,0,1,0,3.2132042399354854,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,10,2.048,0,0,0,1,0,0.4343851275525291,191.99999999999994,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,11,2.24,0,0,0,1,0,2.119711284909007,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,12,2.432,0,0,0,1,0,0.7363773293745255,191.99999999999972,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,13,2.624,1,0,1,1,0,1.7330462498698025,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,14,2.816,1,0,1,1,0,2.8113254917398898,191.99999999999972,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,15,3.008,1,0,1,1,0,4.957816112584172,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,16,3.2,1,0,0,1,1,5.7400471877273676,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,17,3.392,1,0,0,1,1,5.658237806225518,191.99999999999972,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,18,3.584,1,0,0,1,1,4.56813100368514,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,19,3.776,1,0,0,1,1,2.794327145361835,191.99999999999972,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,20,3.968,1,0,0,1,1,3.5158638922127543,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,21,4.16,1,0,0,1,1,4.065566831797956,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,22,4.352,1,0,0,1,1,5.296897545052258,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,23,4.544,1,0,0,1,1,5.347814385879454,191.9999999999993,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,24,4.736,0,0,0,1,1,5.128490851692613,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,25,4.928,0,0,0,1,1,4.672078630018795,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,26,5.12,0,0,0,1,1,5.672609257711706,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,27,5.312,1,0,1,1,1,22.3466392656993,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,28,5.504,1,0,1,1,1,0.25432343052197337,191.9999999999993,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,29,5.696,1,0,1,1,1,3.306819518041746,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,30,5.888,1,0,0,1,1,3.1445438363549085,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,31,6.08,1,0,0,1,1,3.8915038940254125,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,32,6.272,1,0,0,1,1,3.1871784561156367,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,33,6.464,1,0,0,1,1,2.8277531542629495,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,34,6.656,1,0,0,1,1,2.6676866137898125,191.9999999999993,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,35,6.848,1,0,0,1,1,4.817278196028666,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,36,7.04,1,0,0,1,1,6.104373222873666,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,37,7.232,1,0,0,1,1,6.395093307867712,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,38,7.424,1,0,0,1,1,6.913646296026926,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,39,7.616,1,0,0,1,1,5.183157719715204,191.9999999999993,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,40,7.808,1,0,0,1,1,2.672733588241092,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,41,8.0,1,0,0,1,1,2.052654824918787,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,42,8.192,0,0,0,1,1,2.62272038752084,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,43,8.384,0,0,0,1,1,5.936689435329121,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,44,8.576,0,0,0,1,1,7.697565620573002,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,45,8.768,0,0,0,1,1,29.274750204757936,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,46,8.96,1,0,1,1,1,32.49169826236151,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,47,9.152,1,0,1,1,1,12.343781528666918,191.9999999999984,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,48,9.344,1,0,1,1,1,7.063358882939345,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,49,9.536,1,0,0,1,1,4.276967209194541,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,50,9.728,1,0,0,1,1,3.702827835057317,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,51,9.92,1,0,0,1,1,3.474548395524995,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,52,10.112,1,0,0,1,1,1.5141126275617336,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,53,10.304,0,0,0,1,1,2.7457213223392745,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,54,10.496,0,0,0,1,1,2.2720861711595375,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,55,10.688,0,0,0,1,1,4.359929050703968,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,56,10.88,0,0,0,1,1,6.779628385961269,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,57,11.072,0,0,0,1,1,13.74109335818265,191.9999999999984,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,58,11.264,0,0,0,1,1,57.85058135342017,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,59,11.456,0,0,0,1,1,60.11409149200898,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,60,11.648,1,0,1,1,1,60.28718754041568,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,61,11.84,1,0,1,1,1,60.23820529126893,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,62,12.032,1,0,1,1,1,58.65955194555007,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,63,12.224,1,0,0,1,1,54.88197115746851,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,64,12.416,1,0,0,1,1,13.11868826167314,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,65,12.608,1,0,0,1,1,8.191559139763235,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,66,12.8,1,0,0,1,1,4.932754192834263,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,67,12.992,1,0,0,1,1,4.270439096243595,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,68,13.184,1,0,0,1,1,3.944280301852603,191.9999999999984,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,69,13.376,1,0,0,1,1,2.183821394737497,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,70,13.568,1,0,0,1,1,2.607679754055857,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,71,13.76,1,0,0,1,1,2.1653363638214618,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,72,13.952,1,0,0,1,1,3.0754530372636397,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,73,14.144,1,0,0,1,1,2.3969987179439123,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,74,14.336,0,0,0,1,1,1.8088487749763047,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,75,14.528,0,0,0,1,1,2.758513159608697,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,76,14.72,0,0,0,1,1,1.065871200497199,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,77,14.912,0,0,0,1,1,2.3413359128946034,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,78,15.104,1,0,1,1,1,3.660375139958656,191.9999999999984,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,79,15.296,1,0,1,1,1,7.4123179993654835,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,80,15.488,1,0,1,1,1,11.51625177822133,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,81,15.68,1,0,0,1,1,18.24837472319568,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,82,15.872,1,0,0,1,1,16.01982683304105,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,83,16.064,1,0,0,1,1,13.895328546921332,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,84,16.256,1,0,0,1,1,6.389946650923436,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,85,16.448,1,0,0,1,1,5.651021705574955,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,86,16.64,1,0,0,1,1,9.918850425866166,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,87,16.832,1,0,0,1,1,5.978998157223321,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,88,17.024,1,0,0,1,1,6.445168609234111,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,89,17.216,1,0,0,1,1,1.3222878180570017,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,90,17.408,1,0,0,1,1,1.1733331765473516,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,91,17.6,1,0,0,1,1,1.653194455988879,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,92,17.792,1,0,0,1,1,2.3359533764856923,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,93,17.984,0,0,0,1,1,0.7696315382519046,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,94,18.176,0,0,0,1,1,3.2150636989216648,191.99999999999662,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,95,18.368,0,0,0,1,1,4.181192041343439,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,96,18.56,0,0,0,1,1,4.777417590016687,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,97,18.752,1,0,1,1,1,4.575135924418674,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,98,18.944,1,0,1,1,1,1.317825105911621,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,99,19.136,1,0,1,1,1,8.295215942458517,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,100,19.328,1,0,0,1,1,9.889019446695801,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,101,19.52,1,0,0,1,1,10.636676103235006,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,C8 pre-MABA,cpu_replay,102,19.712,1,0,0,1,1,14.327453440042715,192.00000000000017,278.83671599999997
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,0,0.128,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,1,0.32,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,2,0.512,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,3,0.704,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,4,0.896,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,5,1.088,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,6,1.28,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,7,1.472,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,8,1.664,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,9,1.856,1,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,10,2.048,0,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,11,2.24,0,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,12,2.432,0,0,0,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,13,2.624,1,0,1,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,14,2.816,1,0,1,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,15,3.008,1,0,1,0,0,,,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,16,3.2,1,0,0,1,1,3.2253751850080827,2688.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,17,3.392,1,0,0,1,1,3.007697171372452,2880.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,18,3.584,1,0,0,1,1,2.397719662061814,3072.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,19,3.776,1,0,0,1,1,1.5403860829145555,3264.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,20,3.968,1,0,0,1,1,0.8322982729186474,3456.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,21,4.16,1,0,0,1,1,0.9124839366436096,2688.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,22,4.352,1,0,0,1,1,0.8566705866151452,2880.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,23,4.544,1,0,0,1,1,1.0435029906028512,3071.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,24,4.736,0,0,0,1,1,1.4668755718045565,3264.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,25,4.928,0,0,0,1,1,1.9626425106689191,3456.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,26,5.12,0,0,0,1,1,1.5442277339588795,2688.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,27,5.312,1,0,1,1,1,1.5271648343100919,2880.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,28,5.504,1,0,1,1,1,1.3239347210410313,3071.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,29,5.696,1,0,1,1,1,1.0436677347227639,3264.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,30,5.888,1,0,0,1,1,1.5190575525731218,3456.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,31,6.08,1,0,0,1,1,3.7472251903046807,2688.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,32,6.272,1,0,0,1,1,5.01613678567547,2880.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,33,6.464,1,0,0,1,1,5.8775639112094025,3072.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,34,6.656,1,0,0,1,1,6.451175539278405,3264.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,35,6.848,1,0,0,1,1,6.7529883188760325,3456.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,36,7.04,1,0,0,1,1,6.244557444431281,2687.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,37,7.232,1,0,0,1,1,6.418852205385794,2880.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,38,7.424,1,0,0,1,1,6.61149229816827,3072.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,39,7.616,1,0,0,1,1,7.303060575897922,3263.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,40,7.808,1,0,0,1,1,8.8302209120599,3455.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,41,8.0,1,0,0,1,1,11.707855356040259,2687.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,42,8.192,0,0,0,1,1,15.802335910484729,2880.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,43,8.384,0,0,0,1,1,20.518157432468076,3072.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,44,8.576,0,0,0,1,1,24.39206552899488,3264.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,45,8.768,0,0,0,1,1,27.269935676506364,3456.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,46,8.96,1,0,1,1,1,27.17601569386623,2688.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,47,9.152,1,0,1,1,1,30.399217958236605,2879.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,48,9.344,1,0,1,1,1,34.281857660786855,3071.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,49,9.536,1,0,0,1,1,38.300813596757706,3263.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,50,9.728,1,0,0,1,1,42.02058041087428,3455.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,51,9.92,1,0,0,1,1,41.7443300003598,2687.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,52,10.112,1,0,0,1,1,45.15476249314956,2880.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,53,10.304,0,0,0,1,1,48.591779106862965,3072.0,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,54,10.496,0,0,0,1,1,51.898002598724275,3264.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,55,10.688,0,0,0,1,1,54.44966401164389,3456.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,56,10.88,0,0,0,1,1,47.479939487785835,2688.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,57,11.072,0,0,0,1,1,49.32452688096569,2879.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,58,11.264,0,0,0,1,1,51.269345688340366,3071.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,59,11.456,0,0,0,1,1,52.69727672967833,3263.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,60,11.648,1,0,1,1,1,52.71991099267796,3455.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,61,11.84,1,0,1,1,1,29.730329739138764,2688.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,62,12.032,1,0,1,1,1,27.227307707905858,2880.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,63,12.224,1,0,0,1,1,23.794550391063545,3072.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,64,12.416,1,0,0,1,1,19.98518434271683,3264.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,65,12.608,1,0,0,1,1,16.263616935614447,3456.0000000000014,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,66,12.8,1,0,0,1,1,4.801140161437041,2688.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,67,12.992,1,0,0,1,1,5.796234976167324,2880.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,68,13.184,1,0,0,1,1,6.938823545496026,3071.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,69,13.376,1,0,0,1,1,7.994589989190403,3263.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,70,13.568,1,0,0,1,1,9.00879748708121,3455.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,71,13.76,1,0,0,1,1,24.98138834399882,2688.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,72,13.952,1,0,0,1,1,25.5434507392831,2880.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,73,14.144,1,0,0,1,1,26.09740888581652,3072.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,74,14.336,0,0,0,1,1,26.80948778344196,3264.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,75,14.528,0,0,0,1,1,27.89552349360906,3456.0000000000014,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,76,14.72,0,0,0,1,1,15.685538416239051,2688.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,77,14.912,0,0,0,1,1,17.44997457062117,2880.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,78,15.104,1,0,1,1,1,18.17762701479152,3071.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,79,15.296,1,0,1,1,1,17.953727121418854,3263.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,80,15.488,1,0,1,1,1,16.96932013763872,3455.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,81,15.68,1,0,0,1,1,8.12216111627755,2687.9999999999986,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,82,15.872,1,0,0,1,1,6.579014504480087,2879.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,83,16.064,1,0,0,1,1,5.494602404461625,3071.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,84,16.256,1,0,0,1,1,4.781929000752213,3263.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,85,16.448,1,0,0,1,1,4.311192494964323,3455.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,86,16.64,1,0,0,1,1,0.3442725707405907,2688.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,87,16.832,1,0,0,1,1,0.5618936525527192,2880.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,88,17.024,1,0,0,1,1,1.3364215230034802,3072.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,89,17.216,1,0,0,1,1,2.440824947570307,3264.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,90,17.408,1,0,0,1,1,3.340216147860001,3456.0000000000014,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,91,17.6,1,0,0,1,1,1.716137521206461,2688.0000000000005,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,92,17.792,1,0,0,1,1,1.983460515184653,2880.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,93,17.984,0,0,0,1,1,2.0572243146511355,3072.000000000001,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,94,18.176,0,0,0,1,1,2.277252568251722,3263.9999999999977,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,95,18.368,0,0,0,1,1,2.862467707093724,3455.9999999999977,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,96,18.56,0,0,0,1,1,3.843983754707548,2687.9999999999986,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,97,18.752,1,0,1,1,1,5.690165731871153,2879.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,98,18.944,1,0,1,1,1,8.338938308343344,3071.999999999999,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,99,19.136,1,0,1,1,1,11.193558486089023,3263.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,100,19.328,1,0,0,1,1,13.67514350755652,3455.9999999999995,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,101,19.52,1,0,0,1,1,16.659618321805265,2687.9999999999986,3163.971695
+task3_recording1_benchmark2,3,Neural-SRP omni,cpu_replay,102,19.712,1,0,0,1,1,17.995920948373417,2879.999999999999,3163.971695

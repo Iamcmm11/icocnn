@@ -1,0 +1,42 @@
+{
+  "overall": {
+    "recordings": 23,
+    "c8_maba_minus_lite_mae_deg": 0.6376292911979253,
+    "improved": 10,
+    "worse": 13,
+    "paired_recording_ci95_deg": [
+      -0.25221117619867633,
+      1.829923950113777
+    ]
+  },
+  "Task 1": {
+    "recordings": 13,
+    "c8_maba_minus_lite_mae_deg": 1.1268830642170864,
+    "improved": 4,
+    "worse": 9,
+    "paired_recording_ci95_deg": [
+      -0.3368038494101875,
+      3.1729640169838818
+    ]
+  },
+  "Task 3": {
+    "recordings": 5,
+    "c8_maba_minus_lite_mae_deg": -0.6983666540705744,
+    "improved": 4,
+    "worse": 1,
+    "paired_recording_ci95_deg": [
+      -1.495275685030764,
+      0.16767031749213732
+    ]
+  },
+  "Task 5": {
+    "recordings": 5,
+    "c8_maba_minus_lite_mae_deg": 0.7015654266166056,
+    "improved": 2,
+    "worse": 3,
+    "paired_recording_ci95_deg": [
+      -0.26725748790657705,
+      1.7024924418708387
+    ]
+  }
+}

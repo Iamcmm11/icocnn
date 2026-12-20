@@ -1,5 +1,11 @@
 # V20 LOCATA 外部对照补实验服务器执行说明
 
+## 2026-12-20 执行结果
+
+P0 至 P2 已完成，GAMF-H 的 Task 1 文献对照已并入论文更新稿。P0 复算了 Task 1 的全部 13 段。P1 使用 9 段独立开发录音选择关闭输入门控，在 23 段 eval 录音上重评三套 IFAN 与 Neural-SRP。P2 在 Task 3/5 的 10 段录音上复用了四套冻结权重，实测每次增量 CPU 调用并回放输出可用时刻。 [论文更新稿](../outputs/v20_locata_comparison_20261220/paper_tables_zh.md) · [结果与复算命令](../outputs/v20_locata_comparison_20261220/RESULTS.md)
+
+离线共同活动点的球面 MAE 为 C8 pre-MABA 7.31°、Neural-SRP 3.38°。按实际可用方向在相同时间查询，动态十段的共同活动查询 MAE 为 10.76° 与 18.04°，对应信息年龄中位数为 192 ms 与 3072 ms。两种指标分别描述指定时间点的定位精度和实时到达条件下的跟踪精度。 [P1 结果](../outputs/v20_locata_comparison_20261220/p1_summary.csv) · [P2 结果](../outputs/v20_locata_comparison_20261220/p2_summary.csv)
+
 ## 目标与现有证据
 
 V20 的主论证依次由 icoCNN 与 DFA-Base 的 C32 同宽对照、DFA-Base 到 C8 的精度与成本取舍、固定 C8 主干的 MABA 对照支撑。现有 LOCATA 与 icoCNN 的主表保留。Neural-SRP 用作外部精度与计算成本参照。本轮先解释重评中的输入协议差异，再检验 MABA 在可部署输入条件下的收益。

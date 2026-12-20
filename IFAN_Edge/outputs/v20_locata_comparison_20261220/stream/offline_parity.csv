@@ -1,0 +1,41 @@
+﻿recording,model,outputs,max_offline_difference_deg
+task3_recording1_benchmark2,F1-C32,103,0.0038692284528604164
+task3_recording1_benchmark2,C8 without MABA,103,0.00428316255792216
+task3_recording1_benchmark2,C8 pre-MABA,103,0.002699554770214615
+task3_recording1_benchmark2,Neural-SRP omni,20,0.0012155062850126525
+task3_recording2_benchmark2,F1-C32,100,0.01262633408775468
+task3_recording2_benchmark2,C8 without MABA,100,0.0072825199658365924
+task3_recording2_benchmark2,C8 pre-MABA,100,0.007259925982740437
+task3_recording2_benchmark2,Neural-SRP omni,19,0.001454626422067042
+task3_recording3_benchmark2,F1-C32,109,0.0040306546854730375
+task3_recording3_benchmark2,C8 without MABA,109,0.006591767206918087
+task3_recording3_benchmark2,C8 pre-MABA,109,0.001878999602335425
+task3_recording3_benchmark2,Neural-SRP omni,21,0.0008640578238823718
+task3_recording4_benchmark2,F1-C32,116,0.014813521646018539
+task3_recording4_benchmark2,C8 without MABA,116,0.026015069105926387
+task3_recording4_benchmark2,C8 pre-MABA,116,0.017677148330747284
+task3_recording4_benchmark2,Neural-SRP omni,23,0.0008262789559107246
+task3_recording5_benchmark2,F1-C32,86,0.02124662306238052
+task3_recording5_benchmark2,C8 without MABA,86,0.010859181670047185
+task3_recording5_benchmark2,C8 pre-MABA,86,0.013525923608608378
+task3_recording5_benchmark2,Neural-SRP omni,17,0.0009713966297478582
+task5_recording1_benchmark2,F1-C32,102,0.0032912624105386557
+task5_recording1_benchmark2,C8 without MABA,102,0.010364836041749176
+task5_recording1_benchmark2,C8 pre-MABA,102,0.008076814141084977
+task5_recording1_benchmark2,Neural-SRP omni,20,0.000561882453936565
+task5_recording2_benchmark2,F1-C32,195,0.002689150284563613
+task5_recording2_benchmark2,C8 without MABA,195,0.0027432803453020784
+task5_recording2_benchmark2,C8 pre-MABA,195,0.0023878846553589813
+task5_recording2_benchmark2,Neural-SRP omni,38,0.0012729396624650234
+task5_recording3_benchmark2,F1-C32,242,0.00517171253824746
+task5_recording3_benchmark2,C8 without MABA,242,0.007524897100810761
+task5_recording3_benchmark2,C8 pre-MABA,242,0.004984093175376335
+task5_recording3_benchmark2,Neural-SRP omni,48,0.000764616095813221
+task5_recording4_benchmark2,F1-C32,244,0.006612582243540946
+task5_recording4_benchmark2,C8 without MABA,244,0.002761045819041041
+task5_recording4_benchmark2,C8 pre-MABA,244,0.0024753747699303844
+task5_recording4_benchmark2,Neural-SRP omni,48,0.0004548582146401438
+task5_recording5_benchmark2,F1-C32,296,0.002684322461023534
+task5_recording5_benchmark2,C8 without MABA,296,0.004444582526667812
+task5_recording5_benchmark2,C8 pre-MABA,296,0.004512527425666185
+task5_recording5_benchmark2,Neural-SRP omni,59,0.0004929115378330779

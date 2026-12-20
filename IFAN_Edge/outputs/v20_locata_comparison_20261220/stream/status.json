@@ -1,0 +1,13 @@
+{
+  "state": "verified",
+  "recordings": 10,
+  "cpu": 6,
+  "torch": "2.3.1+cu121",
+  "input_boundary": "first sample of the cropped, pre-resampled 16 kHz array waveform",
+  "algorithm_clock": "window closure or confirmed recording end for right padding",
+  "cpu_clock": "serial, per-record replay of observed incremental CPU service times on 16 kHz arrivals",
+  "query_time": "every 192 ms at the center of the corresponding reference analysis window",
+  "rapid_turn_deg_per_s": 30,
+  "recovery": "first three active queries after at least two inactive queries",
+  "gate_decision_sha256": "e7333fd9cfbd3f9a0d0f866d8199b5350b1239c17442575e6aec3da27533d724"
+}
