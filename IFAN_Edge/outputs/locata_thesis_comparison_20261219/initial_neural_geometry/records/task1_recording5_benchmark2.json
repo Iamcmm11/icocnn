@@ -1,0 +1,327 @@
+{
+  "recording": "task1_recording5_benchmark2",
+  "task": 1,
+  "start_16k_sample": 10344,
+  "duration_s": 7.4481875,
+  "wav_sha256": "d1032e07ad14e77123155166a9896e7d978ff41f9d688adc857b21b2e0ded36a",
+  "target_sha256": "0c8627bb8406068d23a6348c203492b6f5243f1f9553288e991449031073fca0",
+  "reference_vad": {
+    "path": "/mnt/disk2/cmm/IFAN_Edge_outputs/icocnn_datasets/LOCATA/LOCATA/eval/task1/recording5/benchmark2/VAD_benchmark2_loudspeaker2.txt",
+    "sha256": "c624592858f8bf103711cdf1ce1fb09252d21696bee609de8f65309f7a3c7d69",
+    "source_name": "loudspeaker2",
+    "annotation_fs_hz": 48000,
+    "reference_active_samples": 80211,
+    "reference_total_samples": 119171,
+    "alignment": "official IPDnet previous-sample rule on LOCATA array VAD timestamps"
+  },
+  "timings": [
+    {
+      "model": "C8 pre-MABA",
+      "mode": "network",
+      "repeat": 1,
+      "order": 1,
+      "frontend_ns": 332,
+      "network_ns": 101410077,
+      "total_ns": 101410409,
+      "peak_rss_kib": 848468
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "network",
+      "repeat": 1,
+      "order": 2,
+      "frontend_ns": 417,
+      "network_ns": 225181395,
+      "total_ns": 225181812,
+      "peak_rss_kib": 772156
+    },
+    {
+      "model": "F1-C32",
+      "mode": "network",
+      "repeat": 1,
+      "order": 3,
+      "frontend_ns": 465,
+      "network_ns": 802852535,
+      "total_ns": 802853000,
+      "peak_rss_kib": 1002092
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "network",
+      "repeat": 2,
+      "order": 1,
+      "frontend_ns": 305,
+      "network_ns": 245311607,
+      "total_ns": 245311912,
+      "peak_rss_kib": 772156
+    },
+    {
+      "model": "F1-C32",
+      "mode": "network",
+      "repeat": 2,
+      "order": 2,
+      "frontend_ns": 804,
+      "network_ns": 814037532,
+      "total_ns": 814038336,
+      "peak_rss_kib": 1002092
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "network",
+      "repeat": 2,
+      "order": 3,
+      "frontend_ns": 801,
+      "network_ns": 113675994,
+      "total_ns": 113676795,
+      "peak_rss_kib": 848468
+    },
+    {
+      "model": "F1-C32",
+      "mode": "network",
+      "repeat": 3,
+      "order": 1,
+      "frontend_ns": 562,
+      "network_ns": 814877304,
+      "total_ns": 814877866,
+      "peak_rss_kib": 1002092
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "network",
+      "repeat": 3,
+      "order": 2,
+      "frontend_ns": 358,
+      "network_ns": 102395425,
+      "total_ns": 102395783,
+      "peak_rss_kib": 848468
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "network",
+      "repeat": 3,
+      "order": 3,
+      "frontend_ns": 496,
+      "network_ns": 234572455,
+      "total_ns": 234572951,
+      "peak_rss_kib": 772156
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "network",
+      "repeat": 4,
+      "order": 1,
+      "frontend_ns": 501,
+      "network_ns": 102036204,
+      "total_ns": 102036705,
+      "peak_rss_kib": 848468
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "network",
+      "repeat": 4,
+      "order": 2,
+      "frontend_ns": 528,
+      "network_ns": 222169994,
+      "total_ns": 222170522,
+      "peak_rss_kib": 772156
+    },
+    {
+      "model": "F1-C32",
+      "mode": "network",
+      "repeat": 4,
+      "order": 3,
+      "frontend_ns": 371,
+      "network_ns": 830554238,
+      "total_ns": 830554609,
+      "peak_rss_kib": 1002092
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "network",
+      "repeat": 5,
+      "order": 1,
+      "frontend_ns": 448,
+      "network_ns": 221225470,
+      "total_ns": 221225918,
+      "peak_rss_kib": 772156
+    },
+    {
+      "model": "F1-C32",
+      "mode": "network",
+      "repeat": 5,
+      "order": 2,
+      "frontend_ns": 422,
+      "network_ns": 806106289,
+      "total_ns": 806106711,
+      "peak_rss_kib": 1002092
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "network",
+      "repeat": 5,
+      "order": 3,
+      "frontend_ns": 456,
+      "network_ns": 116537455,
+      "total_ns": 116537911,
+      "peak_rss_kib": 848468
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "pipeline",
+      "repeat": 1,
+      "order": 1,
+      "frontend_ns": 465224295,
+      "network_ns": 103311471,
+      "total_ns": 568535766,
+      "peak_rss_kib": 853788
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "pipeline",
+      "repeat": 1,
+      "order": 2,
+      "frontend_ns": 51554771,
+      "network_ns": 237989464,
+      "total_ns": 289544235,
+      "peak_rss_kib": 804088
+    },
+    {
+      "model": "F1-C32",
+      "mode": "pipeline",
+      "repeat": 1,
+      "order": 3,
+      "frontend_ns": 522891742,
+      "network_ns": 803184480,
+      "total_ns": 1326076222,
+      "peak_rss_kib": 1014488
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "pipeline",
+      "repeat": 2,
+      "order": 1,
+      "frontend_ns": 51988107,
+      "network_ns": 234965191,
+      "total_ns": 286953298,
+      "peak_rss_kib": 804088
+    },
+    {
+      "model": "F1-C32",
+      "mode": "pipeline",
+      "repeat": 2,
+      "order": 2,
+      "frontend_ns": 485397125,
+      "network_ns": 798371738,
+      "total_ns": 1283768863,
+      "peak_rss_kib": 1014488
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "pipeline",
+      "repeat": 2,
+      "order": 3,
+      "frontend_ns": 466506835,
+      "network_ns": 104178032,
+      "total_ns": 570684867,
+      "peak_rss_kib": 853788
+    },
+    {
+      "model": "F1-C32",
+      "mode": "pipeline",
+      "repeat": 3,
+      "order": 1,
+      "frontend_ns": 469362282,
+      "network_ns": 786637342,
+      "total_ns": 1255999624,
+      "peak_rss_kib": 1014488
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "pipeline",
+      "repeat": 3,
+      "order": 2,
+      "frontend_ns": 465930575,
+      "network_ns": 106082942,
+      "total_ns": 572013517,
+      "peak_rss_kib": 853788
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "pipeline",
+      "repeat": 3,
+      "order": 3,
+      "frontend_ns": 76673321,
+      "network_ns": 234156207,
+      "total_ns": 310829528,
+      "peak_rss_kib": 804088
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "pipeline",
+      "repeat": 4,
+      "order": 1,
+      "frontend_ns": 466326754,
+      "network_ns": 105330271,
+      "total_ns": 571657025,
+      "peak_rss_kib": 853788
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "pipeline",
+      "repeat": 4,
+      "order": 2,
+      "frontend_ns": 77970439,
+      "network_ns": 234980744,
+      "total_ns": 312951183,
+      "peak_rss_kib": 804088
+    },
+    {
+      "model": "F1-C32",
+      "mode": "pipeline",
+      "repeat": 4,
+      "order": 3,
+      "frontend_ns": 459849646,
+      "network_ns": 794688017,
+      "total_ns": 1254537663,
+      "peak_rss_kib": 1014488
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "pipeline",
+      "repeat": 5,
+      "order": 1,
+      "frontend_ns": 54730272,
+      "network_ns": 238688391,
+      "total_ns": 293418663,
+      "peak_rss_kib": 804088
+    },
+    {
+      "model": "F1-C32",
+      "mode": "pipeline",
+      "repeat": 5,
+      "order": 2,
+      "frontend_ns": 457539565,
+      "network_ns": 791529360,
+      "total_ns": 1249068925,
+      "peak_rss_kib": 1014488
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "pipeline",
+      "repeat": 5,
+      "order": 3,
+      "frontend_ns": 492040967,
+      "network_ns": 108350116,
+      "total_ns": 600391083,
+      "peak_rss_kib": 853788
+    }
+  ],
+  "reference_frames": 38,
+  "neural_native_frames": 7,
+  "shared_active_queries": 5,
+  "output_frames": {
+    "F1-C32": 38,
+    "C8 pre-MABA": 38,
+    "Neural-SRP omni": 7
+  }
+}

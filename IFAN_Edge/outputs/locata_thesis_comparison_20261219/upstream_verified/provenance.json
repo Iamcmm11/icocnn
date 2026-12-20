@@ -1,0 +1,230 @@
+{
+  "commit": "0ec639f028987ca3d9d3764331f6d65ff455f9a8",
+  "files": [
+    {
+      "path": "analyze_complexity.py",
+      "blob": "5728b432815228a98647ee576a0bb344d60c1744",
+      "sha256": "c682d815ec8788fddd64b209a883eabe3bcc0b4b21e4ccda9066dc41f2aca03a"
+    },
+    {
+      "path": "analyze_simulated.py",
+      "blob": "eaa1a774c01fee4cb2c863e8c267669a6e747ab6",
+      "sha256": "25c55fdba0224621cf449c2b50dd5351e628cd9c51583eaa664597ca2b1f3d2a"
+    },
+    {
+      "path": "checkpoints/neural-srp-omni.bin",
+      "blob": "979b68b885123ba8f58d9ce767017149604537d8",
+      "sha256": "56e66db6e6a66d84e0c4b35f99e54fb1d2c48a413beddf2e1ec6caf8603b62f6"
+    },
+    {
+      "path": "datasets/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "datasets/array_setup.py",
+      "blob": "b167c582a106fec2c18d47bbd74c7c35a5232276",
+      "sha256": "498f25832a6b31cc15c6cf9beee23b01c8ed8e5c81f5248b5e326fc4ec9f1b6e"
+    },
+    {
+      "path": "datasets/hnet_dataset_generator.py",
+      "blob": "c5516ccddf25be5324a6eeb8c10f0bfdbae38d2c",
+      "sha256": "68ebeed91bfb37defa49afec2a0cf82697be80c063e603dd18d24f7920ccb5f7"
+    },
+    {
+      "path": "datasets/librispeech_dataset.py",
+      "blob": "ba8b8a9b05f2b499f5341439b1af4d6e315c5f0d",
+      "sha256": "7d1674c23b6ba62362fc8b46ac780343b4fc76c87fe32ab60d915472ce507ff8"
+    },
+    {
+      "path": "datasets/locata_dataset.py",
+      "blob": "8c4a69c751503899988d7fb2716e56793e84e2ce",
+      "sha256": "4983985fe1b9892003b7343c266ac847c518e80bce6ea524a07b2f59b24fb998"
+    },
+    {
+      "path": "datasets/mic_pos_utils.py",
+      "blob": "3e38ad52739afc95227a5d5919db97fdde5103f8",
+      "sha256": "167e57f6c95d9ff82167d718de0b668ee08834f93990c0813286801c0574a91b"
+    },
+    {
+      "path": "datasets/preprocess_tau_nigens_dataset.py",
+      "blob": "f7d73a6edc492afdc40cd51a104d2f21e8306e1b",
+      "sha256": "5e7789ce22afcb52cb67866f3ced25d14ae6bb6566e150fafb42d79dbe4546be"
+    },
+    {
+      "path": "datasets/random_trajectory_dataset.py",
+      "blob": "244c36c7cd8cdab40fe9e8fe030cc8d59f7dd8ed",
+      "sha256": "a3ecabaa113e12410ba147b406bd28adb2480e47a7fdfca33c697970e61203b7"
+    },
+    {
+      "path": "datasets/tau_nigens_dataset.py",
+      "blob": "8671b21e00a4e187f4d8f6a69bbbfdd132cde0e3",
+      "sha256": "089cd9795513a476f73b7f83dc2532e8aaae1a15d3802ef6c0793fef13b6d39a"
+    },
+    {
+      "path": "loss.py",
+      "blob": "0cac836bbde4f01f92f6b20480c460f80854c611",
+      "sha256": "3e2f80ee7cf561aaefab88898ecd4b5a0aa5205bf9f50b7c5eca383f827f28a7"
+    },
+    {
+      "path": "metrics.py",
+      "blob": "48818b92803a89237c91a5b3a74ebffede44c747",
+      "sha256": "c96da988ec265512af56a403b88eba452788e8d0fdf4db631f85d5d709c26f24"
+    },
+    {
+      "path": "models/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "models/cross_3d.py",
+      "blob": "203368d431c7091019b4bcc2a955b870e9c35b85",
+      "sha256": "18f99ce0be835e728f6e5345cd3faa19d34e30fbf2bf010604683e3a19022660"
+    },
+    {
+      "path": "models/doanet.py",
+      "blob": "013786b7738522b1595a9b1716f03acf1d5af15f",
+      "sha256": "d7115f1641d9050fe140603d26569447323995a1aedce52f02c68b34f8ab9601"
+    },
+    {
+      "path": "models/hnet.py",
+      "blob": "51d74df70b962f35f42ab2346712a4b5e6add1f0",
+      "sha256": "1c4a8b755ce644445b298a915dff60701313013a092e0bca658db92d17dc6958"
+    },
+    {
+      "path": "models/layers.py",
+      "blob": "781d8c775d0e9339039b89e7982904d52ea6aeb0",
+      "sha256": "81d5ebfd8f3ed198616f568286deb183acf1c1700f4961db508e8b888eb6bd74"
+    },
+    {
+      "path": "models/mic_selection.py",
+      "blob": "ccd763ede2a7a25b948fe4145079bd0e06ca428b",
+      "sha256": "4c04efc7eac427b7371d0d4f0731daa120c6d0830f9be49dff44107f400da402"
+    },
+    {
+      "path": "models/neural_srp.py",
+      "blob": "400611602a2e661af54979d7ba9c439e3b43ed97",
+      "sha256": "83bce18e8e60b82b12c7efa8449487757f35c926996351e2ec1bec88b34cb39f"
+    },
+    {
+      "path": "models/numpy_transforms.py",
+      "blob": "ee60f4bc0dddc72c110a72411b6bf244e8c2e0f5",
+      "sha256": "9b86df95f53a3c499b2986453b4439d805f091ed1389335f103a73f508c64d85"
+    },
+    {
+      "path": "models/nw_gcc.py",
+      "blob": "feb8c279ba74fa7c857a253068fc1aade7276bda",
+      "sha256": "10b6e38a62dc69f3878adb93440c89fbb3a32919e06ac37c998cd55f883c5428"
+    },
+    {
+      "path": "models/signal_processing.py",
+      "blob": "dcfa2b930c668d4cc48a8376168a4860d004dc97",
+      "sha256": "1e82b8ebf45d37bd0d4b76b24ed853b6e892c1726c9a3c65550b7c303d188357"
+    },
+    {
+      "path": "models/srp.py",
+      "blob": "0188fdd045e06aa32b9d7840db46c97e48353cc1",
+      "sha256": "7862776463be99b6f1600e02bbe566892ca23db1f3243264d964f9b80c3cd6e1"
+    },
+    {
+      "path": "params.json",
+      "blob": "c16ac71aaf68e03054054443032a4a9625684bf3",
+      "sha256": "24df867f4c375e71bab6599622139affdd2541b5c2189157c3d37f81f88b8457"
+    },
+    {
+      "path": "readme.md",
+      "blob": "dfc280998a07e9d761f9aa6458a3e03bc24e7727",
+      "sha256": "9367047592cdd99a8afb34cdd47771f52929d902b7ea60f4ee3fc03998d5e9b8"
+    },
+    {
+      "path": "test_simulated.py",
+      "blob": "7bfe9a7c54d32371d9c9eeca5a89ccbca58613b7",
+      "sha256": "28a15d90c2c234a1a11475c3daad4b0ab41311fdaf8238e8c6ed3de1ac19edfa"
+    },
+    {
+      "path": "tests/__init__.py",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_array_setup.py",
+      "blob": "324fa90be3c226b2595a3bb3be8ec7a41b178167",
+      "sha256": "c04b6f9338e7b5e2ac56a160b79d4113ef6232d1d21ee287a03553b58bc52b18"
+    },
+    {
+      "path": "tests/test_mic_pos_utils.py",
+      "blob": "782381d429f5c0bc8bfd7a907afa7d3229b7804f",
+      "sha256": "1b77ee4e72da804ba6c58bc4260e379acb6d72d321dcb07490c25ee57a9bf93a"
+    },
+    {
+      "path": "tests/test_mic_selection.py",
+      "blob": "6c85179383d77f530296e0efa1242953f940abe8",
+      "sha256": "0cb0dc409c9bf86334fac4f2265b4a2b0deea2558c471d469b4d3d96bcfedb5f"
+    },
+    {
+      "path": "tests/test_signal_processing.py",
+      "blob": "7bc7ef4643227bc6b35562833cbe3edaef178195",
+      "sha256": "0c32f7c9a0a6acc06b74daca40074ae137ed55c881c668f07c926ed962a44ec5"
+    },
+    {
+      "path": "tests/test_utils.py",
+      "blob": "dfc01e50cfc6b3c4306debd34dc304b7fae0b5d2",
+      "sha256": "b87c4a747dc68a9fd016bef449ed919fdff4fe8cdb342a9c94b4a9936f65a92e"
+    },
+    {
+      "path": "train_multisource.py",
+      "blob": "17b180ddf6291d6e6c910b3300c27ffc229355f0",
+      "sha256": "8fd7f783041d9c3600eac4528d65d87e43d7ca647f74630b3e91469f2ca59817"
+    },
+    {
+      "path": "train_singlesource.py",
+      "blob": "fd656df170f0ce0d566e233f9d196911fac7a84e",
+      "sha256": "5e4d2c49ed932cabf1b1df748f0216dc26cb19335983e12739a70a17bc73c435"
+    },
+    {
+      "path": "trainers/cross_3d.py",
+      "blob": "7b79cc0ed965a4a1b2eefb8bf10ca420d58693ee",
+      "sha256": "84a1f4d2cd492ff32d99cb5a50398f6b372ddf42ea14506e26b317cd6d68fa9e"
+    },
+    {
+      "path": "trainers/hnet.py",
+      "blob": "fe8aecdd52b03a0e3e2d5f4e11a39e34a389f50c",
+      "sha256": "9f7ffb59d5683100e0b74acb8635d98d24a2634eb0083df5b7457f92b10e1c3c"
+    },
+    {
+      "path": "trainers/neural_srp_one_source.py",
+      "blob": "300b08b3e55edf11d5aa323effe59ad9f7d65b2a",
+      "sha256": "45023d13ee52a6f0066c7fcc729bdb96d33b3ea5e7745a980405999aaeec101c"
+    },
+    {
+      "path": "trainers/one_source_tracker.py",
+      "blob": "8b9f530985857992769c80904cf9048be891699d",
+      "sha256": "c78dc4267f23df0e98bb88af37dd9ee990e150b1ffa28f6d534ccf0c03fb1263"
+    },
+    {
+      "path": "trainers/tau_nigens.py",
+      "blob": "c1cf9e83a126934efd63ebdc655482d7ccb6b5c1",
+      "sha256": "db4d95ee3c7acbdb1d17167aa98560631742b1291e9c690ffe0cbfaad4ecaee6"
+    },
+    {
+      "path": "utils.py",
+      "blob": "61a742bacee616e93d7c3d53dd317f078634d4f6",
+      "sha256": "9f4d9c2757bf33d38f9380c618626365fc5219a397b2ef906b3d05cd62646601"
+    },
+    {
+      "path": "visualize_locata.py",
+      "blob": "b16a852822fcd6bd200df417219cd9c5e51bb778",
+      "sha256": "32242cca6b2255211632d7d62b25a8ad192124640f0cc85d4d465acd7b462d6d"
+    },
+    {
+      "path": "visualize_tau.py",
+      "blob": "d59e92559754c7d2eca7f0819e43f4620e479b28",
+      "sha256": "9af10a1aee883e210c0481fb6f314a101a97b7577667360f2d5cdabc6c43bc39"
+    },
+    {
+      "path": "viz_snr_rt60.py",
+      "blob": "54446e1b46000cf842efceead9993ac179ef1ca2",
+      "sha256": "a5a71bad976149484b571e5e5bacb9f577d8673e046d5f944ac62e9b470480e7"
+    }
+  ]
+}

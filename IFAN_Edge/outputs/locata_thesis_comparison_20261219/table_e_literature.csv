@@ -1,0 +1,5 @@
+﻿method,array,tasks,metric,reported,parameters,source
+Neural-SRP SimSW,NAO 12ch,Tasks 1/3/5 合并,三维，原文标 RMSAE,4.70°,"~920,000",https://lirias.kuleuven.be/retrieve/87a645c7-fa3a-449d-9070-c40304750906
+Cross3D-Edge-Medium（16×32）,NAO 12ch,dev Task 3，3 段,定位 MAE,6.22°,"199,844",https://arxiv.org/pdf/2503.02046#page=21
+TF-Mamba,DICIT 2ch,Tasks 3/5 合并,180° 方位 MAE,3.20°,"~1,800,000",https://www.isca-archive.org/interspeech_2025/xiao25_interspeech.pdf
+GAMF-H,NAO 8ch 子阵列,Task 1，16 段,球面 MAE,3.76°,—,https://arxiv.org/html/2609.34216v1#S3

@@ -1,0 +1,151 @@
+{
+  "F1-C32": {
+    "parameters": 500096,
+    "window_samples": 4096,
+    "input_hop_samples": 3072,
+    "temporal_stride": 1,
+    "frontend": {
+      "phat": {
+        "srp_variant": "paper_original",
+        "pair_count": 144,
+        "full_pair_count": 144,
+        "diagonal_pair_count": 12,
+        "interpolation_taps": 1,
+        "grid_shape": [
+          5,
+          4,
+          8
+        ],
+        "unique_pairs_only": false,
+        "symmetric_pair_factor": 1.0,
+        "cache_table_bytes": 184320,
+        "cache_tables": {
+          "tau0": {
+            "shape": [
+              12,
+              12,
+              5,
+              4,
+              8
+            ],
+            "dtype": "torch.int64",
+            "bytes": 184320
+          }
+        },
+        "complexity_proxy": {
+          "grid_points": 160,
+          "sample_reads_per_grid_point": 144,
+          "weight_multiplies_per_grid_point": 0,
+          "pair_reduction_adds_per_grid_point": 0,
+          "grid_accumulation_adds_per_grid_point": 143,
+          "symmetry_multiplies_per_grid_point": 0,
+          "total_arithmetic_ops_per_grid_point": 143,
+          "sample_reads_per_frame": 23040,
+          "weight_multiplies_per_frame": 0,
+          "pair_reduction_adds_per_frame": 0,
+          "grid_accumulation_adds_per_frame": 22880,
+          "symmetry_multiplies_per_frame": 0,
+          "total_arithmetic_ops_per_frame": 22880
+        }
+      },
+      "lms": {
+        "backend": "frequency_block",
+        "include_self_pairs": true,
+        "map_mode": "tau_sample",
+        "update_mode": "trajectory_tracking",
+        "block_size": 256,
+        "fft_size": 512
+      }
+    },
+    "torch": "2.3.1+cu121",
+    "threads": 1,
+    "affinity": [
+      6
+    ]
+  },
+  "C8 pre-MABA": {
+    "parameters": 32353,
+    "window_samples": 4096,
+    "input_hop_samples": 3072,
+    "temporal_stride": 1,
+    "frontend": {
+      "phat": {
+        "srp_variant": "paper_original",
+        "pair_count": 144,
+        "full_pair_count": 144,
+        "diagonal_pair_count": 12,
+        "interpolation_taps": 1,
+        "grid_shape": [
+          5,
+          4,
+          8
+        ],
+        "unique_pairs_only": false,
+        "symmetric_pair_factor": 1.0,
+        "cache_table_bytes": 184320,
+        "cache_tables": {
+          "tau0": {
+            "shape": [
+              12,
+              12,
+              5,
+              4,
+              8
+            ],
+            "dtype": "torch.int64",
+            "bytes": 184320
+          }
+        },
+        "complexity_proxy": {
+          "grid_points": 160,
+          "sample_reads_per_grid_point": 144,
+          "weight_multiplies_per_grid_point": 0,
+          "pair_reduction_adds_per_grid_point": 0,
+          "grid_accumulation_adds_per_grid_point": 143,
+          "symmetry_multiplies_per_grid_point": 0,
+          "total_arithmetic_ops_per_grid_point": 143,
+          "sample_reads_per_frame": 23040,
+          "weight_multiplies_per_frame": 0,
+          "pair_reduction_adds_per_frame": 0,
+          "grid_accumulation_adds_per_frame": 22880,
+          "symmetry_multiplies_per_frame": 0,
+          "total_arithmetic_ops_per_frame": 22880
+        }
+      },
+      "lms": {
+        "backend": "frequency_block",
+        "include_self_pairs": true,
+        "map_mode": "tau_sample",
+        "update_mode": "trajectory_tracking",
+        "block_size": 256,
+        "fft_size": 512
+      }
+    },
+    "torch": "2.3.1+cu121",
+    "threads": 1,
+    "affinity": [
+      6
+    ]
+  },
+  "Neural-SRP omni": {
+    "parameters": 923792,
+    "window_samples": 4096,
+    "input_hop_samples": 3072,
+    "temporal_stride": 5,
+    "frontend": {
+      "method": "official GCC-PHAT",
+      "pair_sampling": "all",
+      "metadata": "mic_positions",
+      "time_pool": [
+        5,
+        1,
+        1
+      ]
+    },
+    "torch": "2.3.1+cu121",
+    "threads": 1,
+    "affinity": [
+      6
+    ]
+  }
+}

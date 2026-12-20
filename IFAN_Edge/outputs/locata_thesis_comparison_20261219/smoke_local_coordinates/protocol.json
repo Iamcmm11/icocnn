@@ -1,0 +1,22 @@
+{
+  "runner_sha256": "08b00eb0ab1699b777749858d1bbd6d0b6d4716dfe4dd3308454d5611bd4ae34",
+  "frozen_manifest_sha256": "b1be59c2c8646729f61ad780df96194cd8cc250be01917123004af6c629f0a96",
+  "recordings": [
+    "task3_recording1_benchmark2"
+  ],
+  "checkpoints_sha256": {
+    "F1-C32": "1dd5f0b618901ed782b5a234d58a69be11fd8f75409ab57209e30a3e105c5078",
+    "C8 pre-MABA": "62e55c426f7139eeef96f0ae84f635d9a37cc3f05f528bb967bf73b81816a843",
+    "Neural-SRP omni": "56e66db6e6a66d84e0c4b35f99e54fb1d2c48a413beddf2e1ec6caf8603b62f6"
+  },
+  "neural_source_commit": "0ec639f028987ca3d9d3764331f6d65ff455f9a8",
+  "cpu": 6,
+  "cpu_name": "11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz",
+  "warmups_per_recording": 0,
+  "timed_repeats_per_recording": 1,
+  "input": "12ch LOCATA WAV, native decimation to 16kHz, common trim at first channel-1 sample above 15% of maximum",
+  "time_alignment": "offline center of the middle IFAN window per published 5-window pooling group; common trim and exact hop grid",
+  "reference_activity": "LOCATA array VAD, active sample fraction >= 2/3",
+  "timer": "monotonic wall-clock; batch=1 whole recording; exclude file I/O, resampling, trim, model loading and evaluation",
+  "retained_ifan_run": null
+}

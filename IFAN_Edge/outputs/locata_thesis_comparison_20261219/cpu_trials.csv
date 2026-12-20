@@ -1,0 +1,691 @@
+﻿recording,task,duration_s,model,mode,repeat,order,frontend_ns,network_ns,total_ns,peak_rss_kib,timing_phase
+task1_recording1_benchmark2,1,4.365875,F1-C32,network,1,2,527,526659457,526659984,894728,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,network,1,3,780,63272988,63273768,763136,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,network,2,1,588,495985847,495986435,894728,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,network,2,2,828,66969070,66969898,763136,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,network,3,1,415,63493735,63494150,763136,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,network,3,3,340,475585371,475585711,894728,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,network,4,2,432,490394282,490394714,894728,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,network,4,3,1348,69403847,69405195,763136,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,network,5,1,448,523190057,523190505,894728,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,network,5,2,745,67919597,67920342,763136,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,pipeline,1,2,289265790,525155326,814421116,918540,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,pipeline,1,3,266036071,77296473,343332544,805168,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,pipeline,2,1,286827018,502687954,789514972,918540,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,pipeline,2,2,306155887,72642099,378797986,805168,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,pipeline,3,1,307621710,72813930,380435640,805168,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,pipeline,3,3,274764980,475434581,750199561,918540,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,pipeline,4,2,267681935,479703702,747385637,918540,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,pipeline,4,3,291124252,62322618,353446870,805168,retained_ifan
+task1_recording1_benchmark2,1,4.365875,F1-C32,pipeline,5,1,265690703,490195717,755886420,918540,retained_ifan
+task1_recording1_benchmark2,1,4.365875,C8 pre-MABA,pipeline,5,2,265453456,62876588,328330044,805168,retained_ifan
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,network,1,1,257,133111477,133111734,604712,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,network,2,1,243,130218222,130218465,604712,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,network,3,1,259,142464821,142465080,604712,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,network,4,1,431,129677299,129677730,604712,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,network,5,1,265,131152825,131153090,604712,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,pipeline,1,1,32765741,132120391,164886132,600436,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,pipeline,2,1,53206284,133390615,186596899,600436,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,pipeline,3,1,31127120,130398616,161525736,600436,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,pipeline,4,1,30674952,129955897,160630849,600436,neural_retest
+task1_recording1_benchmark2,1,4.365875,Neural-SRP omni,pipeline,5,1,31325934,131522299,162848233,600436,neural_retest
+task1_recording10_benchmark2,1,5.4430625,F1-C32,network,1,1,420,633645147,633645567,925044,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,network,1,2,400,77142171,77142571,800764,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,network,2,1,471,77541730,77542201,800764,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,network,2,3,334,593573073,593573407,925044,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,network,3,2,411,619821301,619821712,925044,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,network,3,3,494,77375528,77376022,800764,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,network,4,1,405,591438444,591438849,925044,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,network,4,2,941,83724459,83725400,800764,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,network,5,1,1054,85222766,85223820,800764,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,network,5,3,517,649823267,649823784,925044,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,pipeline,1,1,374356322,646992920,1021349242,921888,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,pipeline,1,2,386223917,80205875,466429792,805192,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,pipeline,2,1,388107620,80041891,468149511,805192,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,pipeline,2,3,405368448,616054142,1021422590,927260,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,pipeline,3,2,334141418,622070530,956211948,927260,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,pipeline,3,3,333359607,87547668,420907275,805192,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,pipeline,4,1,355030290,582779185,937809475,927260,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,pipeline,4,2,379922275,77492257,457414532,805192,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,C8 pre-MABA,pipeline,5,1,336545200,84780096,421325296,805192,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,F1-C32,pipeline,5,3,336534698,629721570,966256268,927260,retained_ifan
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,network,1,1,315,164133317,164133632,653756,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,network,2,1,185,164873832,164874017,653756,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,network,3,1,214,168544553,168544767,653756,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,network,4,1,189,174644956,174645145,653756,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,network,5,1,410,164185576,164185986,653756,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,pipeline,1,1,44212721,173406171,217618892,652568,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,pipeline,2,1,46015870,161625367,207641237,656700,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,pipeline,3,1,43024142,161283743,204307885,656700,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,pipeline,4,1,43183143,162903408,206086551,656700,neural_retest
+task1_recording10_benchmark2,1,5.4430625,Neural-SRP omni,pipeline,5,1,44967116,163352144,208319260,656700,neural_retest
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,network,1,1,302,77389749,77390051,811532,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,network,1,3,473,625175525,625175998,939332,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,network,2,2,409,605560573,605560982,939332,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,network,2,3,350,77182938,77183288,811532,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,network,3,1,480,589857080,589857560,939332,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,network,3,2,642,87273742,87274384,811532,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,network,4,1,331,84668613,84668944,811532,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,network,4,3,412,631752222,631752634,939332,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,network,5,2,359,663277726,663278085,939332,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,network,5,3,1095,116444746,116445841,811532,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,pipeline,1,1,340887669,77201253,418088922,810568,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,pipeline,1,3,354832213,574988006,929820219,927260,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,pipeline,2,2,415406143,610323196,1025729339,927260,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,pipeline,2,3,348328733,77623337,425952070,810568,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,pipeline,3,1,359362978,654267923,1013630901,927260,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,pipeline,3,2,340633397,77624686,418258083,810568,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,pipeline,4,1,367558630,86726070,454284700,810568,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,pipeline,4,3,399921136,631768878,1031690014,927260,retained_ifan
+task1_recording11_benchmark2,1,5.476,F1-C32,pipeline,5,2,381737910,619215054,1000952964,927260,retained_ifan
+task1_recording11_benchmark2,1,5.476,C8 pre-MABA,pipeline,5,3,359639739,82515948,442155687,810568,retained_ifan
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,network,1,1,206,159837213,159837419,680808,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,network,2,1,262,161426255,161426517,680808,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,network,3,1,199,172973772,172973971,680808,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,network,4,1,208,161768020,161768228,680808,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,network,5,1,231,166339069,166339300,680808,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,pipeline,1,1,47400381,158513347,205913728,685504,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,pipeline,2,1,37474399,159269237,196743636,685504,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,pipeline,3,1,37759375,164487686,202247061,685504,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,pipeline,4,1,53092980,173950093,227043073,685504,neural_retest
+task1_recording11_benchmark2,1,5.476,Neural-SRP omni,pipeline,5,1,58783084,177156470,235939554,685504,neural_retest
+task1_recording12_benchmark2,1,5.36925,F1-C32,network,1,2,591,572570149,572570740,939332,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,network,1,3,639,78747049,78747688,811532,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,network,2,1,508,593310364,593310872,939332,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,network,2,2,536,79590635,79591171,811532,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,network,3,1,646,115800064,115800710,811532,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,network,3,3,378,591635461,591635839,939332,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,network,4,2,412,563461459,563461871,939332,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,network,4,3,474,75283853,75284327,811532,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,network,5,1,618,606260551,606261169,939332,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,network,5,2,403,74908574,74908977,811532,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,pipeline,1,2,377617244,604121887,981739131,927912,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,pipeline,1,3,418025493,81003422,499028915,810696,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,pipeline,2,1,353080196,598536465,951616661,927912,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,pipeline,2,2,426977968,78749075,505727043,810696,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,pipeline,3,1,343395481,93802174,437197655,810696,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,pipeline,3,3,359849487,607635650,967485137,927912,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,pipeline,4,2,377282019,577863625,955145644,928816,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,pipeline,4,3,374784884,74972171,449757055,810696,retained_ifan
+task1_recording12_benchmark2,1,5.36925,F1-C32,pipeline,5,1,353541685,604588043,958129728,930864,retained_ifan
+task1_recording12_benchmark2,1,5.36925,C8 pre-MABA,pipeline,5,2,326953605,80336445,407290050,810696,retained_ifan
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,network,1,1,253,180917582,180917835,680808,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,network,2,1,545,174178001,174178546,680808,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,network,3,1,376,176524567,176524943,680808,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,network,4,1,204,178147126,178147330,680808,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,network,5,1,219,170187390,170187609,680808,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,pipeline,1,1,55180347,166527260,221707607,685504,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,pipeline,2,1,38689567,162921398,201610965,685504,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,pipeline,3,1,50537162,171144514,221681676,685504,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,pipeline,4,1,38691041,160729200,199420241,685504,neural_retest
+task1_recording12_benchmark2,1,5.36925,Neural-SRP omni,pipeline,5,1,38677753,161161698,199839451,685504,neural_retest
+task1_recording13_benchmark2,1,8.6854375,F1-C32,network,1,1,548,925461536,925462084,990684,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,network,1,2,635,133500178,133500813,848468,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,network,2,1,343,117943301,117943644,848468,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,network,2,3,308,942478657,942478965,990684,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,network,3,2,480,939825773,939826253,990684,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,network,3,3,422,116170995,116171417,848468,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,network,4,1,857,907431399,907432256,990684,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,network,4,2,383,116167814,116168197,848468,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,network,5,1,329,129888639,129888968,848468,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,network,5,3,509,900806434,900806943,990684,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,pipeline,1,1,557113127,946854490,1503967617,1014488,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,pipeline,1,2,616245671,116951615,733197286,853784,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,pipeline,2,1,611422398,131355388,742777786,853788,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,pipeline,2,3,589180376,968874998,1558055374,1014488,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,pipeline,3,2,583477254,946006227,1529483481,1014488,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,pipeline,3,3,529772643,138226295,667998938,853788,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,pipeline,4,1,613597332,908214631,1521811963,1014488,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,pipeline,4,2,555133982,117474910,672608892,853788,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,C8 pre-MABA,pipeline,5,1,562043094,117616315,679659409,853788,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,F1-C32,pipeline,5,3,554764750,905370517,1460135267,1014488,retained_ifan
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,network,1,1,199,280150336,280150535,771428,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,network,2,1,172,276924425,276924597,771428,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,network,3,1,374,284676350,284676724,771428,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,network,4,1,627,280389102,280389729,771428,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,network,5,1,286,294571261,294571547,771428,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,pipeline,1,1,99952884,285472606,385425490,820352,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,pipeline,2,1,87559301,284876319,372435620,820352,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,pipeline,3,1,97164047,290037995,387202042,820352,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,pipeline,4,1,88450596,289307117,377757713,820352,neural_retest
+task1_recording13_benchmark2,1,8.6854375,Neural-SRP omni,pipeline,5,1,64824830,290436756,355261586,820352,neural_retest
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,network,1,1,600,75253745,75254345,848468,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,network,1,3,344,476037679,476038023,990684,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,network,2,2,454,486735300,486735754,990684,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,network,2,3,345,65454271,65454616,848468,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,network,3,1,492,487386924,487387416,990684,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,network,3,2,406,68775154,68775560,848468,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,network,4,1,311,65202407,65202718,848468,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,network,4,3,1083,489091833,489092916,990684,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,network,5,2,355,485026805,485027160,990684,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,network,5,3,487,68121413,68121900,848468,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,pipeline,1,1,333829997,73125423,406955420,853788,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,pipeline,1,3,277384118,511624610,789008728,1014488,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,pipeline,2,2,298956469,506335612,805292081,1014488,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,pipeline,2,3,276148539,65165271,341313810,853788,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,pipeline,3,1,277656396,526636845,804293241,1014488,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,pipeline,3,2,300689740,67696873,368386613,853788,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,pipeline,4,1,296724929,66316347,363041276,853788,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,pipeline,4,3,308996001,529034360,838030361,1014488,retained_ifan
+task1_recording2_benchmark2,1,4.6595,F1-C32,pipeline,5,2,294575894,525064017,819639911,1014488,retained_ifan
+task1_recording2_benchmark2,1,4.6595,C8 pre-MABA,pipeline,5,3,291816545,65446450,357262995,853788,retained_ifan
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,network,1,1,618,128950970,128951588,771428,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,network,2,1,231,133579926,133580157,771428,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,network,3,1,264,136548173,136548437,771428,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,network,4,1,194,147223839,147224033,771428,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,network,5,1,391,137495197,137495588,771428,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,pipeline,1,1,31449481,130263575,161713056,820352,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,pipeline,2,1,33365640,143976635,177342275,820352,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,pipeline,3,1,30034782,130033509,160068291,820352,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,pipeline,4,1,29880951,130375463,160256414,820352,neural_retest
+task1_recording2_benchmark2,1,4.6595,Neural-SRP omni,pipeline,5,1,31157332,130364711,161522043,820352,neural_retest
+task1_recording3_benchmark2,1,5.81025,F1-C32,network,1,2,446,592826601,592827047,990684,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,network,1,3,535,80318743,80319278,848468,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,network,2,1,437,611944189,611944626,990684,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,network,2,2,490,80799619,80800109,848468,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,network,3,1,298,80298486,80298784,848468,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,network,3,3,448,653978954,653979402,990684,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,network,4,2,590,632343603,632344193,990684,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,network,4,3,517,85033465,85033982,848468,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,network,5,1,460,636368106,636368566,990684,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,network,5,2,266,79519023,79519289,848468,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,pipeline,1,2,363831404,618761102,982592506,1014488,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,pipeline,1,3,369415989,93286245,462702234,853788,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,pipeline,2,1,364014069,626043342,990057411,1014488,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,pipeline,2,2,355824872,83402977,439227849,853788,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,pipeline,3,1,397476956,79849435,477326391,853788,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,pipeline,3,3,376741527,595655543,972397070,1014488,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,pipeline,4,2,368054923,616969598,985024521,1014488,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,pipeline,4,3,347143506,80145364,427288870,853788,retained_ifan
+task1_recording3_benchmark2,1,5.81025,F1-C32,pipeline,5,1,362177879,649280842,1011458721,1014488,retained_ifan
+task1_recording3_benchmark2,1,5.81025,C8 pre-MABA,pipeline,5,2,412413424,80044850,492458274,853788,retained_ifan
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,network,1,1,254,163140798,163141052,771428,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,network,2,1,284,165461922,165462206,771428,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,network,3,1,210,166553791,166554001,771428,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,network,4,1,484,172228946,172229430,771428,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,network,5,1,197,178669367,178669564,771428,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,pipeline,1,1,37433357,167675724,205109081,820352,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,pipeline,2,1,37787464,173474032,211261496,820352,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,pipeline,3,1,37648563,163547490,201196053,820352,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,pipeline,4,1,37937685,162733591,200671276,820352,neural_retest
+task1_recording3_benchmark2,1,5.81025,Neural-SRP omni,pipeline,5,1,37514808,166426216,203941024,820352,neural_retest
+task1_recording4_benchmark2,1,7.3934375,F1-C32,network,1,1,1369,781177341,781178710,994156,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,network,1,2,438,121411877,121412315,848468,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,network,2,1,1112,109606859,109607971,848468,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,network,2,3,786,798325961,798326747,994156,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,network,3,2,393,787628099,787628492,994156,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,network,3,3,391,102438031,102438422,848468,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,network,4,1,512,837211948,837212460,994156,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,network,4,2,709,101834217,101834926,848468,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,network,5,1,431,104248490,104248921,848468,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,network,5,3,556,831204593,831205149,994156,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,pipeline,1,1,452373026,794429399,1246802425,1014488,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,pipeline,1,2,487265419,102668506,589933925,853788,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,pipeline,2,1,488937806,103589903,592527709,853788,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,pipeline,2,3,482469753,782041583,1264511336,1014488,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,pipeline,3,2,456092959,800278754,1256371713,1014488,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,pipeline,3,3,486636683,102666400,589303083,853788,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,pipeline,4,1,459074148,788316326,1247390474,1014488,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,pipeline,4,2,482001098,102403928,584405026,853788,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,C8 pre-MABA,pipeline,5,1,481458144,102151556,583609700,853788,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,F1-C32,pipeline,5,3,494229371,815756647,1309986018,1014488,retained_ifan
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,network,1,1,231,225034995,225035226,771428,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,network,2,1,241,233948638,233948879,771428,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,network,3,1,350,233548891,233549241,771428,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,network,4,1,206,223455612,223455818,771428,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,network,5,1,179,227412345,227412524,771428,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,pipeline,1,1,50313038,228092442,278405480,820352,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,pipeline,2,1,50798451,240044020,290842471,820352,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,pipeline,3,1,50212637,222215161,272427798,820352,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,pipeline,4,1,50667138,225191532,275858670,820352,neural_retest
+task1_recording4_benchmark2,1,7.3934375,Neural-SRP omni,pipeline,5,1,50566875,231857209,282424084,820352,neural_retest
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,network,1,1,332,101410077,101410409,848468,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,network,1,3,465,802852535,802853000,1002092,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,network,2,2,804,814037532,814038336,1002092,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,network,2,3,801,113675994,113676795,848468,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,network,3,1,562,814877304,814877866,1002092,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,network,3,2,358,102395425,102395783,848468,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,network,4,1,501,102036204,102036705,848468,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,network,4,3,371,830554238,830554609,1002092,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,network,5,2,422,806106289,806106711,1002092,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,network,5,3,456,116537455,116537911,848468,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,pipeline,1,1,465224295,103311471,568535766,853788,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,pipeline,1,3,522891742,803184480,1326076222,1014488,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,pipeline,2,2,485397125,798371738,1283768863,1014488,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,pipeline,2,3,466506835,104178032,570684867,853788,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,pipeline,3,1,469362282,786637342,1255999624,1014488,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,pipeline,3,2,465930575,106082942,572013517,853788,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,pipeline,4,1,466326754,105330271,571657025,853788,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,pipeline,4,3,459849646,794688017,1254537663,1014488,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,F1-C32,pipeline,5,2,457539565,791529360,1249068925,1014488,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,C8 pre-MABA,pipeline,5,3,492040967,108350116,600391083,853788,retained_ifan
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,network,1,1,204,236212995,236213199,771428,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,network,2,1,201,222488409,222488610,771428,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,network,3,1,190,227216393,227216583,771428,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,network,4,1,879,226622792,226623671,771428,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,network,5,1,161,240914760,240914921,771428,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,pipeline,1,1,50339353,239029961,289369314,820352,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,pipeline,2,1,50244484,224498435,274742919,820352,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,pipeline,3,1,66978570,235323508,302302078,820352,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,pipeline,4,1,69007105,255193257,324200362,820352,neural_retest
+task1_recording5_benchmark2,1,7.4481875,Neural-SRP omni,pipeline,5,1,51287312,221281061,272568373,820352,neural_retest
+task1_recording6_benchmark2,1,8.024875,F1-C32,network,1,2,954,920105285,920106239,1031204,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,network,1,3,544,118064409,118064953,848468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,network,2,1,495,944074356,944074851,1031204,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,network,2,2,684,111432223,111432907,848468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,network,3,1,335,110636858,110637193,848468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,network,3,3,1021,941712811,941713832,1031820,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,network,4,2,412,853076823,853077235,1031820,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,network,4,3,674,111090027,111090701,848468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,network,5,1,885,958375277,958376162,1031820,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,network,5,2,1373,118476839,118478212,848468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,pipeline,1,2,511745584,907987841,1419733425,1027468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,pipeline,1,3,522242687,109900235,632142922,853788,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,pipeline,2,1,501068628,872434687,1373503315,1027468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,pipeline,2,2,514196607,109388060,623584667,853788,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,pipeline,3,1,516798547,109264559,626063106,853788,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,pipeline,3,3,507134571,848787286,1355921857,1027468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,pipeline,4,2,505599379,898686342,1404285721,1027468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,pipeline,4,3,515671651,122550992,638222643,853788,retained_ifan
+task1_recording6_benchmark2,1,8.024875,F1-C32,pipeline,5,1,560002584,958185635,1518188219,1027468,retained_ifan
+task1_recording6_benchmark2,1,8.024875,C8 pre-MABA,pipeline,5,2,507723097,120683905,628407002,853788,retained_ifan
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,network,1,1,243,257458827,257459070,771428,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,network,2,1,440,258234400,258234840,771428,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,network,3,1,170,261482118,261482288,771428,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,network,4,1,191,275405327,275405518,771428,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,network,5,1,345,274332978,274333323,771428,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,pipeline,1,1,60561880,266418203,326980083,820352,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,pipeline,2,1,88820738,283055836,371876574,820352,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,pipeline,3,1,68564342,268896158,337460500,820352,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,pipeline,4,1,60220090,261683541,321903631,820352,neural_retest
+task1_recording6_benchmark2,1,8.024875,Neural-SRP omni,pipeline,5,1,60831532,272134301,332965833,820352,neural_retest
+task1_recording7_benchmark2,1,5.7879375,F1-C32,network,1,1,630,608392430,608393060,1031820,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,network,1,2,444,103279519,103279963,848468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,network,2,1,672,86752871,86753543,848468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,network,2,3,468,634117389,634117857,1031820,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,network,3,2,260,625812299,625812559,1031820,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,network,3,3,629,88278131,88278760,848468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,network,4,1,567,624024686,624025253,1031820,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,network,4,2,424,89100390,89100814,848468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,network,5,1,918,83546132,83547050,848468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,network,5,3,836,631424717,631425553,1031820,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,pipeline,1,1,371771614,593959740,965731354,1027468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,pipeline,1,2,370402054,79141126,449543180,853788,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,pipeline,2,1,353164626,81904111,435068737,853788,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,pipeline,2,3,346139393,614444414,960583807,1027468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,pipeline,3,2,362428819,601736307,964165126,1027468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,pipeline,3,3,369533421,82583971,452117392,853788,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,pipeline,4,1,348036268,616496483,964532751,1027468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,pipeline,4,2,351937112,82852040,434789152,853788,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,C8 pre-MABA,pipeline,5,1,365500660,79470708,444971368,853788,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,F1-C32,pipeline,5,3,371908818,597261271,969170089,1027468,retained_ifan
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,network,1,1,460,170986502,170986962,771428,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,network,2,1,326,170218655,170218981,771428,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,network,3,1,219,173703147,173703366,771428,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,network,4,1,470,172268588,172269058,771428,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,network,5,1,220,182265457,182265677,771428,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,pipeline,1,1,37809141,164038331,201847472,820352,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,pipeline,2,1,38046185,163989593,202035778,820352,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,pipeline,3,1,37580018,168501199,206081217,820352,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,pipeline,4,1,37760796,164756755,202517551,820352,neural_retest
+task1_recording7_benchmark2,1,5.7879375,Neural-SRP omni,pipeline,5,1,44146615,178139572,222286187,820352,neural_retest
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,network,1,1,476,45321679,45322155,848468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,network,1,3,567,310622210,310622777,1031820,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,network,2,2,806,254664018,254664824,1031820,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,network,2,3,417,38082633,38083050,848468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,network,3,1,376,261896704,261897080,1031820,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,network,3,2,755,43010221,43010976,848468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,network,4,1,393,39322887,39323280,848468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,network,4,3,366,267104266,267104632,1031820,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,network,5,2,453,258061437,258061890,1031820,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,network,5,3,435,35991782,35992217,848468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,pipeline,1,1,133579480,38137356,171716836,853788,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,pipeline,1,3,133049379,277157336,410206715,1027468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,pipeline,2,2,147806534,262889653,410696187,1027468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,pipeline,2,3,134247748,46799340,181047088,853788,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,pipeline,3,1,144497397,259909021,404406418,1027468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,pipeline,3,2,144913393,44863419,189776812,853788,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,pipeline,4,1,160721175,39638650,200359825,853788,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,pipeline,4,3,132355685,246455336,378811021,1027468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,F1-C32,pipeline,5,2,136810963,266332712,403143675,1027468,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,C8 pre-MABA,pipeline,5,3,169411995,38981644,208393639,853788,retained_ifan
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,network,1,1,171,62328199,62328370,771428,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,network,2,1,260,64361502,64361762,771428,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,network,3,1,324,70521810,70522134,771428,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,network,4,1,183,70150517,70150700,771428,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,network,5,1,253,65091587,65091840,771428,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,pipeline,1,1,10414174,61012215,71426389,820352,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,pipeline,2,1,10344714,61150855,71495569,820352,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,pipeline,3,1,10330084,61052473,71382557,820352,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,pipeline,4,1,10306848,60883185,71190033,820352,neural_retest
+task1_recording8_benchmark2,1,2.2489375,Neural-SRP omni,pipeline,5,1,10394991,61599437,71994428,820352,neural_retest
+task1_recording9_benchmark2,1,4.888125,F1-C32,network,1,2,1021,530028564,530029585,1031820,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,network,1,3,394,82009288,82009682,848468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,network,2,1,395,574734966,574735361,1031820,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,network,2,2,826,78440590,78441416,848468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,network,3,1,461,75967750,75968211,848468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,network,3,3,1126,563074748,563075874,1031820,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,network,4,2,419,557009170,557009589,1031820,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,network,4,3,482,75355620,75356102,848468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,network,5,1,472,539053349,539053821,1031820,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,network,5,2,445,69642538,69642983,848468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,pipeline,1,2,320808073,520622344,841430417,1027468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,pipeline,1,3,322045164,69708420,391753584,853788,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,pipeline,2,1,298294793,533479844,831774637,1027468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,pipeline,2,2,296611583,70305348,366916931,853788,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,pipeline,3,1,315721279,70406852,386128131,853788,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,pipeline,3,3,301656996,527627986,829284982,1027468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,pipeline,4,2,302785760,537640656,840426416,1027468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,pipeline,4,3,304067964,69956302,374024266,853788,retained_ifan
+task1_recording9_benchmark2,1,4.888125,F1-C32,pipeline,5,1,319826386,528345809,848172195,1027468,retained_ifan
+task1_recording9_benchmark2,1,4.888125,C8 pre-MABA,pipeline,5,2,352243539,74949135,427192674,853788,retained_ifan
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,network,1,1,211,144935827,144936038,771428,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,network,2,1,237,146665007,146665244,771428,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,network,3,1,140,137276049,137276189,771428,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,network,4,1,287,140467140,140467427,771428,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,network,5,1,190,144952678,144952868,771428,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,pipeline,1,1,34822619,144327766,179150385,820352,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,pipeline,2,1,39205487,141051280,180256767,820352,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,pipeline,3,1,33208116,145193409,178401525,820352,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,pipeline,4,1,58406008,146086672,204492680,820352,neural_retest
+task1_recording9_benchmark2,1,4.888125,Neural-SRP omni,pipeline,5,1,33504736,144398962,177903698,820352,neural_retest
+task3_recording1_benchmark2,3,19.8804375,F1-C32,network,1,1,414,2099497248,2099497662,1241304,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,network,1,2,312,265497381,265497693,980004,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,network,2,1,563,273390545,273391108,980004,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,network,2,3,369,2093757209,2093757578,1241304,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,network,3,2,302,2086655150,2086655452,1241304,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,network,3,3,823,271673693,271674516,980004,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,network,4,1,685,2116840926,2116841611,1241304,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,network,4,2,654,300866421,300867075,980004,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,network,5,1,326,282725186,282725512,980004,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,network,5,3,365,2152217031,2152217396,1241304,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,pipeline,1,1,1279330707,2120290324,3399621031,1277960,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,pipeline,1,2,1318781954,315164765,1633946719,1028332,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,pipeline,2,1,1308029405,309200300,1617229705,1028332,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,pipeline,2,3,1269519760,2198563219,3468082979,1277960,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,pipeline,3,2,1315806748,2199716654,3515523402,1277968,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,pipeline,3,3,1330841308,278246059,1609087367,1028336,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,pipeline,4,1,1386688594,2187412593,3574101187,1277968,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,pipeline,4,2,1335615067,293892078,1629507145,1028336,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,C8 pre-MABA,pipeline,5,1,1306519837,289477380,1595997217,1028336,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,F1-C32,pipeline,5,3,1343939521,2244829619,3588769140,1277968,retained_ifan
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,network,1,1,320,681942239,681942559,1161336,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,network,2,1,232,679710009,679710241,1161336,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,network,3,1,148,674877281,674877429,1161336,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,network,4,1,231,671977555,671977786,1161336,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,network,5,1,249,669692168,669692417,1208728,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,pipeline,1,1,178983604,687337967,866321571,1179636,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,pipeline,2,1,179474372,688838945,868313317,1179636,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,pipeline,3,1,181381080,688292421,869673501,1179636,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,pipeline,4,1,181396330,690292251,871688581,1179636,neural_retest
+task3_recording1_benchmark2,3,19.8804375,Neural-SRP omni,pipeline,5,1,183307275,690277873,873585148,1179636,neural_retest
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,network,1,1,581,275950327,275950908,1073236,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,network,1,3,427,2098273131,2098273558,1251988,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,network,2,2,268,2109693319,2109693587,1251988,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,network,2,3,522,275624918,275625440,1073236,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,network,3,1,405,2102505496,2102505901,1251988,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,network,3,2,581,280058688,280059269,1073236,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,network,4,1,312,277770627,277770939,1073236,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,network,4,3,545,2137190387,2137190932,1251988,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,network,5,2,409,2106765958,2106766367,1251988,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,network,5,3,906,288123497,288124403,1073236,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,pipeline,1,1,1312139847,274217129,1586356976,1028336,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,pipeline,1,3,1293972718,2092650266,3386622984,1277968,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,pipeline,2,2,1290226628,2114419985,3404646613,1277968,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,pipeline,2,3,1368187424,272142980,1640330404,1028336,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,pipeline,3,1,1351840518,2158680666,3510521184,1277968,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,pipeline,3,2,1380767059,274906617,1655673676,1028336,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,pipeline,4,1,1373791342,288824490,1662615832,1028336,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,pipeline,4,3,1362293503,2224201889,3586495392,1277968,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,F1-C32,pipeline,5,2,1743208098,2304461817,4047669915,1277968,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,C8 pre-MABA,pipeline,5,3,1556474791,365758991,1922233782,1028336,retained_ifan
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,network,1,1,236,658137024,658137260,1228976,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,network,2,1,343,637920064,637920407,1228976,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,network,3,1,256,637090465,637090721,1228976,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,network,4,1,319,646830081,646830400,1228976,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,network,5,1,183,631081732,631081915,1228976,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,pipeline,1,1,160730244,649953594,810683838,1179636,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,pipeline,2,1,149364542,635504059,784868601,1193548,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,pipeline,3,1,196911725,662760414,859672139,1193548,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,pipeline,4,1,192682779,686143986,878826765,1193548,neural_retest
+task3_recording2_benchmark2,3,19.4099375,Neural-SRP omni,pipeline,5,1,190360751,672848301,863209052,1193548,neural_retest
+task3_recording3_benchmark2,3,21.0594375,F1-C32,network,1,2,892,3730009119,3730010011,1321844,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,network,1,3,576,545370907,545371483,1073236,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,network,2,1,777,3699844113,3699844890,1321844,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,network,2,2,635,517062032,517062667,1073236,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,network,3,1,539,316191096,316191635,1073236,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,network,3,3,491,2415302881,2415303372,1321844,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,network,4,2,441,2425588515,2425588956,1321844,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,network,4,3,527,291778739,291779266,1073236,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,network,5,1,1107,2364654084,2364655191,1346368,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,network,5,2,425,298698949,298699374,1073236,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,pipeline,1,2,1339083851,2206991147,3546074998,1324616,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,pipeline,1,3,1394411409,296803444,1691214853,1041788,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,pipeline,2,1,1377097080,2241307073,3618404153,1355636,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,pipeline,2,2,1375873875,294726754,1670600629,1041788,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,pipeline,3,1,1372429717,292794710,1665224427,1063100,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,pipeline,3,3,1331093969,2236874574,3567968543,1355636,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,pipeline,4,2,1314945818,2265307420,3580253238,1355636,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,pipeline,4,3,1374535184,311564896,1686100080,1063100,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,F1-C32,pipeline,5,1,1312261696,2254078606,3566340302,1355636,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,C8 pre-MABA,pipeline,5,2,1374989464,290418050,1665407514,1063100,retained_ifan
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,network,1,1,161,741658884,741659045,1228976,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,network,2,1,182,740771460,740771642,1228976,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,network,3,1,274,739100177,739100451,1228976,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,network,4,1,158,733844550,733844708,1228976,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,network,5,1,156,737915538,737915694,1228976,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,pipeline,1,1,204017228,736777102,940794330,1246424,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,pipeline,2,1,200812994,740292589,941105583,1246424,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,pipeline,3,1,198043880,748194059,946237939,1246424,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,pipeline,4,1,233993479,774369843,1008363322,1246424,neural_retest
+task3_recording3_benchmark2,3,21.0594375,Neural-SRP omni,pipeline,5,1,234423768,775770943,1010194711,1246424,neural_retest
+task3_recording4_benchmark2,3,22.474375,F1-C32,network,1,1,406,2424432249,2424432655,1346368,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,network,1,2,862,323902898,323903760,1073236,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,network,2,1,803,336718341,336719144,1073236,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,network,2,3,331,2414437937,2414438268,1346368,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,network,3,2,326,2390712481,2390712807,1346368,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,network,3,3,410,304074019,304074429,1073236,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,network,4,1,374,2374964756,2374965130,1346368,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,network,4,2,573,312683352,312683925,1073236,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,network,5,1,729,319526205,319526934,1073236,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,network,5,3,317,2339353671,2339353988,1346368,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,pipeline,1,1,1492859151,2388239585,3881098736,1355636,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,pipeline,1,2,1436821774,307180899,1744002673,1069560,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,pipeline,2,1,1442603828,310032905,1752636733,1069560,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,pipeline,2,3,1433128864,2394639935,3827768799,1355636,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,pipeline,3,2,1526655151,2507066721,4033721872,1355636,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,pipeline,3,3,1427728082,346926109,1774654191,1069560,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,pipeline,4,1,1497576292,2483163905,3980740197,1355636,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,pipeline,4,2,1440878109,310128665,1751006774,1079032,retained_ifan
+task3_recording4_benchmark2,3,22.474375,C8 pre-MABA,pipeline,5,1,1422865325,314463770,1737329095,1085176,retained_ifan
+task3_recording4_benchmark2,3,22.474375,F1-C32,pipeline,5,3,1399356171,2384964600,3784320771,1355636,retained_ifan
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,network,1,1,226,805035086,805035312,1308404,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,network,2,1,283,797369883,797370166,1308404,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,network,3,1,247,812453937,812454184,1308404,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,network,4,1,261,800292390,800292651,1308404,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,network,5,1,204,844526538,844526742,1308404,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,pipeline,1,1,207384298,866251801,1073636099,1293948,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,pipeline,2,1,207638443,848894962,1056533405,1293948,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,pipeline,3,1,190605353,863652991,1054258344,1293948,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,pipeline,4,1,185952768,864237436,1050190204,1293948,neural_retest
+task3_recording4_benchmark2,3,22.474375,Neural-SRP omni,pipeline,5,1,193234408,826166318,1019400726,1293948,neural_retest
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,network,1,1,416,227102146,227102562,1073236,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,network,1,3,448,1785871535,1785871983,1346368,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,network,2,2,426,1818299944,1818300370,1346368,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,network,2,3,390,238481061,238481451,1073236,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,network,3,1,385,1777005609,1777005994,1346368,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,network,3,2,514,240324186,240324700,1073236,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,network,4,1,426,241949510,241949936,1073236,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,network,4,3,776,1743308160,1743308936,1346368,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,network,5,2,397,1743268068,1743268465,1346368,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,network,5,3,411,220340399,220340810,1073236,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,pipeline,1,1,1141336184,268455211,1409791395,1085176,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,pipeline,1,3,1111132738,1764973022,2876105760,1355636,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,pipeline,2,2,1132637498,1752562898,2885200396,1355636,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,pipeline,2,3,1055866060,223557365,1279423425,1085176,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,pipeline,3,1,1063564121,1755853962,2819418083,1355636,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,pipeline,3,2,1058068727,229040763,1287109490,1085176,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,pipeline,4,1,1061788900,223104526,1284893426,1085176,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,pipeline,4,3,1122480920,1773734036,2896214956,1355636,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,F1-C32,pipeline,5,2,1107074728,1763848205,2870922933,1355636,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,C8 pre-MABA,pipeline,5,3,1083513640,223006007,1306519647,1085176,retained_ifan
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,network,1,1,455,564535993,564536448,1308404,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,network,2,1,146,559633773,559633919,1308404,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,network,3,1,153,561729476,561729629,1308404,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,network,4,1,206,553502739,553502945,1308404,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,network,5,1,309,561991915,561992224,1308404,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,pipeline,1,1,131769245,569944054,701713299,1293948,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,pipeline,2,1,170588213,570135654,740723867,1293948,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,pipeline,3,1,124156379,553331682,677488061,1293948,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,pipeline,4,1,133472157,578180312,711652469,1293948,neural_retest
+task3_recording5_benchmark2,3,16.6749375,Neural-SRP omni,pipeline,5,1,163453634,578098565,741552199,1293948,neural_retest
+task5_recording1_benchmark2,5,19.7429375,F1-C32,network,1,2,446,2082621491,2082621937,1365660,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,network,1,3,412,286878942,286879354,1087488,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,network,2,1,342,2064063264,2064063606,1365660,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,network,2,2,853,267673327,267674180,1087488,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,network,3,1,354,269259960,269260314,1087488,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,network,3,3,382,2061468601,2061468983,1365660,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,network,4,2,342,2154710818,2154711160,1365660,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,network,4,3,402,262162959,262163361,1087488,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,network,5,1,837,2087333201,2087334038,1365660,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,network,5,2,338,270246778,270247116,1087488,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,pipeline,1,2,1257586221,2063622616,3321208837,1355636,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,pipeline,1,3,1281034733,287496724,1568531457,1085176,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,pipeline,2,1,1344830236,2168152995,3512983231,1373664,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,pipeline,2,2,1344429103,302719699,1647148802,1085176,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,pipeline,3,1,1382711527,278974156,1661685683,1085176,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,pipeline,3,3,1319928586,2077130123,3397058709,1373664,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,pipeline,4,2,1235188348,2076006332,3311194680,1373664,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,pipeline,4,3,1286939393,267738338,1554677731,1085176,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,F1-C32,pipeline,5,1,1267025960,2099575576,3366601536,1373664,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,C8 pre-MABA,pipeline,5,2,1340197549,297948301,1638145850,1085176,retained_ifan
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,network,1,1,261,663189899,663190160,1308404,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,network,2,1,371,689841372,689841743,1308404,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,network,3,1,232,694350619,694350851,1308404,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,network,4,1,207,679597656,679597863,1308404,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,network,5,1,183,690374984,690375167,1308404,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,pipeline,1,1,157137364,664140706,821278070,1293948,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,pipeline,2,1,167851095,668995300,836846395,1293948,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,pipeline,3,1,166974366,670845467,837819833,1293948,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,pipeline,4,1,154994943,667041845,822036788,1293948,neural_retest
+task5_recording1_benchmark2,5,19.7429375,Neural-SRP omni,pipeline,5,1,150545367,665729699,816275066,1293948,neural_retest
+task5_recording2_benchmark2,5,37.597,F1-C32,network,1,1,478,4423130928,4423131406,1382688,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,network,1,2,293,547675399,547675692,1082996,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,network,1,3,459,1368955159,1368955618,1812972,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,network,2,1,279,541932633,541932912,1082996,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,network,2,2,308,1411731769,1411732077,1812972,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,network,2,3,1064,4591407947,4591409011,1382688,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,network,3,1,608,1417706399,1417707007,1812972,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,network,3,2,526,4528634425,4528634951,1382688,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,network,3,3,504,545868107,545868611,1082996,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,network,4,1,387,5983794749,5983795136,1382688,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,network,4,2,566,897879150,897879716,1082996,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,network,4,3,433,1999287974,1999288407,1812972,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,network,5,1,595,917132590,917133185,1082996,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,network,5,2,1338,1692552325,1692553663,1812972,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,network,5,3,433,4564667565,4564667998,1382688,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,pipeline,1,1,2587312618,4252053422,6839366040,1406292,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,pipeline,1,2,2763009975,579088739,3342098714,1211620,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,pipeline,1,3,584846629,1381157663,1966004292,1837668,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,pipeline,2,1,2787100571,573738122,3360838693,1211620,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,pipeline,2,2,551331725,1366977132,1918308857,1837668,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,pipeline,2,3,2822581781,4255509051,7078090832,1406292,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,pipeline,3,1,480249179,1327227770,1807476949,1837668,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,pipeline,3,2,2501651853,4405882851,6907534704,1406292,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,pipeline,3,3,3897793626,697659508,4595453134,1211620,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,pipeline,4,1,3579747891,5459751429,9039499320,1406292,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,pipeline,4,2,4104997624,827298594,4932296218,1211620,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,pipeline,4,3,594005054,1462102460,2056107514,1837668,three_model
+task5_recording2_benchmark2,5,37.597,C8 pre-MABA,pipeline,5,1,3180557254,628355138,3808912392,1224504,three_model
+task5_recording2_benchmark2,5,37.597,Neural-SRP omni,pipeline,5,2,497345686,1463812266,1961157952,1837668,three_model
+task5_recording2_benchmark2,5,37.597,F1-C32,pipeline,5,3,2956964697,5451080782,8408045479,1406292,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,network,1,1,426,687153415,687153841,1297820,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,network,1,2,353,1654858166,1654858519,2204140,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,network,1,3,417,5443206047,5443206464,1537424,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,network,2,1,317,1609684452,1609684769,2204140,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,network,2,2,344,5272028536,5272028880,1537424,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,network,2,3,937,655812054,655812991,1297820,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,network,3,1,491,5376177921,5376178412,1537424,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,network,3,2,420,724659996,724660416,1297820,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,network,3,3,1611,1705085795,1705087406,2204140,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,network,4,1,626,714627508,714628134,1297820,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,network,4,2,523,1699590478,1699591001,2204140,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,network,4,3,356,5347178600,5347178956,1537424,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,network,5,1,339,1610490249,1610490588,2204140,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,network,5,2,350,5278018590,5278018940,1537424,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,network,5,3,263,686852690,686852953,1297820,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,pipeline,1,1,3486872070,658766447,4145638517,1301300,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,pipeline,1,2,591326633,1667513642,2258840275,2170512,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,pipeline,1,3,3344663124,5403035935,8747699059,1531816,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,pipeline,2,1,707987529,1731834876,2439822405,2170512,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,pipeline,2,2,3366708744,5530830545,8897539289,1531816,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,pipeline,2,3,3321379577,655165317,3976544894,1301300,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,pipeline,3,1,3324854284,5444314042,8769168326,1531820,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,pipeline,3,2,3459860484,740347871,4200208355,1301300,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,pipeline,3,3,604200208,1711222234,2315422442,2170512,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,pipeline,4,1,3423539239,757531794,4181071033,1309872,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,pipeline,4,2,602003057,1664006198,2266009255,2170512,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,pipeline,4,3,3324022378,5321270064,8645292442,1531820,three_model
+task5_recording3_benchmark2,5,46.5340625,Neural-SRP omni,pipeline,5,1,698394391,1748273228,2446667619,2170512,three_model
+task5_recording3_benchmark2,5,46.5340625,F1-C32,pipeline,5,2,3564760706,5514227135,9078987841,1531820,three_model
+task5_recording3_benchmark2,5,46.5340625,C8 pre-MABA,pipeline,5,3,3314089001,657339434,3971428435,1309872,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,network,1,1,420,1620397537,1620397957,2217636,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,network,1,2,391,5286085908,5286086299,1658452,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,network,1,3,775,722858491,722859266,1379644,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,network,2,1,338,5503833472,5503833810,1658452,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,network,2,2,636,721344720,721345356,1379644,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,network,2,3,386,1677926835,1677927221,2217636,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,network,3,1,1128,718761539,718762667,1379644,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,network,3,2,988,1655271239,1655272227,2217636,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,network,3,3,410,5337233205,5337233615,1658452,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,network,4,1,373,1631088237,1631088610,2217636,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,network,4,2,391,5378247622,5378248013,1658452,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,network,4,3,476,718535788,718536264,1379644,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,network,5,1,398,5501046691,5501047089,1658452,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,network,5,2,337,664256722,664257059,1379644,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,network,5,3,558,1683952856,1683953414,2217636,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,pipeline,1,1,665259790,1641580720,2306840510,2171828,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,pipeline,1,2,3368881497,5436279823,8805161320,1565208,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,pipeline,1,3,3588757518,703224508,4291982026,1373452,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,pipeline,2,1,3513925252,5242743147,8756668399,1565212,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,pipeline,2,2,3350007739,665925674,4015933413,1400908,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,pipeline,2,3,619718402,1682057395,2301775797,2171828,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,pipeline,3,1,3511680946,695661593,4207342539,1400908,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,pipeline,3,2,674661977,1751485893,2426147870,2171828,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,pipeline,3,3,3532536457,5320772587,8853309044,1565212,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,pipeline,4,1,645500409,1686303918,2331804327,2171828,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,pipeline,4,2,3357778346,5458132819,8815911165,1565212,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,pipeline,4,3,3546975791,696536128,4243511919,1400908,three_model
+task5_recording4_benchmark2,5,47.074,F1-C32,pipeline,5,1,3572259418,5277556843,8849816261,1565212,three_model
+task5_recording4_benchmark2,5,47.074,C8 pre-MABA,pipeline,5,2,3386981863,665585250,4052567113,1400908,three_model
+task5_recording4_benchmark2,5,47.074,Neural-SRP omni,pipeline,5,3,632190844,1749491975,2381682819,2171828,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,network,1,1,388,7091757199,7091757587,1702372,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,network,1,2,453,827166170,827166623,1502516,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,network,1,3,441,2110844979,2110845420,2568028,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,network,2,1,315,833017205,833017520,1502516,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,network,2,2,445,2101429049,2101429494,2568028,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,network,2,3,1429,7115393949,7115395378,1702372,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,network,3,1,918,2177073478,2177074396,2568028,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,network,3,2,266,7229509667,7229509933,1702372,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,network,3,3,426,840347772,840348198,1502516,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,network,4,1,520,7146065259,7146065779,1702372,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,network,4,2,574,981406357,981406931,1502516,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,network,4,3,914,2137142758,2137143672,2568028,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,network,5,1,391,898879337,898879728,1502516,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,network,5,2,1215,2202880357,2202881572,2568028,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,network,5,3,659,7258911247,7258911906,1702372,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,pipeline,1,1,4247247978,7102525383,11349773361,1694308,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,pipeline,1,2,4062462895,835295927,4897758822,1497784,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,pipeline,1,3,804336085,2069860126,2874196211,2554632,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,pipeline,2,1,4164751320,860378818,5025130138,1497796,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,pipeline,2,2,909997899,2118871149,3028869048,2554632,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,pipeline,2,3,4330308007,7005688151,11335996158,1694308,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,pipeline,3,1,809719401,2073167822,2882887223,2554632,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,pipeline,3,2,4130897795,7046868942,11177766737,1694308,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,pipeline,3,3,4085491595,827225817,4912717412,1497796,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,pipeline,4,1,4287339220,6812626799,11099966019,1694308,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,pipeline,4,2,4081463987,882885308,4964349295,1497796,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,pipeline,4,3,843730854,2156082640,2999813494,2554632,three_model
+task5_recording5_benchmark2,5,57.0359375,C8 pre-MABA,pipeline,5,1,4107877427,864550682,4972428109,1497796,three_model
+task5_recording5_benchmark2,5,57.0359375,Neural-SRP omni,pipeline,5,2,786774910,2167825442,2954600352,2554632,three_model
+task5_recording5_benchmark2,5,57.0359375,F1-C32,pipeline,5,3,4159689219,6874933681,11034622900,1694332,three_model

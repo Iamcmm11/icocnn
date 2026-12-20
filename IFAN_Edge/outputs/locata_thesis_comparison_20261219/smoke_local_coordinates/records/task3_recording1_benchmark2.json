@@ -1,0 +1,93 @@
+{
+  "recording": "task3_recording1_benchmark2",
+  "task": 3,
+  "start_16k_sample": 46490,
+  "duration_s": 19.8804375,
+  "wav_sha256": "95c47773609dbe9d6c7d1ebbcafb893918ba30e5fb862e00ed1c07df3eabb41b",
+  "target_sha256": "8db2cbdc4d39b9e0846f6cfd4639e4abefd96fa573c72ce53bce9556f36d938a",
+  "reference_vad": {
+    "path": "/mnt/disk2/cmm/IFAN_Edge_outputs/icocnn_datasets/LOCATA/LOCATA/eval/task3/recording1/benchmark2/VAD_benchmark2_talker2.txt",
+    "sha256": "524387848ceeafc2359e5fc98c84666dba176dd329dabf53cc224c6d84fedd5b",
+    "source_name": "talker2",
+    "annotation_fs_hz": 48000,
+    "reference_active_samples": 247980,
+    "reference_total_samples": 318087,
+    "alignment": "official IPDnet previous-sample rule on LOCATA array VAD timestamps"
+  },
+  "timings": [
+    {
+      "model": "F1-C32",
+      "mode": "network",
+      "repeat": 1,
+      "order": 1,
+      "frontend_ns": 681,
+      "network_ns": 2176117339,
+      "total_ns": 2176118020,
+      "peak_rss_kib": 1175472,
+      "timing_phase": "three_model"
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "network",
+      "repeat": 1,
+      "order": 2,
+      "frontend_ns": 350,
+      "network_ns": 277315514,
+      "total_ns": 277315864,
+      "peak_rss_kib": 988112,
+      "timing_phase": "three_model"
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "network",
+      "repeat": 1,
+      "order": 3,
+      "frontend_ns": 476,
+      "network_ns": 684786325,
+      "total_ns": 684786801,
+      "peak_rss_kib": 1281944,
+      "timing_phase": "three_model"
+    },
+    {
+      "model": "F1-C32",
+      "mode": "pipeline",
+      "repeat": 1,
+      "order": 1,
+      "frontend_ns": 1299532272,
+      "network_ns": 2152040303,
+      "total_ns": 3451572575,
+      "peak_rss_kib": 1076496,
+      "timing_phase": "three_model"
+    },
+    {
+      "model": "C8 pre-MABA",
+      "mode": "pipeline",
+      "repeat": 1,
+      "order": 2,
+      "frontend_ns": 1316046617,
+      "network_ns": 269303074,
+      "total_ns": 1585349691,
+      "peak_rss_kib": 1047088,
+      "timing_phase": "three_model"
+    },
+    {
+      "model": "Neural-SRP omni",
+      "mode": "pipeline",
+      "repeat": 1,
+      "order": 3,
+      "frontend_ns": 184690681,
+      "network_ns": 674451648,
+      "total_ns": 859142329,
+      "peak_rss_kib": 1301604,
+      "timing_phase": "three_model"
+    }
+  ],
+  "reference_frames": 103,
+  "neural_native_frames": 20,
+  "shared_active_queries": 16,
+  "output_frames": {
+    "F1-C32": 103,
+    "C8 pre-MABA": 103,
+    "Neural-SRP omni": 20
+  }
+}

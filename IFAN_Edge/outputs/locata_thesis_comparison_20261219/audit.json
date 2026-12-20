@@ -1,0 +1,36 @@
+{
+  "status": "verified",
+  "recordings_per_model": 23,
+  "model_recordings": 69,
+  "timed_trials": 690,
+  "archived_rmsae_max_abs_delta_deg": 7.127923086436283e-06,
+  "timings_by_collection_phase": {
+    "retained_ifan": 380,
+    "neural_retest": 190,
+    "three_model": 120
+  },
+  "benchmark2_geometry_max_abs_delta_m": 0.0,
+  "recording_bootstrap_95_percent_ci_c8_minus_c32_deg": {
+    "active": [
+      -0.038211754128147084,
+      0.9803281075225526
+    ],
+    "all": [
+      0.10571036571786507,
+      1.115722896439298
+    ]
+  },
+  "table_outputs_sha256": {
+    "table_a_task3.csv": "55463096d2b654f5803c5c70c2db5c9f4863d09c605192f170946fffeec99348",
+    "table_b_accuracy_by_task.csv": "ddf4277c6e4d42a193fdb152f4ffdb88fceb08677c87dfe71ce181917a185663",
+    "accuracy_per_recording.csv": "3b901951e72f773aaf5515bb25e5f03fbce472b71ce40cd64f31221139bc17d3",
+    "native_directions_and_timestamps.csv": "1ef438186e3ce619afd7bdbe4217b7420d783040386a83a693c8a9072138d6d2",
+    "task1_vad_protocol_context.csv": "953f396bb5212f83c8a7895307879aaded7848933bbf3ddb6d51fe9ef39751fc",
+    "table_c_model_cost.csv": "496732662feec1c013541f61bdb5f65d933d69d31f018470265a9b7b458ea703",
+    "table_d_cpu_summary.csv": "0ea4c33b52d13320f780971e8b88d9dd12e66d128ad539de5096808a74fd6168",
+    "cpu_trials.csv": "bb9b6dfde05952bd4374323615c555ad54b886623bc1bfd32f919b7d7243bb45",
+    "cpu_per_recording.csv": "9741c90dba21378406821f2c47111d5abb53287be63c1da0dbf601b1782bf8f9",
+    "table_e_literature.csv": "d00385ef2775cab7a2296cc2bfd6b981e8114389e1ee88168194983b25e71607",
+    "paper_tables_zh.md": "ae45f8473daa8bc0b9a652248cb3a5b142e720edc45e2727b264e029a75df4ce"
+  }
+}
