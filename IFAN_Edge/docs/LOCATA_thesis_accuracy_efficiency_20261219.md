@@ -1,5 +1,7 @@
 # LOCATA 论文对比中的定位精度与部署成本
 
+V20 的输入门控诊断、固定 C8 的 MABA 对照和因果跟踪补实验见 [服务器执行说明](V20_LOCATA_COMPARISON_SERVER_GUIDE.md)。
+
 统一重评与 CPU 实验已完成。可直接引用的正文、表 A 至 E 及表注见[论文结果稿](../outputs/locata_thesis_comparison_20261219/paper_tables_zh.md)。对应数据覆盖 23 段录音、三模型共同的 261 个活动时间点和 690 次正式计时。下文保留实验设计和历史结果的核对信息。 [核验记录](../outputs/locata_thesis_comparison_20261219/audit.json)
 
 主张采用两个已有模型的实测取舍。F1-C32 是容量参照，原 C8 pre-MABA best 是部署候选。C8 将可训练参数从 500,096 降到 32,353，减少 93.53%。同输入形状下，后端卷积和线性的乘加数减少 93.69%。LOCATA 23 段录音的活动帧平均球面 RMSAE 增加 0.46°，含静音平均增加 0.60°。两份检查点代表完整模型配置的取舍，宽度、前端细节、读出、MABA 和训练选模都有差异。既有 IcoCNN 三任务精度表直接引用。 [已有主表](../outputs/stage3/analysis/locata_four_model_compare.md)
