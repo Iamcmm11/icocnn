@@ -108,7 +108,7 @@ def dataclass_from_mapping(cls, payload: dict[str, Any]):
     return cls(**filtered)
 
 
-def load_model(checkpoint_path: Path, root: Path):
+def load_model(checkpoint_path: Path, root: Path, *, preserve_legacy_frontend: bool = False):
     IFANModel, IFANModelConfig, _ = load_ifan_classes(root)
     checkpoint = torch.load(checkpoint_path, map_location="cpu")
     config_payload = checkpoint.get("model_config") or checkpoint.get("training_config")
@@ -121,12 +121,10 @@ def load_model(checkpoint_path: Path, root: Path):
     if config.temporal_conv_variant != "standard_1d":
         raise RuntimeError(f"HLS export expects standard_1d temporal conv, got {config.temporal_conv_variant!r}")
 
-    model = IFANModel(config)
     state = checkpoint.get("model_state_dict")
     if state is None:
         raise RuntimeError("Checkpoint does not contain model_state_dict.")
     state = dict(state)
-    model_state_keys = set(model.state_dict().keys())
     load_notes: list[str] = []
     if config.map_refiner == "maba" and config.map_refiner_position == "pre_readout":
         legacy_prefix = "map_refiner."
@@ -145,6 +143,18 @@ def load_model(checkpoint_path: Path, root: Path):
         "aux_branch.residual.norm.weight",
         "aux_branch.residual.norm.bias",
     ]
+    if preserve_legacy_frontend:
+        present = [key for key in legacy_branch_norm_keys if key in state]
+        if present and len(present) != len(legacy_branch_norm_keys):
+            raise RuntimeError("Incomplete legacy frontend normalization weights.")
+        legacy = bool(present)
+        for section in ("model_config", "training_config"):
+            metadata = checkpoint.get(section, {})
+            if "legacy_frontend_residual" in metadata and bool(metadata["legacy_frontend_residual"]) != legacy:
+                raise RuntimeError(f"{section}.legacy_frontend_residual conflicts with checkpoint weights.")
+        config.legacy_frontend_residual = legacy
+    model = IFANModel(config)
+    model_state_keys = set(model.state_dict().keys())
     stale_branch_norm_keys = [key for key in legacy_branch_norm_keys if key in state and key not in model_state_keys]
     if stale_branch_norm_keys:
         for key in stale_branch_norm_keys:

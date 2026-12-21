@@ -92,7 +92,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("experiment", choices=("cached_chain", "temporal_o2_rtl",
                                                 "maba_fixed", "maba_fp32", "maba_controls",
-                                                "conv_indexed", "conv_geometry",
+                                                "conv_indexed", "conv_indexed_cached", "conv_geometry",
                                                 "conv_cached_p1", "conv_cached_p2"))
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--parallel-recordings", action="store_true",
@@ -154,9 +154,11 @@ def main():
                   "-DIFAN_R1_OC_PAR_FACTOR=%d" % parallelism]
         if args.experiment.startswith("conv_cached_"):
             flags.append("-DIFAN_R1_CACHE_CONV_WEIGHT=1")
-        indexed = args.experiment == "conv_indexed"
+        indexed = args.experiment in ("conv_indexed", "conv_indexed_cached")
         if indexed:
             flags.append("-DIFAN_R1_GENERIC_INDEX=1")
+        if args.experiment == "conv_indexed_cached":
+            flags.append("-DIFAN_R1_CACHE_KERNEL_INDEX=1")
         (output / "outputs").mkdir()
         env.update({"ICO_HLS_MODULE": "r1_convico_indexed" if indexed else "r1_convico",
                     "ICO_HLS_MODE": "csim_synth",

@@ -1,0 +1,8 @@
+{
+  "stage": "complete",
+  "cases": {
+    "conv_indexed": 0,
+    "conv_indexed_cached": 0,
+    "conv_geometry": 0
+  }
+}

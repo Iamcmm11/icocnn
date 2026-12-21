@@ -1,0 +1,2056 @@
+{
+  "checkpoint": {
+    "path": "/home/cmm/icocnn/IFAN_Edge/model_registry/01_history/history_pre_dual_best.pt",
+    "sha256": "62e55c426f7139eeef96f0ae84f635d9a37cc3f05f528bb967bf73b81816a843",
+    "epoch": 52,
+    "compatibility": {
+      "strict": true,
+      "legacy_frontend_residual": true,
+      "renamed_map_refiner": true,
+      "resolved_model_config": {
+        "r": 2,
+        "phat_in_channels": 1,
+        "aux_in_channels": 1,
+        "branch_channels": 8,
+        "smooth_vertices": true,
+        "pre_fusion_pooling": true,
+        "final_head_pooling": false,
+        "temporal_conv_variant": "standard_1d",
+        "map_refiner": "maba",
+        "map_refiner_position": "pre_readout",
+        "map_maba": {
+          "charts": 5,
+          "height": 2,
+          "width": 4,
+          "d_model": 16,
+          "state_dim": 8,
+          "conv_kernel": 3,
+          "dropout": 0.1,
+          "use_residual": true,
+          "use_gate": true,
+          "use_state": true
+        },
+        "weak_map_refiner": "none",
+        "weak_map_maba": {
+          "charts": 5,
+          "height": 2,
+          "width": 4,
+          "d_model": 8,
+          "state_dim": 4,
+          "conv_kernel": 3,
+          "dropout": 0.0,
+          "use_residual": true,
+          "use_gate": true,
+          "use_state": false
+        },
+        "legacy_frontend_residual": true,
+        "auxiliary_fusion": "sum"
+      }
+    }
+  },
+  "input_manifest": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/input_manifest.json",
+  "input_manifest_sha256": "8d2924356c622907edcea641514dda677625f47af14d9c0e9ee194fbee5bda03",
+  "source_commit": "54ca04219a2a7ab3e8a4d4078e2f07cce049b2b9",
+  "runner_sha256": "8081c55df536101f6d2e648f2963622b64a75da04e0ae796087279a6286dc623",
+  "source_sha256": {
+    "r1_block/build_integrated.tcl": "d3068e94fb75a8c3c682260853c4d1e20b954e20e3742fc8977e73cd8924d235",
+    "r1_block/collect_thesis_supplement.py": "205db8485823fc574500236734eb96aa8538d015d5487a67df1ef4f30c090a3e",
+    "r1_block/ifan_r1_block.cpp": "5b5953cc938dba217d63217d231a8133c0caf6c5006bece570a549b350787ead",
+    "r1_block/ifan_r1_block.hpp": "2ba5dd9913ec3b71a1cbbc3629cbe51bbae0b7969e28e7d9c94bdb27e3f7ae44",
+    "r1_block/ifan_r1_convico_indexed_top.cpp": "2468305c06fd11969ce1a5b0299d935f9e60832a18fb7be4de2d8d1119ceb03e",
+    "r1_block/ifan_r1_convico_top.cpp": "bdbe51f0f6346351235cddf3ee0b4d42d61ffbef66b10f405190577eb461a059",
+    "r1_block/ifan_r1_convico_top.hpp": "3506b53e7e870347d552abb7eabc917ad2d857c4bfebf9a6f13a1a7b8b726bfb",
+    "r1_block/ifan_r1_shared_engine_top.cpp": "12d07dc41f1b28cbd56acdde1d2c7dd456756a367cc7a9d46666c2d6a8409712",
+    "r1_block/ifan_r1_shared_engine_top.hpp": "50de4759f62f68513695992a3cc80f8d3a2245e3838cd96053a7ebe8e28cf1b5",
+    "r1_block/ifan_r1_temporal_norm_top.cpp": "be644681eb472e62acaaebbd3f17c4bd228d70a037585cf84de61789980b319a",
+    "r1_block/ifan_r1_temporal_norm_top.hpp": "95be63f6395002fa2b6a5d8d4bbaa874408f2b5f8cabc83f74536806a9280c28",
+    "r1_block/ifan_shared_r1_maba_top.cpp": "a65fa20801fc05d4ff5dce9f4cb4f8e058d53c87c6066d6700dbc3163121f0c3",
+    "r1_block/ifan_shared_r1_maba_top.hpp": "b009c0d095db339eca6da73807e788d391bf251c0eaf23796766374eb96ebf52",
+    "r1_block/plot_thesis_supplement.py": "ee18a06f49d8b0f8a7720c32565c41e4cf66edfcc3318c2565ddc61455f7018c",
+    "r1_block/report_pl_power.tcl": "1fab5fd8a187034433e95fd8c9780dd38e94d248e376949d52c9e0ed142bc1cc",
+    "r1_block/run_thesis_supplement.py": "2505524a1ddb7a102a37300d016fc0b2acc75a84617a68cd74a436051bbff632",
+    "r1_block/run_v19_paired_csim.py": "8081c55df536101f6d2e648f2963622b64a75da04e0ae796087279a6286dc623",
+    "r1_block/test_ifan_r1_block.cpp": "d6d75da3b4a10b2b18c5ee941e239ab6f3a81a8ab0068264c3dce404690f9fcc",
+    "r1_block/test_ifan_r1_convico.cpp": "e897cc92b44817a671d8e1f33d76b9b8bcbc0d79b4cfd8a7b770b613368499d6",
+    "r1_block/test_ifan_r1_convico_t1.cpp": "0e46bc171590ec3ab541fe3ab29664cd3bc0aa3477817d8dc44306f91604007d",
+    "r1_block/test_ifan_r1_shared_engine.cpp": "697d5d97127bab4775ec3116fc44a7a488c5441bd70668cccd9de8b4817677b1",
+    "r1_block/test_ifan_r1_temporal_norm.cpp": "3a735a7a190c57779391fba515e93b71f203eb4898a0c30dc9798de57de488c5",
+    "r1_block/test_ifan_r1_temporal_norm_t1.cpp": "998aea30bd6a9caa99fec88438979fbb7d60aeaccf4688c3fd8f201614bfe2c1",
+    "r1_block/test_ifan_shared_r1_maba.cpp": "9fc162124edf3f96c0deea74e6b98ce5c80ed1a557dddaa44bb86ebe22cb2127",
+    "full_stage1_legacy/audit_b0_static_aux_fold.py": "dbbc86d7c0485cea68fcfa2a8ddc1d711eeaa7ad56ba282f7d96ec4d84ef4612",
+    "full_stage1_legacy/export_b0_227_golden.py": "ec95b3f7e36985de2956dacd319f7e59640867a0dace1ca17f8db3df72560d14",
+    "full_stage1_legacy/export_b0_full_chain.py": "d93d09a426495056a6e3cd370ed862563c641782f7df27847cce7b5c356694b6",
+    "full_stage1_legacy/ifan_b0_window.cpp": "18863287aad0d4cb968d6507c7d3e1b687d90568cd769cc757d3e2cec0bf8527",
+    "full_stage1_legacy/ifan_b0_window.hpp": "69c06018f0d731b5fe71abadec2bac2832e898f5942398c99e6b84799659b140",
+    "full_stage1_legacy/ifan_stage1.cpp": "5594bdec373e9a3f6bd0debb4e3433da2a464c70a12895a1a636cb2f1bd5c3a1",
+    "full_stage1_legacy/ifan_stage1.hpp": "6a2b35d43d3e94e31af0686bda5b9a7c240bb07009a45b7ae38c66ba11f0c24d",
+    "full_stage1_legacy/ifan_stage1_engines.cpp": "747a8e05b751efc18fef5c2429ad2e5a4694d6842fa42b6b1ee6723c0d2c6a8a",
+    "full_stage1_legacy/ifan_stage1_engines.hpp": "474a2f05c057e079f0e8ac03d03fe414b3f20fa66c5a08a128a3de36d292fed5",
+    "full_stage1_legacy/run_b0_window.tcl": "3dbe2d5c8322be8a146f5003a8a0d7ef619ba47a94e41a8ae729af5725ebaa97",
+    "full_stage1_legacy/test_ifan_b0_window.cpp": "6c2d0e93706a4791f85b00ac38204d3221c89f4993f9ce0f8fc72fee535d7e5d",
+    "full_stage1_legacy/test_ifan_stage1.cpp": "10f2a7e844a73cbf95ae83faf7bb4345bf35ab4f5773cd9eb6dd3f22e27d9362",
+    "feature_maba/accelerator/analyze.py": "e15ab8fe3a451aeeeaa74fd8d641ffcf267263f69392974821c9d2a164c256d7",
+    "feature_maba/accelerator/analyze_pl_energy.py": "db6d9e5a981fc2921f8c26a56d89d6cfa3681f422216e151a4d462ddbcae8484",
+    "feature_maba/accelerator/audit_state_bound.py": "066eed1eab21792150f0f666a5a39e8cfd9c60f46fa12881202ac8968887762c",
+    "feature_maba/accelerator/benchmark_gpu_b0.py": "04eb6601aa2f882718734e0886372be3fbefdc1020eacdfd113eacb10b03f8e4",
+    "feature_maba/accelerator/benchmark_gpu_energy.py": "98d9e6d109c1cd9795b1e2ddf6e8541859810a5bd12ee53f593494b4013b384c",
+    "feature_maba/accelerator/benchmark_gpu_nodes.py": "6532f1f062762c54792de65c980cec564af1fc5cbcbcb57f358dbe7ccb574087",
+    "feature_maba/accelerator/compare.py": "36bd11752bb06be63ebf43f94db441868237fad1a61e20d315ccd79737afd296",
+    "feature_maba/accelerator/evaluate_shared_r1_maba_doa.py": "c656d164bc807a3726a38cf7bb0d71b734153f364d511e1a40e7d24d02425cab",
+    "feature_maba/accelerator/evaluate_window_doa.py": "4de67f3b5bee3b334695cd46f7d8b0aeba191f6ab182f904b3a7250ce5598202",
+    "feature_maba/accelerator/export_b0_window.py": "c072000aa8ab6f7c63429bac54fdf8f3f2a302a7ac2a2c1948f2bc34a111114d",
+    "feature_maba/accelerator/export_data.py": "5c1cc68e94f81bd5a0ed59ba594e7eb1c1c8f62b8336e1e2a0efe334558f5629",
+    "feature_maba/accelerator/export_shared_r1_maba_fixture.py": "2e3ebbfa82e015d8980b27db85f90daadd93f752951ec6d0ceb168950c8480ea",
+    "feature_maba/accelerator/gpu_energy.py": "62999fb0aaca2a4c850606e7dc5b0a27670dd5a29a47e9fa8c11a42c5f6b6abb",
+    "feature_maba/accelerator/job_control.py": "07a99653998c7e5fed47463f823e12f428086a3b872d6f3e12aad5ee7e1ca32f",
+    "feature_maba/accelerator/legacy_adapter.hpp": "3ac5f4671e5860543ae1ed7d76f14bb068bfa4194582799b6d85ebf45181ff34",
+    "feature_maba/accelerator/maba_fixed_types.hpp": "9e9b5f17bca1e63cede7f3ad141ffa1c4dee9b69ec3f9ee2b803b7c5fd56dc8b",
+    "feature_maba/accelerator/maba_fixed_window.cpp": "c7beefddf725dc0659de54c215c4a1037c89710c93de38375c4c38dffa262121",
+    "feature_maba/accelerator/maba_ps_pl_top.cpp": "b8144c144b3f963e8f24ee70accfe88ce9c082b6b263fe7bef27a9118e6c3b1e",
+    "feature_maba/accelerator/maba_top.cpp": "c392a1bf57e84289af07c8d14b9d78b5692cb0f6c190a91ef7e17af68cdf7a99",
+    "feature_maba/accelerator/maba_top.hpp": "07e67c664ce9126762f198369b2e4272db50b826c87b756eadc440467cb7e0de",
+    "feature_maba/accelerator/maba_window.cpp": "4975132b6e130e591d574983514e9b5cb51604e2774b4a62ddf02c82fabcca53",
+    "feature_maba/accelerator/maba_window.hpp": "d379b1f1cda6ddbb5809251ad0342354f114c4980e8f1540526a9be43a4a0db4",
+    "feature_maba/accelerator/make_hls_subset.py": "d43ac64f32e2aa8bb3257044535c3bac42288a92006eb5548f277fb1be709ad6",
+    "feature_maba/accelerator/monitor.py": "952c32c0cbea74db5d4384db34c4cb2ecf8a3944b69f78e75c7e8ce05337018c",
+    "feature_maba/accelerator/resume_rtl.py": "f9cb55bcb5971e2b2cdf4354919cd6253b9e579af7c75d0a25e8c8bf461815a6",
+    "feature_maba/accelerator/resume_rtl.tcl": "4e96c632973e69b082b42b8367300e9231963db9e1365db7bbafa411c7dde966",
+    "feature_maba/accelerator/run.py": "1ae957dc0560b981b004981be364e4c7f612946933c5ea63cdcc280db2437ebf",
+    "feature_maba/accelerator/run_hls.tcl": "b85a725a5f51fdc628f004351b8ad63f81f2d4825c4e270198fdc205cac7f891",
+    "feature_maba/accelerator/run_window.tcl": "6ee5b81e2cb5604d33184babf0ef9ae5d67a4cb2916015beebe18435ee58c929",
+    "feature_maba/accelerator/status.py": "8efe0ecddb5e4a3686a5198a3e3fa78965fcea4582a2c50d466ff65e5e0f813f",
+    "feature_maba/accelerator/test_chain.cpp": "84b911834ac0ee37e470d37919c123996f914713edc4a566dac860a8ef269877",
+    "feature_maba/accelerator/test_energy_accounting.py": "e108f6159978670fcc43a7e5bafbe27bf5cf123ab9f07d34e9c69beb61134222",
+    "feature_maba/accelerator/test_maba.cpp": "e335f7e390541082d009593c230b88f27ad599963fbdadc4f5c59e604098c0e2",
+    "feature_maba/accelerator/test_maba_residency.cpp": "0f3bec1dba749bf29838577f96f3070980d777daa8d7b1e776f5ed415f217fe8",
+    "feature_maba/accelerator/test_window.cpp": "b92fbf95903070769b6d9f169b23c579dc5394c692c20c4297f9e3be1bcf8af2",
+    "feature_maba/accelerator/validate_chain.py": "f8e3ee36d527e13b1b4d0c47a3c83b905d1d73f0c75fee6664b2974c1f99e16a",
+    "feature_maba/accelerator/write_report.py": "5577771d8640d36f59a1471d267cbf76256ad468a1d8d1fbefa5c801e70a2d85",
+    "run_hls.tcl": "900b476870afb33738bae87220baa89c6671d269567a28bff6be874c64900ee8"
+  },
+  "fixture_sha256": {
+    "r1_blocks_task1/final/conv_bias.bin": "4fd3bcd70c570d55cb22d0a68f69844bb3666589bb2d20188531c2569a346a7b",
+    "r1_blocks_task1/final/conv_weight.bin": "4546b59c61809666eaa456582384c53974dc487a37615624ee897529db398d0d",
+    "r1_blocks_task1/final/norm_beta.bin": "f18040e0e3ab6c441af9121137828e887b99848c7d4e2af8beb4340a49c3886a",
+    "r1_blocks_task1/final/norm_gamma.bin": "daf701f30333f37636018d6f390be6e01bcbf0b8cd8cc9605a85cb97b93f9bca",
+    "r1_blocks_task1/final/temporal_bias.bin": "5594b3458ea8f7ac9005291b67439b12bcf96c21c92fa374d5b13a86d90aa479",
+    "r1_blocks_task1/final/temporal_weight.bin": "ee71f9ab6319fd750bd649b8eddb89543b12587a3fcc4df22bc33b8b9be8e35b",
+    "r1_blocks_task1/fusion0/conv_bias.bin": "80b377b39a0b3f807e9eae03a9abe58804110920b35c998138deeb4f20f9a114",
+    "r1_blocks_task1/fusion0/conv_weight.bin": "f17e27ee7d732e4c47df68d12e56b91bc37af6e28f10694e063f2dab7bc6b949",
+    "r1_blocks_task1/fusion0/norm_beta.bin": "b40b5df765fedca40d9d0704872a1946840c2d69b29c5c64642e3888769b7634",
+    "r1_blocks_task1/fusion0/norm_gamma.bin": "c16879a8077d125752b4d3ada52d138f405dd5f071c550867fb05b6cee348ccf",
+    "r1_blocks_task1/fusion0/reorder_r1.bin": "f8d9d78bb79bd5db9b05e029cc18f49eb1a0d93200eadac26cbf9dbed1283694",
+    "r1_blocks_task1/fusion0/temporal_bias.bin": "f9bcafeac9deb984162c20f61380509743f690b12555a5c5a58b9810e60d0ee0",
+    "r1_blocks_task1/fusion0/temporal_weight.bin": "7c71bc12ab81d105f669b6280ab7a86381d08c59b5462fcad3b8c68aadfcbcf0",
+    "r1_blocks_task1/fusion1/conv_bias.bin": "1c0d5aa78c8b9cf72f991c32311e9ac8376157b0ea01bebc1db97e8e2e5f0655",
+    "r1_blocks_task1/fusion1/conv_weight.bin": "04cd26f1b33d619843499c1418bc2dd1d59f2ac68c2cc8eea97b028c7410c5b0",
+    "r1_blocks_task1/fusion1/norm_beta.bin": "106f3e9e426f6766165695de65e22a4ffecce07edb5e75570930f699ed8c2e1a",
+    "r1_blocks_task1/fusion1/norm_gamma.bin": "8f4000f9f58651b47a21fd448d80beb51a3a63e7308e90022ff6e9af06223bc4",
+    "r1_blocks_task1/fusion1/temporal_bias.bin": "25201b64838c68f5cf77838032e6f4c1fc5e1b9eb07e9a1049ed7bf3b89a491d",
+    "r1_blocks_task1/fusion1/temporal_weight.bin": "69b65c0b9947b0b6342e7db7348356b92b2e4f81966cc80560f3aa4dbab29bab",
+    "r1_blocks_task1/fusion2/conv_bias.bin": "007ec02b3c7fa1cfff791803935d3e3e2cd7f2e24fd50f1dbc77e9c06ea95298",
+    "r1_blocks_task1/fusion2/conv_weight.bin": "0c3978a7a93b0916524611ab3de84f6ca41a67eaf1d2a1f1acab0017e3239a12",
+    "r1_blocks_task1/fusion2/norm_beta.bin": "89d42dcb9470e99ef78dfd8be12156d808af23b090153cbbca2c92eb022ed6eb",
+    "r1_blocks_task1/fusion2/norm_gamma.bin": "e600b5db4eab6b70deeb7329edc7be87742aaa775784deb1c7d7c3160b1eb51e",
+    "r1_blocks_task1/fusion2/temporal_bias.bin": "9a2755d7b972aa74d403a416aaa24c386b329524c49abc8b129c99ebd24819eb",
+    "r1_blocks_task1/fusion2/temporal_weight.bin": "971c63a2630e79c9ac473d6985a579cca0dde5b706bc2965711c11f89409f29a",
+    "r1_blocks_task1/fusion3/conv_bias.bin": "d2c6e87f26785842e2ffb2ed3d200c9b244d85b3a19e9f8e33ad2454f5dfed61",
+    "r1_blocks_task1/fusion3/conv_weight.bin": "44858cca753463eaf7691f52cc8b1e5c9f6728d08646f9a9885e02d460ade3ce",
+    "r1_blocks_task1/fusion3/norm_beta.bin": "bd8ef4d884e8a8d4e2c308e8964eb7fd9632ea69891b5fe7023db93639a5334f",
+    "r1_blocks_task1/fusion3/norm_gamma.bin": "d7e13a00cd0e5e0d50e4f19938261bbafbdf16f019344ebe32d41eb1347b3a75",
+    "r1_blocks_task1/fusion3/temporal_bias.bin": "440af122ca3fa149d299ddd7b9bb9ddf125874835d5bb5c9fed8c57473b2ca46",
+    "r1_blocks_task1/fusion3/temporal_weight.bin": "5c8e663eb768d9370467cd77713c93673feab81b6dc186a90c14e7eb9905ab0d",
+    "task1_recording10_benchmark2_input.bin": "31bf8c384c8c549a57606e4924f42358bf93879fe168bba8f6e00e3865b99f8c",
+    "task1_recording10_benchmark2_maba_output.bin": "6dac515d9ac05ad7b473e06e9c0b90aa3fa1221cce21eeb5f1f78cf57e8203a9",
+    "task1_recording10_benchmark2_score.npz": "15c01f25508d717c12ee3968be039f2761ed272452b141afdf467aaf6a44798e",
+    "task1_recording10_benchmark2_valid_frames.bin": "a2aea13159fc7d92ec19431b84d981040399912925093572b88dd36652ae3e4c",
+    "task1_recording11_benchmark2_input.bin": "2cf9c29c7e1ed4fdec81905e8e0fc75129935a898d33d713a47c8b47b8a56b4b",
+    "task1_recording11_benchmark2_maba_output.bin": "7c69522f1619a56d80b26ca7031410bfb6b3646a5f17a15f170622f68cb2ab14",
+    "task1_recording11_benchmark2_score.npz": "6f00f638468badb6f626ffadab2d259593bdabc00950d401b61b7d03e08ba530",
+    "task1_recording11_benchmark2_valid_frames.bin": "a2aea13159fc7d92ec19431b84d981040399912925093572b88dd36652ae3e4c",
+    "task1_recording12_benchmark2_input.bin": "80575bf61766c386a29727415297b079b0c24895e6784cb66c13302fbc8eb2f5",
+    "task1_recording12_benchmark2_maba_output.bin": "3f341c730515b4f097d5a7145be52d5a1962377894ce6f385477218910240c80",
+    "task1_recording12_benchmark2_score.npz": "6a659958cb462d1411b432f29a95c4d6d7c950b913bb9027be9d4b1e43083f65",
+    "task1_recording12_benchmark2_valid_frames.bin": "50809d9526f2a87807ebdfa79cd9026dc9476baaf8c5b3ca3504efad694228a0",
+    "task1_recording13_benchmark2_input.bin": "114b5714873a1b0eb3de126f5b7f521947c591a8f42c88718f06221070f41351",
+    "task1_recording13_benchmark2_maba_output.bin": "31159166ed28ab3be1564ef7d941ba8b34d185b8452a194b55138cddcc26a979",
+    "task1_recording13_benchmark2_score.npz": "c3eeb21c80e56ec50d8f832edfe34c7093e1056e2909462400b376c5a8e787bf",
+    "task1_recording13_benchmark2_valid_frames.bin": "cbb92da773b5f640192383e425adeef1edd7b3a765a6803bf739a703c0eb14a2",
+    "task1_recording1_benchmark2_input.bin": "b2c6a9a9ec87a578c3a7e9e6533aa9feff8c54cb293cd5d387fd4536fa9c8704",
+    "task1_recording1_benchmark2_maba_output.bin": "6367a1fd24636516a91f03b2243334c601b496f148e22f9b801e8650bb23c39a",
+    "task1_recording1_benchmark2_score.npz": "1ecbd396be068055bc5ce820c18ff711621c380dbce0f1e86c8e6b220dc7c6e7",
+    "task1_recording1_benchmark2_smoke_input.bin": "214cab436a1750f74501df1629f38fac6d551a7940b467cce5f6533fcdec4852",
+    "task1_recording1_benchmark2_smoke_maba_output.bin": "ec3df296be923de5e38e7cbc14ff7c00ca270ac0d0c793cb5d51d451181a70c9",
+    "task1_recording1_benchmark2_smoke_score.npz": "e7f2ac2d6659708057729e4f7e7ea5fbd19ed2312b112f896d64e729521efda6",
+    "task1_recording1_benchmark2_smoke_valid_frames.bin": "97d55eda4c5e1bea978375a7847db55296a2adbba2b2e58f3d7aa890ac2166db",
+    "task1_recording1_benchmark2_valid_frames.bin": "87c0104a1bff41d235778a794b6ed7095758ad3f7633dbf549d2b7c32d778af7",
+    "task1_recording2_benchmark2_input.bin": "26b71dfe8d9e5afa186c5302cefcbd7e96233a2b55a66eb7d386bd1c07f04356",
+    "task1_recording2_benchmark2_maba_output.bin": "c646f1c765d9fc477b857989a7825059f02db4f37fb51e935c3ed94061410d56",
+    "task1_recording2_benchmark2_score.npz": "c74a52ba8af632e21f319be74f616b8e62527734e8a2ad719f2fcccac8b84002",
+    "task1_recording2_benchmark2_valid_frames.bin": "252dcb0f96beae93cc17c51bb848631a512317b6345b5fd38e69f44697e8bb62",
+    "task1_recording3_benchmark2_input.bin": "5f20122e0fbe28df738adcb7478f5a89177c276d8be916e388fe7ae328d3db97",
+    "task1_recording3_benchmark2_maba_output.bin": "49fb7c447bf3925cb822eb6d1c5879cebbe107626bac67e982f5a336dde82c91",
+    "task1_recording3_benchmark2_score.npz": "056c1685643ebe90a5f8361b7941dad60367e5779f90ad4cb88b4fd5420d191a",
+    "task1_recording3_benchmark2_valid_frames.bin": "7334d7837bcf168ddb7d63b003994f36260475c226fff94213b40b7f8a0d0dbb",
+    "task1_recording4_benchmark2_input.bin": "4a1f7194bec327f82c3d7fccb49b4e4e2156aa6f81b4afd28c275e17c6fd509b",
+    "task1_recording4_benchmark2_maba_output.bin": "514d7f8e32e0a532c9fa8fa5e5f92617c658d641cecc6097b8d68f097168d9f9",
+    "task1_recording4_benchmark2_score.npz": "2aaeb8f6d66259372cf5f50c8201e408be6a0755bec3569a5c50972224c6e4a0",
+    "task1_recording4_benchmark2_valid_frames.bin": "cd52cecf57e32bc1c0a1f8b71c131576a8a8f1add984b5f5a103055449b8ae6d",
+    "task1_recording5_benchmark2_input.bin": "2a5fa2d7c4da5a99048bd21061f5479818dd9d50fb9b6b94b316f5b5c443686c",
+    "task1_recording5_benchmark2_maba_output.bin": "e97269c54da378a2e0bde2214d95ea6a0a0b7a947e5c9cbf2cf4de01c788a5c5",
+    "task1_recording5_benchmark2_score.npz": "55933cbc228beb9eaf18ec729278e97ecd16f97299f906789cbf08d560f15611",
+    "task1_recording5_benchmark2_valid_frames.bin": "cd52cecf57e32bc1c0a1f8b71c131576a8a8f1add984b5f5a103055449b8ae6d",
+    "task1_recording6_benchmark2_input.bin": "6e3092a989ff167304f5820e0def8a02bb8dd3c39f4b59990fe7d15c45010c2e",
+    "task1_recording6_benchmark2_maba_output.bin": "9e0c2a66efe35dc02acad113b3d8c0a4dfa97da36b523d0008ea827cc312fe85",
+    "task1_recording6_benchmark2_score.npz": "135b33501c77c1720536f4044a72ad2f9e8361ec5cd60ea4e537cc7b587bf353",
+    "task1_recording6_benchmark2_valid_frames.bin": "7bd4714e83de1de0d3932fc5ef10fce450ce4a0f5e6cc7907e63937bfa0856b9",
+    "task1_recording7_benchmark2_input.bin": "9cf9789297eaf95b370d39db43f2c4905f3fc42793ff43fe56f09b21e2d2cdae",
+    "task1_recording7_benchmark2_maba_output.bin": "7e1f1c64d005083062a987c8aa10c4d1f7b9173d1640f64b6a4a3754ebfff9d7",
+    "task1_recording7_benchmark2_score.npz": "2793b96ab85b6977803f9ccf0baf1970e0f0b914c986f134c3cd1d93e4d9a007",
+    "task1_recording7_benchmark2_valid_frames.bin": "7334d7837bcf168ddb7d63b003994f36260475c226fff94213b40b7f8a0d0dbb",
+    "task1_recording8_benchmark2_input.bin": "e36e9b90f3a30f0f7db50c15d92012467aa5dcbe3d7587dba50c7b8e1a0960d7",
+    "task1_recording8_benchmark2_maba_output.bin": "a37d2c854d28fa41f03360978cccbf7a923cb976515180787f6ecf7e39559386",
+    "task1_recording8_benchmark2_score.npz": "133f4ddfdcbd2e77a10cf2fa0a66985a4967347575a7b01f8ee061b1f79542ce",
+    "task1_recording8_benchmark2_valid_frames.bin": "de378e8cd722f299ed3bf548022d5caf939959ae43185a6480693dafff5f15f3",
+    "task1_recording9_benchmark2_input.bin": "3cd6e255a531a76c5a930ec68eb80247fa777544d30eb537dbc660f09a3d7b97",
+    "task1_recording9_benchmark2_maba_output.bin": "d25815504874474d21ba5062af00e685e730cf8b0df4110e68f6d3e0167aab42",
+    "task1_recording9_benchmark2_score.npz": "2dec020f045a83a07a66a26050cb821aafdd649f394a88a2234d9a3186cc85ef",
+    "task1_recording9_benchmark2_valid_frames.bin": "86329221d0ab6681412433e66ac7a7b5a7d763d7229dc47043fa317c9d8f34b7",
+    "task3_recording1_benchmark2_input.bin": "d7c47ac1c98dab1710e076e1bee49dfbdc3fae6c2e954f7968c762802eafe09d",
+    "task3_recording1_benchmark2_maba_output.bin": "ca5b7636e2577b3ae31cdffc4d7456e88edd06149af80e884463a44296d2fec6",
+    "task3_recording1_benchmark2_score.npz": "a3aaad41db0ca9e6ba4d433bc042d1ff551d9fe75fd4c65f8fbd329fee780925",
+    "task3_recording1_benchmark2_valid_frames.bin": "e4164dcdafe6577841dce77470d44699e96770dcb6b37cdafbd5f77306f32ec9",
+    "task3_recording2_benchmark2_input.bin": "6208e41b5f5e9ea38696a04bd048f96a5c589cd94d0ee5e008041d7c1a9b5ab7",
+    "task3_recording2_benchmark2_maba_output.bin": "1f5fbad95ae98a057dd8975c54a3876758137c2514ea0bf596a791924dbe6f0c",
+    "task3_recording2_benchmark2_score.npz": "27515d00380c460d2d163880499b89f01997a6013f1054d306d78c2f648c8e3a",
+    "task3_recording2_benchmark2_valid_frames.bin": "87f695cbc654e4c64e0fbb06fdd2f1326505b2b742634a9d827749a27a9d4e7f",
+    "task3_recording3_benchmark2_input.bin": "5f9cb053d69fd964ed5d6306fa127de86c6280cd884c8f573140b326bf51aee8",
+    "task3_recording3_benchmark2_maba_output.bin": "c22c9f5c8eb7eda9b68dd1328ad5ddbae38f4c22b756a1a868b424a8aaac22bd",
+    "task3_recording3_benchmark2_score.npz": "70ec7d5354a61ed39e1cf690592e11deb03acc4f5b80fdcdb1ebf960f17065b8",
+    "task3_recording3_benchmark2_valid_frames.bin": "d4f3b802668cd94154fc538ef2dcab102f2d18f22b155f8fe5a2f1554dab5b73",
+    "task3_recording4_benchmark2_input.bin": "327f024ffdb8fe5637796d540c201cc16ded2865a216d7e4ccfe1e69c9ac8426",
+    "task3_recording4_benchmark2_maba_output.bin": "1f07653e2ba2d2186aa7d5d58ca96a51187db385dd64b3d41c907d8f7b5380f8",
+    "task3_recording4_benchmark2_score.npz": "1d19a51457ea3865fc591ccf807fa78d8f9ca7cbaeb24befd3ee1e6b7d776d4b",
+    "task3_recording4_benchmark2_valid_frames.bin": "8b54ecd57e797a6da44961b5e94418c97443b89528979cc278bc9d3e490dcab6",
+    "task3_recording5_benchmark2_input.bin": "fde60888bb2f3ea54c2b0797bcb6d2ef499e717e70cc7766838ab60029b24381",
+    "task3_recording5_benchmark2_maba_output.bin": "b53d7c51bd8fd9f434fbfd3e641b1d37a1324c9867bb28dbb900790ff52846ce",
+    "task3_recording5_benchmark2_score.npz": "91989c5f50ae00f961f001fdab206f256906b6ef93fb5db2412d4723956860da",
+    "task3_recording5_benchmark2_valid_frames.bin": "2c2214f495f638cb04e772da0cd3b0bfc071755f913e618d10e848c3cacc7ffa",
+    "task5_recording1_benchmark2_input.bin": "b8425f2f0da0af2a1b299f666dfe759cbe74e540d78750a9ce7a0a9e092b9c61",
+    "task5_recording1_benchmark2_maba_output.bin": "f41053e795c4354da553cb8775ab45f00b44e04954eae26b626404f3633b3d6f",
+    "task5_recording1_benchmark2_score.npz": "1457e882a8e5b78388f3ea4686ccbc8f7addab8850a085a5a7baeaa053fcd848",
+    "task5_recording1_benchmark2_valid_frames.bin": "8f4cf2522d6567cd64ab48ef7ca389c1949716d59fee5add995e4c254bace670",
+    "task5_recording2_benchmark2_input.bin": "0ad9f4ee3ed4c4511d08ac80179f7c3ad9f2f96d4ea43c042bc0f320c9151cfe",
+    "task5_recording2_benchmark2_maba_output.bin": "dae11bea4e0d9f250a703dff4e0f387aefbff761b4aa9309215279b0ee45a36d",
+    "task5_recording2_benchmark2_score.npz": "899cde6dfd4f9a3c20d73c4791a56f8364fe850ab20770017c516a371bf43323",
+    "task5_recording2_benchmark2_valid_frames.bin": "12d36357bdf5426b09ba5774d2f53364e30f2e57774d9210c6f870383223f094",
+    "task5_recording3_benchmark2_input.bin": "805fa46062cb829f140e97c299f2d8cf69286f420a48d1415884d6bb9a5b9012",
+    "task5_recording3_benchmark2_maba_output.bin": "064a62b6986264a3fb174699ecb10794c78be9227af311aca31f2b063545a996",
+    "task5_recording3_benchmark2_score.npz": "5d72bc33999ffe393e8e51b6f16ca157ad4ead6cfe5240291ca30304be8499c0",
+    "task5_recording3_benchmark2_valid_frames.bin": "76bd68524fdd7851a3ace218b2a80203c3d52b5d05cb40a186839388ad8ba707",
+    "task5_recording4_benchmark2_input.bin": "eba069f53db1e316777aa0e4f295893cf03d71a84149904cff1a9a3909b20269",
+    "task5_recording4_benchmark2_maba_output.bin": "66e772dac3c4c93e16716c683a911805fd9bfda371ebeac6f53d37befdbd3239",
+    "task5_recording4_benchmark2_score.npz": "eb059000f29c5fb3a6caee97115073c94d473e90158fb62d805239f2229847a0",
+    "task5_recording4_benchmark2_valid_frames.bin": "4661754753787b93e1f327ddda34633965778b331b0061ab94de7b4d3cfd161d",
+    "task5_recording5_benchmark2_input.bin": "b9554711c5fa1c5f53913b7531e0c195f8c3b84658fab02897ec39d42479506d",
+    "task5_recording5_benchmark2_maba_output.bin": "cfea1a16a6ea191ef513b311abe5755c749c78bf600219527595c66996638b37",
+    "task5_recording5_benchmark2_score.npz": "009dbfdcf5e7b614e9bc55eba3d83f006155a9185d177131e05e4ecac99b5ee5",
+    "task5_recording5_benchmark2_valid_frames.bin": "1a45c798cf5fa31b4b5eeaee5059e7b87a3493af9b36685341e6971e1e361a49",
+    "weights.bin": "6d9452be8d1e394206d89faad6de5c2b52e7a3bc0936fdd2ac76952c63c08c84"
+  },
+  "tool": "Vitis HLS 2024.2",
+  "settings": "/mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/settings64.sh",
+  "flags": [
+    "-DIFAN_STAGE1_INPUT_W=18",
+    "-DIFAN_STAGE1_INPUT_I=4",
+    "-DIFAN_STAGE1_WEIGHT_W=20",
+    "-DIFAN_STAGE1_WEIGHT_I=4",
+    "-DIFAN_STAGE1_ACT_W=24",
+    "-DIFAN_STAGE1_ACT_I=8",
+    "-DIFAN_STAGE1_ACC_W=40",
+    "-DIFAN_STAGE1_ACC_I=18",
+    "-DIFAN_OC_PAR_FACTOR=2",
+    "-DIFAN_R1_OC_PAR_FACTOR=2",
+    "-DIFAN_TEMPORAL_FOLDED=1",
+    "-DMABA_LANES=4",
+    "-DMABA_FULL_FIXED=1",
+    "-DMABA_ACT_WIDTH=20",
+    "-DMABA_ACT_INTEGER=7",
+    "-DMABA_WEIGHT_WIDTH=16",
+    "-DMABA_ACC_WIDTH=40",
+    "-DMABA_ACC_INTEGER=14",
+    "-DMABA_VAR_WIDTH=24",
+    "-DMABA_VAR_INTEGER=10",
+    "-DMABA_VAR_ACC_WIDTH_EXTRA=2",
+    "-DMABA_VAR_ACC_INTEGER_EXTRA=2",
+    "-DMABA_VAR_WORK_WIDTH_EXTRA=12",
+    "-DMABA_VAR_WORK_INTEGER_EXTRA=2",
+    "-DMABA_LINEAR_UNROLL=1",
+    "-DIFAN_SPLIT_PIPELINE=1",
+    "-DIFAN_R1_CACHE_CONV_WEIGHT=1",
+    "-DIFAN_TEMPORAL_OC_PAR_FACTOR=1"
+  ],
+  "environment": {
+    "ICO_HLS_SOURCE_DIR": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0/source",
+    "ICO_HLS_PROJECT_ROOT": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0",
+    "ICO_HLS_PROJECT": "v19_paired",
+    "ICO_HLS_PART": "xczu7ev-ffvc1156-2-e",
+    "ICO_HLS_CLOCK": "5.0",
+    "ICO_HLS_MODULE": "shared_split",
+    "ICO_HLS_MODE": "csim",
+    "ICO_HLS_TOP_OVERRIDE": "ifan_shared_r1_maba_top",
+    "ICO_HLS_CPPFLAGS": "-DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1 -DIFAN_SPLIT_PIPELINE=1 -DIFAN_R1_CACHE_CONV_WEIGHT=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1",
+    "ICO_HLS_TEST_DATA": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0/fixtures /mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0/fixtures /mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0/outputs --recording task1_recording1_benchmark2_smoke"
+  },
+  "scoring": "full inference; first nonzero gated PHAT starts scoring; activity >=2/3; recording-macro",
+  "scope": "HLS CSim pooled R1 to MABA feature; software frontend and readout",
+  "thresholds": {
+    "coord_max_abs": 0.0005,
+    "overall_delta_rmsae_deg": 0.1,
+    "overall_acc_drop_pp": 0.5
+  },
+  "records": [
+    {
+      "id": "task1_recording1_benchmark2",
+      "stem": "task1_recording1_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording1_benchmark2.pt",
+      "source_sha256": "75cd19c2a638537330492e547357e8a01d6ef2ae7410df037b871dfaeb1cd4ca",
+      "frames": 22,
+      "valid": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.724106311798096,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.8250279426574707,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.225627422332764,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.028610706329346,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.2432477474212646,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3963122367858887,
+        "max": 2.798295736312866,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task3_recording3_benchmark2",
+      "stem": "task3_recording3_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task3_recording3_benchmark2.pt",
+      "source_sha256": "0dfb35d8fd5b7ee66505a0fbf0f19cc9041fae3baaa91c9877b1e97a81526a1c",
+      "frames": 109,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 3,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.897777557373047,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.556757688522339,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.323282241821289,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.388861179351807,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.2241389751434326,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.073547124862671,
+        "max": 2.774744749069214,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task5_recording1_benchmark2",
+      "stem": "task5_recording1_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task5_recording1_benchmark2.pt",
+      "source_sha256": "db823ae4f60bfc1838aacd203203944cf8904be3b7878104045b549bc22ec50a",
+      "frames": 102,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.88372278213501,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.6874184608459473,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.414414882659912,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.633955478668213,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4028992652893066,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3480947017669678,
+        "max": 2.759805679321289,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording10_benchmark2",
+      "stem": "task1_recording10_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording10_benchmark2.pt",
+      "source_sha256": "a06340e46c056399f6b1e2cb954bd80ed7b58b814e0c89ec69d3a0ef7b576447",
+      "frames": 28,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.736917972564697,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.6189887523651123,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.388685703277588,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.2181620597839355,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3628146648406982,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.05566143989563,
+        "max": 2.706702947616577,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording11_benchmark2",
+      "stem": "task1_recording11_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording11_benchmark2.pt",
+      "source_sha256": "7ff757a8b796f83ca49d1ccdad60839d9e3f23987a3ff2ab821e66b1d2338f80",
+      "frames": 28,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.759250164031982,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.751110553741455,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.249138832092285,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.162745952606201,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3492918014526367,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.281013011932373,
+        "max": 2.7676093578338623,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording12_benchmark2",
+      "stem": "task1_recording12_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording12_benchmark2.pt",
+      "source_sha256": "9c06333343b2dba3821a46415dae10cafcef7109c83f68579e24950295b5e50c",
+      "frames": 27,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        3
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.73541259765625,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.6278738975524902,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.8662235736846924,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.111571788787842,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4362893104553223,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3878397941589355,
+        "max": 2.811244010925293,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording13_benchmark2",
+      "stem": "task1_recording13_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording13_benchmark2.pt",
+      "source_sha256": "fc13a93c033e74347c9099378e2492767dc02b1f652b25e9d7eecffca737701e",
+      "frames": 44,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.58066463470459,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.7468950748443604,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.088119983673096,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.468493461608887,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3960988521575928,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.324253559112549,
+        "max": 2.7422637939453125,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording2_benchmark2",
+      "stem": "task1_recording2_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording2_benchmark2.pt",
+      "source_sha256": "4612bd1e57fe528c081a18ce79b35b3eec8043214ab5ae370fc818484cbbd8d1",
+      "frames": 23,
+      "valid": [
+        6,
+        6,
+        6,
+        5
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.545090198516846,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.209757089614868,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.8861403465270996,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.171416759490967,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4309871196746826,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.0890209674835205,
+        "max": 2.660679340362549,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording3_benchmark2",
+      "stem": "task1_recording3_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording3_benchmark2.pt",
+      "source_sha256": "e83b8ad649cc319a8f44b5b915e9302cb7da9b85d0305ee7e456bf0e6cdffce5",
+      "frames": 29,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.742810249328613,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.5706324577331543,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.580486297607422,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.270412921905518,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3708715438842773,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.2241618633270264,
+        "max": 2.69350004196167,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording4_benchmark2",
+      "stem": "task1_recording4_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording4_benchmark2.pt",
+      "source_sha256": "ab0963d48dcf7a9cdb57c3cd5d26ef82def82ead80dc74faa520b8ba57687881",
+      "frames": 38,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.600124835968018,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.9162001609802246,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.377620697021484,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.447230339050293,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3268606662750244,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.2603237628936768,
+        "max": 2.7388229370117188,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording5_benchmark2",
+      "stem": "task1_recording5_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording5_benchmark2.pt",
+      "source_sha256": "0c8627bb8406068d23a6348c203492b6f5243f1f9553288e991449031073fca0",
+      "frames": 38,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.6960530281066895,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.612821340560913,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.346621990203857,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.3130574226379395,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4905545711517334,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.2251267433166504,
+        "max": 2.656956911087036,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording6_benchmark2",
+      "stem": "task1_recording6_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording6_benchmark2.pt",
+      "source_sha256": "0e42d9a4024c0522207e4d5e1cb27b8d1b901b619cb95bd6d7196dbc4c7601df",
+      "frames": 41,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.680366516113281,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.607064723968506,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.790891647338867,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.213405609130859,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3179383277893066,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.288203477859497,
+        "max": 2.7091054916381836,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording7_benchmark2",
+      "stem": "task1_recording7_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording7_benchmark2.pt",
+      "source_sha256": "8d07cb3551a06a3acca70bfca1a64ebda250d5b1f74d207f3791303baa8342bb",
+      "frames": 29,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.636114597320557,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.556145191192627,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.823000431060791,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.077281951904297,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.1217918395996094,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3450050354003906,
+        "max": 2.758077621459961,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording8_benchmark2",
+      "stem": "task1_recording8_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording8_benchmark2.pt",
+      "source_sha256": "71325c0624f288fc26390a3da36bda34442ef00cd1f9a8a3a29d03965af1f6b3",
+      "frames": 11,
+      "valid": [
+        6,
+        5
+      ],
+      "reset": [
+        1,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.677131652832031,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.5683863162994385,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.848806619644165,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.212306499481201,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4392330646514893,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.4210286140441895,
+        "max": 2.699089765548706,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task1_recording9_benchmark2",
+      "stem": "task1_recording9_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording9_benchmark2.pt",
+      "source_sha256": "19a6afd7b52fb97bd9a50f7adfd3ef213b25227cc40a07a90e3069e198e619f1",
+      "frames": 25,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.60597562789917,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.8064324855804443,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.519164085388184,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.139730453491211,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4201035499572754,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.289374351501465,
+        "max": 2.830687999725342,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task3_recording1_benchmark2",
+      "stem": "task3_recording1_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task3_recording1_benchmark2.pt",
+      "source_sha256": "8db2cbdc4d39b9e0846f6cfd4639e4abefd96fa573c72ce53bce9556f36d938a",
+      "frames": 103,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.831247806549072,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.7672760486602783,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.303821086883545,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.095946311950684,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.294187068939209,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3744802474975586,
+        "max": 2.721869468688965,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task3_recording2_benchmark2",
+      "stem": "task3_recording2_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task3_recording2_benchmark2.pt",
+      "source_sha256": "4cd2cc7553c14a89d636c1bd42f91bbf3e4f843a6a7c2fef3064b94e0816a95a",
+      "frames": 100,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.797605037689209,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.5762078762054443,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.8467869758605957,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.101748943328857,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3517229557037354,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3673739433288574,
+        "max": 2.733778953552246,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task3_recording4_benchmark2",
+      "stem": "task3_recording4_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task3_recording4_benchmark2.pt",
+      "source_sha256": "3427620acd1382349b55ad7df14c01c5fd054964d403b7b9ef88702b25f15b41",
+      "frames": 116,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.9171342849731445,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.7231557369232178,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.443389892578125,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.102705001831055,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.2748985290527344,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.226767063140869,
+        "max": 2.7944326400756836,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task3_recording5_benchmark2",
+      "stem": "task3_recording5_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task3_recording5_benchmark2.pt",
+      "source_sha256": "7290a5cbaff47ca40e2223a5073c2ab7c1da69d6c9a1573166e0e222313c657f",
+      "frames": 86,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.68259334564209,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.769580602645874,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.259612083435059,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.002463340759277,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3308186531066895,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.524080991744995,
+        "max": 2.727552652359009,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task5_recording2_benchmark2",
+      "stem": "task5_recording2_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task5_recording2_benchmark2.pt",
+      "source_sha256": "b6d0327049986e7909a1950924d8a0ca4073bf4989f92e323d8452404378cecd",
+      "frames": 195,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        3
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.828112602233887,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.708251476287842,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.314723968505859,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.171319484710693,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4077272415161133,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3653788566589355,
+        "max": 2.7761592864990234,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task5_recording3_benchmark2",
+      "stem": "task5_recording3_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task5_recording3_benchmark2.pt",
+      "source_sha256": "96052a8adb8538f8d65d6aefda3743312bdb0455c972dd54ab78899c84f597cd",
+      "frames": 242,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.772343635559082,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.696228265762329,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.5154924392700195,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.30994176864624,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.3779296875,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.2658722400665283,
+        "max": 2.746046543121338,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task5_recording4_benchmark2",
+      "stem": "task5_recording4_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task5_recording4_benchmark2.pt",
+      "source_sha256": "2cdaba3c7b4215595f41c89027aa79da253e4bf1be2c96215ae5f70cc5ee334b",
+      "frames": 244,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.708980560302734,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.743865489959717,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.484158039093018,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.1493401527404785,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4374701976776123,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.482081413269043,
+        "max": 2.7509632110595703,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task5_recording5_benchmark2",
+      "stem": "task5_recording5_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task5_recording5_benchmark2.pt",
+      "source_sha256": "9cc0691769c2618cc567249d5b1b5899c01c496f206f76dcce46a2d84213cfb2",
+      "frames": 296,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.750270843505859,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.7335591316223145,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.259704113006592,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.843145370483398,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.395552396774292,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.1465680599212646,
+        "max": 2.9147238731384277,
+        "outside": 0
+      }
+    }
+  ],
+  "smoke": {
+    "id": "task1_recording1_benchmark2",
+    "stem": "task1_recording1_benchmark2_smoke",
+    "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording1_benchmark2.pt",
+    "source_sha256": "75cd19c2a638537330492e547357e8a01d6ef2ae7410df037b871dfaeb1cd4ca",
+    "frames": 13,
+    "valid": [
+      6,
+      6,
+      1
+    ],
+    "reset": [
+      1,
+      0,
+      0
+    ],
+    "scoring_start": 0,
+    "float_conv_inputs": [
+      {
+        "min": 0.0,
+        "max": 4.676173210144043,
+        "outside": 0
+      },
+      {
+        "min": 0.0,
+        "max": 3.7696640491485596,
+        "outside": 0
+      },
+      {
+        "min": 0.0,
+        "max": 4.058294296264648,
+        "outside": 0
+      },
+      {
+        "min": 0.0,
+        "max": 5.028610706329346,
+        "outside": 0
+      },
+      {
+        "min": 0.0,
+        "max": 3.2432477474212646,
+        "outside": 0
+      }
+    ],
+    "float_maba_input": {
+      "min": -2.3963122367858887,
+      "max": 2.798295736312866,
+      "outside": 0
+    }
+  }
+}

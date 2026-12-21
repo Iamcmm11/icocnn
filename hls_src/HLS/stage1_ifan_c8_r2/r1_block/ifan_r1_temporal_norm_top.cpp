@@ -1,5 +1,8 @@
 #include "ifan_r1_temporal_norm_top.hpp"
 #include "../full_stage1_legacy/ifan_stage1_engines.hpp"
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+#include "v19_csim_ranges.hpp"
+#endif
 
 #ifndef IFAN_TEMPORAL_OC_PAR_FACTOR
 #define IFAN_TEMPORAL_OC_PAR_FACTOR 1
@@ -20,6 +23,10 @@ static void temporal_folded(
         for (int ci = 0; ci < 8; ++ci)
             for (int k = 0; k < 5; ++k) {
 #pragma HLS PIPELINE II=1
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+                v19_range::rounding_site<IFAN_STAGE1_WEIGHT_W, IFAN_STAGE1_WEIGHT_I>(
+                    v19_range::temporal_weight, weight[co][ci][k]);
+#endif
                 weights[co][ci][k] = weight[co][ci][k];
             }
 #pragma HLS ARRAY_PARTITION variable=weights cyclic factor=IFAN_TEMPORAL_OC_PAR_FACTOR dim=1
@@ -61,6 +68,10 @@ static void temporal_folded(
                 }
                 for (int lane = 0; lane < IFAN_TEMPORAL_OC_PAR_FACTOR; ++lane) {
 #pragma HLS UNROLL
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+                    if (t < valid) v19_range::observe(v19_range::temporal_mac_result,
+                        sums[lane].to_double(), -INFINITY, INFINITY);
+#endif
                     output[t][co_base + lane][r][ch][h][w] =
                         t < valid ? data_t(sums[lane]) : 0.0f;
                 }
@@ -75,6 +86,10 @@ static void temporal_folded(
 #pragma HLS PIPELINE II=1
                 const int r = p / 40, ch = (p / 8) % 5, h = (p / 4) % 2, w = p % 4;
                 const int src = valid + k;
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+                if (src >= 4) v19_range::rounding_site<IFAN_STAGE1_ACT_W, IFAN_STAGE1_ACT_I>(
+                    v19_range::temporal_history, input[src - 4][ci][r][ch][h][w]);
+#endif
                 history[k][ci][r][ch][h][w] = src < 4
                     ? history[src][ci][r][ch][h][w]
                     : act_t(input[src - 4][ci][r][ch][h][w]);

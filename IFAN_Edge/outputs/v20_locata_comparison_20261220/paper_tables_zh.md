@@ -109,7 +109,7 @@
 
 表注。平台为 11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz，FP32、batch 1、单线程，固定逻辑 CPU 6。每段两次预热、五次计时，先求段内中位数再对 23 段求 P50/P95。RTF 是处理时间除以输入音频时长。网络从已计算的特征开始。管线从内存中的 16 kHz 波形开始，计入分帧、特征、适用的输入门控及方向输出。文件读取、重采样、初始裁剪、模型加载和评分在计时之外。RSS 是独立整段管线进程的峰值，包含运行时和输入缓冲。其中 19 段沿用首轮已经核验的两组 IFAN 结果，Neural-SRP 在修正为阵列局部坐标后在同一 CPU 设置重测。其余录音按三个模型轮换执行。 [全部计时记录](../locata_thesis_comparison_20261219/cpu_trials.csv) · [逐录音汇总](../locata_thesis_comparison_20261219/cpu_per_recording.csv)
 
-由录音时长加权的处理中位时间计算，C8 的纯网络时间为 F1-C32 的 12.8%，音频到方向处理时间为 F1-C32 的 47.0%。C8 相对 Neural-SRP 的网络处理时间比例为 42.0%，音频到方向处理时间比例为 185.0%。C8 的前端每音频秒处理时间中位数为 65.3 ms，网络压缩对整段运行成本的影响需结合这一前端开销理解。以上测量对应整段 CPU 软件实现。硬件章节的 FPGA 综合和仿真数据采用独立冻结的 PHAT-only 权重。 [HLS 边界](../../../hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/thesis_supplement_20261128/RESULTS.md)
+由录音时长加权的处理中位时间计算，C8 的纯网络时间为 F1-C32 的 12.8%，音频到方向处理时间为 F1-C32 的 47.0%。C8 相对 Neural-SRP 的网络处理时间比例为 42.0%，音频到方向处理时间比例为 185.0%。C8 的前端每音频秒处理时间中位数为 65.3 ms，网络压缩对整段运行成本的影响需结合这一前端开销理解。以上测量对应整段 CPU 软件实现。硬件章节的历史算子综合与消融采用冻结的 PHAT-only B0。V19 定点回归和组合 RTL 验证覆盖本表的双特征 C8 pre-MABA 第 52 轮权重，硬件范围为池化后 R1 至 MABA 子图。 [V19 硬件验证](../../../hls_src/HLS/stage1_ifan_c8_r2/feature_maba/accelerator/artifacts/v19_hardware_validation_20261219/RESULTS.md)
 
 ## 附录　表 E　各论文的原评测条件与报告值
 

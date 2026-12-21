@@ -1,0 +1,1322 @@
+{
+  "recordings": [
+    {
+      "id": "task1_recording1_benchmark2",
+      "stem": "task1_recording1_benchmark2",
+      "frames": 22,
+      "windows": 4,
+      "coord_max_abs": 7.138773798942566e-05,
+      "coord_max_frame": 13,
+      "coord_max_component": 2,
+      "coord_rmse": 3.224039497395423e-05,
+      "angle_p95_deg": 0.005469785935323453,
+      "angle_max_deg": 0.005864299359574946,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0034845471382141113,
+      "score": {
+        "with_silences": {
+          "frames": 22,
+          "fp32_rmsae_deg": 5.1304314259758605,
+          "fixed_rmsae_deg": 5.13144098766734,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.00100956169147981,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 12,
+          "fp32_rmsae_deg": 5.552199067757486,
+          "fixed_rmsae_deg": 5.5532144332404645,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0010153654829787584,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording1_benchmark2_window0.bin": "f56b620fd368bd60d71cf727397b9493a7453a3a154c1129cee5d7684e329982",
+        "task1_recording1_benchmark2_window1.bin": "246b1b2aff864bc2c148580c64b3e16355a66cbba8420a627773113dea40bab9",
+        "task1_recording1_benchmark2_window2.bin": "7ab5b2a65e338dc3abee1cebc3eaaed41180726e8109d38dee45ab9780e3647f",
+        "task1_recording1_benchmark2_window3.bin": "35334b3fa506efa018152d0e49a8654611b9dafa09011348c5fcecd7c61ffcfc"
+      }
+    },
+    {
+      "id": "task3_recording3_benchmark2",
+      "stem": "task3_recording3_benchmark2",
+      "frames": 109,
+      "windows": 19,
+      "coord_max_abs": 0.00012055039405822754,
+      "coord_max_frame": 55,
+      "coord_max_component": 2,
+      "coord_rmse": 4.0728503692468635e-05,
+      "angle_p95_deg": 0.008879502429066627,
+      "angle_max_deg": 0.011072947888700242,
+      "undefined_angle_frames": [
+        0,
+        1,
+        2
+      ],
+      "maba_max_abs": 0.003760218620300293,
+      "score": {
+        "with_silences": {
+          "frames": 106,
+          "fp32_rmsae_deg": 9.309469227608576,
+          "fixed_rmsae_deg": 9.30931077931767,
+          "fp32_acc_pct": 80.18867924528303,
+          "fixed_acc_pct": 80.18867924528303,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.00015844829090561063,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 70,
+          "fp32_rmsae_deg": 7.9152957929840895,
+          "fixed_rmsae_deg": 7.914944888911296,
+          "fp32_acc_pct": 81.42857142857143,
+          "fixed_acc_pct": 81.42857142857143,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0003509040727935897,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task3_recording3_benchmark2_window0.bin": "550e5c46390457fc64f3a888da2ed792d6dbf8f63895c985830a9b0ba786c49e",
+        "task3_recording3_benchmark2_window1.bin": "7687ccb832eb4c0eb8191d1322c91c2fbf6b4f3aeab83846f3de8a99541e51ad",
+        "task3_recording3_benchmark2_window2.bin": "383a5a2c55c1f581c0a0e3348956a111659936e8856e156a114c7755a2ea092d",
+        "task3_recording3_benchmark2_window3.bin": "11d7626b3ace4c602806a94979932b1388fa5b87042645bdd11846583b33df42",
+        "task3_recording3_benchmark2_window4.bin": "e9527f713aa34208f9cc71f13acd9c937ead64e554c43dfba4aa603881936f11",
+        "task3_recording3_benchmark2_window5.bin": "20ed9e3724477117faf818847aeb898e560b766d22ec3a2879449f5d59cf45af",
+        "task3_recording3_benchmark2_window6.bin": "ba141c79a9269f0da88312d82f0059a0a3024d126d6936fa6a4e0f1838641981",
+        "task3_recording3_benchmark2_window7.bin": "844b276f9ec07b9af366be44dcd817b6536aca3195a4400a037bb4a2bfdea3d5",
+        "task3_recording3_benchmark2_window8.bin": "ecac30bd05a49475848c4c64f7141c3d66ee93b65af4e73471c6b2aa14ea73b5",
+        "task3_recording3_benchmark2_window9.bin": "3cea564cb4ee081f80669c56607a209bc05c730c2cbc3c34032dbd594a7152a3",
+        "task3_recording3_benchmark2_window10.bin": "ca0bd93a87c2b4b041ab91a00838620387232ad59915a6af55f6518d7b761a9d",
+        "task3_recording3_benchmark2_window11.bin": "bfa49b44de15e92c0b4b2e22f2df64c5b9c2631a05935adfbcc206037f92f3e8",
+        "task3_recording3_benchmark2_window12.bin": "af1d8914b9552eaff961c149d2bfc4fcd7c9963b7ca7d283cbeb6a93c4ab87a7",
+        "task3_recording3_benchmark2_window13.bin": "bc730b97a8b15004287edb1350ab379f27a5873958561d8b5cf536285a508ed9",
+        "task3_recording3_benchmark2_window14.bin": "22c28b65f87534207871fb8d85b4d306e0716564ece5329f873a2d6f07fb5a06",
+        "task3_recording3_benchmark2_window15.bin": "58c579deb1f1aab38ae746da15015867f7c96f1e419da21c3175c7461c6b6e83",
+        "task3_recording3_benchmark2_window16.bin": "e095fd861b727b84b66be4a46a4ce08d83e494ba2cd47c8050fc92c4a70b2797",
+        "task3_recording3_benchmark2_window17.bin": "04b9dbda3196139e2eda4d45814beb8a4933283bcf72862e30198fb127cf5022",
+        "task3_recording3_benchmark2_window18.bin": "abc1f386af3957d6c17cb4f2dc59ef54097e0a78baa74093c8987fe8abd46422"
+      }
+    },
+    {
+      "id": "task5_recording1_benchmark2",
+      "stem": "task5_recording1_benchmark2",
+      "frames": 102,
+      "windows": 17,
+      "coord_max_abs": 0.00022934377193450928,
+      "coord_max_frame": 92,
+      "coord_max_component": 2,
+      "coord_rmse": 4.7064361449580656e-05,
+      "angle_p95_deg": 0.009592089637715743,
+      "angle_max_deg": 0.018859626164370178,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0049964189529418945,
+      "score": {
+        "with_silences": {
+          "frames": 102,
+          "fp32_rmsae_deg": 16.257163605384935,
+          "fixed_rmsae_deg": 16.258199222179528,
+          "fp32_acc_pct": 64.70588235294117,
+          "fixed_acc_pct": 64.70588235294117,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0010356167945921868,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 68,
+          "fp32_rmsae_deg": 13.136142499425752,
+          "fixed_rmsae_deg": 13.137307601982975,
+          "fp32_acc_pct": 70.58823529411765,
+          "fixed_acc_pct": 70.58823529411765,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.001165102557223463,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task5_recording1_benchmark2_window0.bin": "609b86501bdb94593bdf89a3d881ce4c471fa33f9d936793a126038ce3a1f70d",
+        "task5_recording1_benchmark2_window1.bin": "b12c51432264a1e9c2d90e2c04ab27dab244a7b611a27c68292b7937f65625cb",
+        "task5_recording1_benchmark2_window2.bin": "b117f503609430edd006328782d9a903dd871451b2e5aeab33e82bbbf4d291f5",
+        "task5_recording1_benchmark2_window3.bin": "4a2c2f75f2e525327e3d93b47831d63860e54f699cf7489603cc63b6a7c307cb",
+        "task5_recording1_benchmark2_window4.bin": "fd2b19af8e7f8151775673504d5c860c3a8d2d940d2b1a78ffed4e5e0ae42d55",
+        "task5_recording1_benchmark2_window5.bin": "96b24c3f95db0a1151505d27167430ecce94aed49355826c34dd763702e0d928",
+        "task5_recording1_benchmark2_window6.bin": "441a5902150344463e14cf4027665585ca1f587764d353716dd6f52782c0b7a3",
+        "task5_recording1_benchmark2_window7.bin": "38827667ef5aee4ccaa0a5927a4495210461732cb33c8232c5a8a810c55c5355",
+        "task5_recording1_benchmark2_window8.bin": "a149b1d01ed3b086d2cb02b991a511c60a49df88743637a450635b4af850a172",
+        "task5_recording1_benchmark2_window9.bin": "d5f80874f71123a5f70a617a5b5223b9075275e8df763e540eab951b4a7c10fd",
+        "task5_recording1_benchmark2_window10.bin": "4c8eddb02f368971a0d9d93f4ff1eb0143d9f7ee9e8a9cb574b03f3b65469e77",
+        "task5_recording1_benchmark2_window11.bin": "c4561f61791046db423db0338da6cd4d6f8fbd5745353dec35a2b2d293043f55",
+        "task5_recording1_benchmark2_window12.bin": "f921908887a160c13f8ddf29fa3ba345be6373d6d25d573b76fb12581108be7b",
+        "task5_recording1_benchmark2_window13.bin": "6dcc6228407cb9eaaf242a1206d6e7273f401847ae550dfc229340d49cfaaf99",
+        "task5_recording1_benchmark2_window14.bin": "9a7a4573a4de3efe63ee34d3c4aa88170660c5912332220be3b13a7b1537a589",
+        "task5_recording1_benchmark2_window15.bin": "0d82f0aa66d0002c4aca9135b768537de088c237f4ffeec2394d8269183e0cc8",
+        "task5_recording1_benchmark2_window16.bin": "023c3f4d93f5b8326ff5364fe351f59a77bb0f718f812b1098bab8247b045d3e"
+      }
+    },
+    {
+      "id": "task1_recording10_benchmark2",
+      "stem": "task1_recording10_benchmark2",
+      "frames": 28,
+      "windows": 5,
+      "coord_max_abs": 9.100139141082764e-05,
+      "coord_max_frame": 6,
+      "coord_max_component": 0,
+      "coord_rmse": 2.3542601169035877e-05,
+      "angle_p95_deg": 0.004995983519913679,
+      "angle_max_deg": 0.0068039558817843335,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0031452178955078125,
+      "score": {
+        "with_silences": {
+          "frames": 28,
+          "fp32_rmsae_deg": 4.210932902461395,
+          "fixed_rmsae_deg": 4.210082917078874,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0008499853825210124,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 25,
+          "fp32_rmsae_deg": 4.376541213261333,
+          "fixed_rmsae_deg": 4.375827272762011,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.000713940499321275,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording10_benchmark2_window0.bin": "4fae386312ff9aec864e0bd55ea06e7cc714fbc1c239c0ccc68478ed1c9b3791",
+        "task1_recording10_benchmark2_window1.bin": "dbd02040dd0338eeacce1c40658421d8a05785d5527201f05fc4d29bf2adac7c",
+        "task1_recording10_benchmark2_window2.bin": "2f20af8164e5a830846f23c12bbd0ec6c057958eeba2eead85d6bea1585d2568",
+        "task1_recording10_benchmark2_window3.bin": "3de6d02d63da6476abd33c4c237dea8f12bd139c7228c808f7f52b7386fe4bc1",
+        "task1_recording10_benchmark2_window4.bin": "fdbf6cc2c06a73df7a7b879bd764202890867ecb47ba53bec7e3d113365b7696"
+      }
+    },
+    {
+      "id": "task1_recording11_benchmark2",
+      "stem": "task1_recording11_benchmark2",
+      "frames": 28,
+      "windows": 5,
+      "coord_max_abs": 9.542703628540039e-05,
+      "coord_max_frame": 7,
+      "coord_max_component": 1,
+      "coord_rmse": 2.8871384956453608e-05,
+      "angle_p95_deg": 0.0075380236337972365,
+      "angle_max_deg": 0.00823037886026072,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.003765195608139038,
+      "score": {
+        "with_silences": {
+          "frames": 28,
+          "fp32_rmsae_deg": 1.9855536107429435,
+          "fixed_rmsae_deg": 1.9859494410830532,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0003958303401097041,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 20,
+          "fp32_rmsae_deg": 2.25067615877772,
+          "fixed_rmsae_deg": 2.251060146131881,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.00038398735416089735,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording11_benchmark2_window0.bin": "7b4c4eda17d9a03f5bede838e8184fed0da75d352e59efaa2e38bef5c84f16e0",
+        "task1_recording11_benchmark2_window1.bin": "59788f0dcc58c3cb6f30b01f5a2b94a658d4555c3b2481ee244f613b582a6f57",
+        "task1_recording11_benchmark2_window2.bin": "0072275c89714243ad8b639592e9de43f46d0f2284a57c6c8866de29b06e6e2f",
+        "task1_recording11_benchmark2_window3.bin": "29a9dd3a92b58e0e34ff6f37265a09d71dea292a08b905682bde4716006b2b1e",
+        "task1_recording11_benchmark2_window4.bin": "3f4d414631ca01d41d587e041fe2cd9f60a1d85d71a97ca665739d70b854f5a0"
+      }
+    },
+    {
+      "id": "task1_recording12_benchmark2",
+      "stem": "task1_recording12_benchmark2",
+      "frames": 27,
+      "windows": 5,
+      "coord_max_abs": 6.90855085849762e-05,
+      "coord_max_frame": 24,
+      "coord_max_component": 2,
+      "coord_rmse": 3.204175553911118e-05,
+      "angle_p95_deg": 0.004592011134312886,
+      "angle_max_deg": 0.005030033760707038,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0035418272018432617,
+      "score": {
+        "with_silences": {
+          "frames": 27,
+          "fp32_rmsae_deg": 3.6005204968891045,
+          "fixed_rmsae_deg": 3.5985805519432574,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0019399449458470386,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 24,
+          "fp32_rmsae_deg": 3.482691236436426,
+          "fixed_rmsae_deg": 3.480817500576753,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.001873735859672987,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording12_benchmark2_window0.bin": "e2bde1eab6ac7e1e7329c2d07cabb0594fe6e45e03035f1a1e558207eb019844",
+        "task1_recording12_benchmark2_window1.bin": "6e047ac71f5da3a50b3edbf80e80d0ff81aacca417693a42862676e095f368ee",
+        "task1_recording12_benchmark2_window2.bin": "da33998fdf7be83d1c482b8c265a01e0a6f6a1e412e7507a002dd87676587363",
+        "task1_recording12_benchmark2_window3.bin": "29f0f014089b369e62237d8859a5db8e5bcb74eee594a542becc51ecc69134b3",
+        "task1_recording12_benchmark2_window4.bin": "1bec2d6c44ddabbed669237278d08bdb435947ea09433a0ff99ffbbde991ded9"
+      }
+    },
+    {
+      "id": "task1_recording13_benchmark2",
+      "stem": "task1_recording13_benchmark2",
+      "frames": 44,
+      "windows": 8,
+      "coord_max_abs": 0.00010406970977783203,
+      "coord_max_frame": 21,
+      "coord_max_component": 1,
+      "coord_rmse": 3.89862530136547e-05,
+      "angle_p95_deg": 0.00835758396236749,
+      "angle_max_deg": 0.009366209595081278,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.004131674766540527,
+      "score": {
+        "with_silences": {
+          "frames": 44,
+          "fp32_rmsae_deg": 5.889939902836324,
+          "fixed_rmsae_deg": 5.889809318534185,
+          "fp32_acc_pct": 97.72727272727273,
+          "fixed_acc_pct": 97.72727272727273,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0001305843021386366,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 24,
+          "fp32_rmsae_deg": 5.66447184705447,
+          "fixed_rmsae_deg": 5.665060815179643,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0005889681251733947,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording13_benchmark2_window0.bin": "b78012ea9984c741227aeba1543cadd7ea443c07027d57ef7661b48d470ea288",
+        "task1_recording13_benchmark2_window1.bin": "5b7eef7ed51e3a3da07e3d306b42f682fe25f7d097c081e5ddb6c4a15a8a19ff",
+        "task1_recording13_benchmark2_window2.bin": "c0466a2d9cee337f5aaafd15917a3f5e45db2bb88f86aaba28dbaead0620ad8c",
+        "task1_recording13_benchmark2_window3.bin": "4eca411bb58bfac8130d5f86a43a3d78fd8c59669861c05d78cc1fe171f05fb4",
+        "task1_recording13_benchmark2_window4.bin": "78dfae2a536f114ea022ad41e1163de2f9470bb46e1b1c3578ae3d521108d721",
+        "task1_recording13_benchmark2_window5.bin": "1f671cc177a5746e2a4089956d73188a5df1b03f13ca63b1f0cd2c26892a4b47",
+        "task1_recording13_benchmark2_window6.bin": "8a04bf70087ede4955db726d7cfb53199b9699ab15ba4956da5cfdb8765e41b4",
+        "task1_recording13_benchmark2_window7.bin": "24688bba6c67a804da524864f1abbe9b428112627d2912250ea33f34597dbce1"
+      }
+    },
+    {
+      "id": "task1_recording2_benchmark2",
+      "stem": "task1_recording2_benchmark2",
+      "frames": 23,
+      "windows": 4,
+      "coord_max_abs": 3.300514072179794e-05,
+      "coord_max_frame": 19,
+      "coord_max_component": 2,
+      "coord_rmse": 1.2087135100541216e-05,
+      "angle_p95_deg": 0.0023272326009587114,
+      "angle_max_deg": 0.0023951871415756115,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0030434727668762207,
+      "score": {
+        "with_silences": {
+          "frames": 23,
+          "fp32_rmsae_deg": 2.7972192314068267,
+          "fixed_rmsae_deg": 2.7979289150497557,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0007096836429290043,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 21,
+          "fp32_rmsae_deg": 2.807674595187287,
+          "fixed_rmsae_deg": 2.8083720575614857,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0006974623741986541,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording2_benchmark2_window0.bin": "38656c60f46f06ed98bbbc8a57b4c45fb8ea4ff5ca2d0f38ad7e90b2514a685b",
+        "task1_recording2_benchmark2_window1.bin": "5c2e3e974aa16f50e9826fa10318998d1abb63182833467e36b8d8935d9d5bba",
+        "task1_recording2_benchmark2_window2.bin": "23241f18c55607c2d61866848e744a614ce43439222324a87ed0b52e683625cf",
+        "task1_recording2_benchmark2_window3.bin": "35359073a0d2ce4416397c0368e5c88025e6458b8e4d8c4407513be11cf58b83"
+      }
+    },
+    {
+      "id": "task1_recording3_benchmark2",
+      "stem": "task1_recording3_benchmark2",
+      "frames": 29,
+      "windows": 5,
+      "coord_max_abs": 0.00010865926742553711,
+      "coord_max_frame": 12,
+      "coord_max_component": 1,
+      "coord_rmse": 3.497679009246565e-05,
+      "angle_p95_deg": 0.007935101929545493,
+      "angle_max_deg": 0.009263754482503142,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0039594173431396484,
+      "score": {
+        "with_silences": {
+          "frames": 29,
+          "fp32_rmsae_deg": 9.527207310219257,
+          "fixed_rmsae_deg": 9.529623265437111,
+          "fp32_acc_pct": 62.06896551724138,
+          "fixed_acc_pct": 62.06896551724138,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0024159552178542043,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 23,
+          "fp32_rmsae_deg": 9.061111327451474,
+          "fixed_rmsae_deg": 9.063270609146612,
+          "fp32_acc_pct": 73.91304347826086,
+          "fixed_acc_pct": 73.91304347826086,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0021592816951372384,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording3_benchmark2_window0.bin": "6e0b7956981582248aa5b1324af7f97d16c2f6859fe1d23e96b86d7438969673",
+        "task1_recording3_benchmark2_window1.bin": "b8e6d5f583ed35eaa962e6c1cf8e3ee6af1a2a9346f10a72f5232ca2c0934421",
+        "task1_recording3_benchmark2_window2.bin": "8281e545b825c5294741623e5c182a2d3d3cd7c5d94e762a705e2c517b47fafe",
+        "task1_recording3_benchmark2_window3.bin": "7ba9537b1412727ab85f738055ab96d50b9f38eee9276f49988a2be195f1c685",
+        "task1_recording3_benchmark2_window4.bin": "fd54dcc34dbb70368b8b1eb7b5de9f8c5503a25ca32e4c65c6a597e8e12eefe2"
+      }
+    },
+    {
+      "id": "task1_recording4_benchmark2",
+      "stem": "task1_recording4_benchmark2",
+      "frames": 38,
+      "windows": 7,
+      "coord_max_abs": 0.00010189414024353027,
+      "coord_max_frame": 29,
+      "coord_max_component": 0,
+      "coord_rmse": 2.5446492082708145e-05,
+      "angle_p95_deg": 0.005363508265864798,
+      "angle_max_deg": 0.007698328562122427,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.003712296485900879,
+      "score": {
+        "with_silences": {
+          "frames": 38,
+          "fp32_rmsae_deg": 6.539151263256188,
+          "fixed_rmsae_deg": 6.539828540062085,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0006772768058969092,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 25,
+          "fp32_rmsae_deg": 6.6024466967051305,
+          "fixed_rmsae_deg": 6.602983058116972,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.000536361411841213,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording4_benchmark2_window0.bin": "5005f0a508355e8d660e9599a638e883561bcc8cff9c8c7dafecb0ef90719190",
+        "task1_recording4_benchmark2_window1.bin": "2b96fb0bc81770eb617761f4f108b842bbb29d80e5d30d3ad61f84614a4230f4",
+        "task1_recording4_benchmark2_window2.bin": "8df057559aec00f7ee462f4e8f6d8c08d8147274b86e2c6c7cd2f008b87a1f65",
+        "task1_recording4_benchmark2_window3.bin": "4045a80dfd0b5fca208d392b747b54036bce6cf49b81cc6a5c32f7433b2d925c",
+        "task1_recording4_benchmark2_window4.bin": "230c5783af27a13baa5d3deaa3e3060935cf521d49c627d784ef84c4190c85b3",
+        "task1_recording4_benchmark2_window5.bin": "16db96d820f954204cbe289cd8ad6aa8fa22ee0d6d2c267f034a3c1e9ad59331",
+        "task1_recording4_benchmark2_window6.bin": "fea68a99da6b3bdac448fc74d2f38301119a183195a3b9ec8593bbbee1d3c8bc"
+      }
+    },
+    {
+      "id": "task1_recording5_benchmark2",
+      "stem": "task1_recording5_benchmark2",
+      "frames": 38,
+      "windows": 7,
+      "coord_max_abs": 0.00014322996139526367,
+      "coord_max_frame": 1,
+      "coord_max_component": 0,
+      "coord_rmse": 4.398910236657024e-05,
+      "angle_p95_deg": 0.008158280394743492,
+      "angle_max_deg": 0.010477567405521034,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0029597878456115723,
+      "score": {
+        "with_silences": {
+          "frames": 38,
+          "fp32_rmsae_deg": 5.839746377767189,
+          "fixed_rmsae_deg": 5.839208958827074,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0005374189401150531,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 27,
+          "fp32_rmsae_deg": 5.783670996879029,
+          "fixed_rmsae_deg": 5.783137104757494,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0005338921215347625,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording5_benchmark2_window0.bin": "870caa02ea69eb51990e3285f6b44ad76ad36480ca15028a6981ebaa0506bde9",
+        "task1_recording5_benchmark2_window1.bin": "4554c8f80ccb995f6a7c6a09a36be20b4abf4343fb66d1f3a0e711b9d9815b8e",
+        "task1_recording5_benchmark2_window2.bin": "1a5ef6c45f85522fecc439e08d71347b951a8ae3b9a9a62a63bb847c92334460",
+        "task1_recording5_benchmark2_window3.bin": "dd8281f4a102c6feb30a956c003f33344f9c00d240bb5a7a9aff70b59332d553",
+        "task1_recording5_benchmark2_window4.bin": "af35f9ba73e2424f8028f19d44be72416ca44ec275dd2ade59c26bc5c5eaaa00",
+        "task1_recording5_benchmark2_window5.bin": "8daaa12fa4542d7eb3c4cbfcd7311ae4042782c15a1efb8df1cc9d122353e710",
+        "task1_recording5_benchmark2_window6.bin": "3b00c33a39f6aae27bf42e66b2f5bcf5b09eaf7366b5ab1ae035ea990c0f3b6f"
+      }
+    },
+    {
+      "id": "task1_recording6_benchmark2",
+      "stem": "task1_recording6_benchmark2",
+      "frames": 41,
+      "windows": 7,
+      "coord_max_abs": 8.095800876617432e-05,
+      "coord_max_frame": 22,
+      "coord_max_component": 0,
+      "coord_rmse": 3.194683245454552e-05,
+      "angle_p95_deg": 0.0060814486807630646,
+      "angle_max_deg": 0.007956809555558393,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.003089427947998047,
+      "score": {
+        "with_silences": {
+          "frames": 41,
+          "fp32_rmsae_deg": 5.094397750252989,
+          "fixed_rmsae_deg": 5.09306822810881,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0013295221441795846,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 25,
+          "fp32_rmsae_deg": 4.921931810204204,
+          "fixed_rmsae_deg": 4.921382007225718,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.000549802978485836,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording6_benchmark2_window0.bin": "452792ad6223f70085bdb38d4b7cf0be25788c91cd88b26d9350cf090e719ec5",
+        "task1_recording6_benchmark2_window1.bin": "94108fcc744ca2ec8bf6b32a01c77eb318add2ac178bbe0ccbc2734fa757f471",
+        "task1_recording6_benchmark2_window2.bin": "aadcde385422dbf00188e9760e14d914b70c75f507383956133ca2643b0d3674",
+        "task1_recording6_benchmark2_window3.bin": "b9e0353fbe1f47b2b43a22559e65e3ef2f973b7fd61e79452ba3d895af65bcd2",
+        "task1_recording6_benchmark2_window4.bin": "75c9c9be7089a69780a719189d1cf9bc85887684219f82719df63ba358157f25",
+        "task1_recording6_benchmark2_window5.bin": "0395ce33f410dee07de4447199a78387d1b2e5482dae01e1300cdbcf4ecb478f",
+        "task1_recording6_benchmark2_window6.bin": "8eb1815f5a736760bda5c9527350de18bdfc73516c57e18b88236e756d6b948d"
+      }
+    },
+    {
+      "id": "task1_recording7_benchmark2",
+      "stem": "task1_recording7_benchmark2",
+      "frames": 29,
+      "windows": 5,
+      "coord_max_abs": 8.621439337730408e-05,
+      "coord_max_frame": 28,
+      "coord_max_component": 2,
+      "coord_rmse": 3.9886547018664026e-05,
+      "angle_p95_deg": 0.00684249041936602,
+      "angle_max_deg": 0.0072001192083410515,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0032001733779907227,
+      "score": {
+        "with_silences": {
+          "frames": 29,
+          "fp32_rmsae_deg": 6.1366642498752375,
+          "fixed_rmsae_deg": 6.133616308296201,
+          "fp32_acc_pct": 86.20689655172413,
+          "fixed_acc_pct": 86.20689655172413,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0030479415790365394,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 20,
+          "fp32_rmsae_deg": 6.906034163399698,
+          "fixed_rmsae_deg": 6.903191078572744,
+          "fp32_acc_pct": 80.0,
+          "fixed_acc_pct": 80.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0028430848269538345,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording7_benchmark2_window0.bin": "386d949a962a97b37723ace2e6e910582122a08385db1bf060a0952d84e15fc8",
+        "task1_recording7_benchmark2_window1.bin": "78ecd18e8eefee17a83f2666c2b0dc9954ac6b8a876b8d12cb120d5cda9f5ceb",
+        "task1_recording7_benchmark2_window2.bin": "e8a7dd775a3787992951e8a6ac38ecaa9153faf4b6544762a222b09ad44330c5",
+        "task1_recording7_benchmark2_window3.bin": "254dd7e8f91398c421160058e8ca63d47d51730b0e236f934ba96060a3e23fed",
+        "task1_recording7_benchmark2_window4.bin": "59768bb91abf5c3f95e9aeb80e486e094a0aef4a1ffde6e8912507b165ec7afe"
+      }
+    },
+    {
+      "id": "task1_recording8_benchmark2",
+      "stem": "task1_recording8_benchmark2",
+      "frames": 11,
+      "windows": 2,
+      "coord_max_abs": 7.033348083496094e-05,
+      "coord_max_frame": 6,
+      "coord_max_component": 1,
+      "coord_rmse": 3.3667088943044046e-05,
+      "angle_p95_deg": 0.005248090565369137,
+      "angle_max_deg": 0.005506698473714874,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.002425670623779297,
+      "score": {
+        "with_silences": {
+          "frames": 11,
+          "fp32_rmsae_deg": 6.432401060209871,
+          "fixed_rmsae_deg": 6.434122399145258,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0017213389353862851,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 7,
+          "fp32_rmsae_deg": 7.106584261913451,
+          "fixed_rmsae_deg": 7.108068642126074,
+          "fp32_acc_pct": 100.0,
+          "fixed_acc_pct": 100.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0014843802126236483,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording8_benchmark2_window0.bin": "3cf7f20554c82467b68a891390d274dc39663eadfc5af0b2eea1c38e7b3d0754",
+        "task1_recording8_benchmark2_window1.bin": "b424c65f7494c402e8d1fbec7fa2c2a936a88c6b1b5905ecbee7fff715b8f56c"
+      }
+    },
+    {
+      "id": "task1_recording9_benchmark2",
+      "stem": "task1_recording9_benchmark2",
+      "frames": 25,
+      "windows": 5,
+      "coord_max_abs": 0.0001128464937210083,
+      "coord_max_frame": 16,
+      "coord_max_component": 0,
+      "coord_rmse": 3.1048015933646755e-05,
+      "angle_p95_deg": 0.005293683392571255,
+      "angle_max_deg": 0.00842878527592386,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0035458803176879883,
+      "score": {
+        "with_silences": {
+          "frames": 25,
+          "fp32_rmsae_deg": 8.717275006140687,
+          "fixed_rmsae_deg": 8.718741979474398,
+          "fp32_acc_pct": 80.0,
+          "fixed_acc_pct": 80.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0014669733337111523,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 19,
+          "fp32_rmsae_deg": 8.927569124454402,
+          "fixed_rmsae_deg": 8.929160660153617,
+          "fp32_acc_pct": 73.68421052631578,
+          "fixed_acc_pct": 73.68421052631578,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0015915356992142193,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task1_recording9_benchmark2_window0.bin": "7e9d67128ca80ec0eaaf7cd782fd7340256c1305d77c83f5a931b0c085bce333",
+        "task1_recording9_benchmark2_window1.bin": "28180c65d448bbfe9fae7566ff2056e7e4de47dc184590cdaa6ea2cf38e70f05",
+        "task1_recording9_benchmark2_window2.bin": "4de20acc3088575144c8126ca41915a81e173344ea7b151d357bd8acde972dbf",
+        "task1_recording9_benchmark2_window3.bin": "e24e7e5b7c334d43349ecfeb655e0680ec618e7f2ceafdf33c8f505fa10184a0",
+        "task1_recording9_benchmark2_window4.bin": "a752dbb381f56c7d0544c60e01284f895eedc14c3c5d548c627a5a754a584cc2"
+      }
+    },
+    {
+      "id": "task3_recording1_benchmark2",
+      "stem": "task3_recording1_benchmark2",
+      "frames": 103,
+      "windows": 18,
+      "coord_max_abs": 0.00010374188423156738,
+      "coord_max_frame": 56,
+      "coord_max_component": 0,
+      "coord_rmse": 3.8302616836881846e-05,
+      "angle_p95_deg": 0.0076079458357719044,
+      "angle_max_deg": 0.008961894667616264,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.004239857196807861,
+      "score": {
+        "with_silences": {
+          "frames": 103,
+          "fp32_rmsae_deg": 9.004483363424137,
+          "fixed_rmsae_deg": 9.004922059139638,
+          "fp32_acc_pct": 79.6116504854369,
+          "fixed_acc_pct": 79.6116504854369,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0004386957155002591,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 51,
+          "fp32_rmsae_deg": 7.543978500126692,
+          "fixed_rmsae_deg": 7.543433244853477,
+          "fp32_acc_pct": 82.35294117647058,
+          "fixed_acc_pct": 82.35294117647058,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0005452552732148064,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task3_recording1_benchmark2_window0.bin": "eaa8117add2dce5cbc0762ce9b46387f03c1f1ecde00f2e79c1e62bfaeaaea85",
+        "task3_recording1_benchmark2_window1.bin": "8f76226240d99a97b62d6641c783fb8188e553a53b1da9369418afcb6cdabd60",
+        "task3_recording1_benchmark2_window2.bin": "2e98490cccbf9156514314905667145370f79f002323cb5f57c7bbce10687c59",
+        "task3_recording1_benchmark2_window3.bin": "9e8b14a9f1b3c25c2473a8a18844963dd0d062cb0d757436b2d3a81db521c403",
+        "task3_recording1_benchmark2_window4.bin": "5eb814c7481124b00556b56a739ca8182861c12e31959c5aecfca932082e833b",
+        "task3_recording1_benchmark2_window5.bin": "82d3b2e5dcb15c6e82f546911f9d4ea7b26e54aeea8d51e44a12e4a2ec7d957d",
+        "task3_recording1_benchmark2_window6.bin": "3ac1b026e0221c9bbfc8a0c15803048fd1a9f9fda9e7d7d67c8f25be8fef7a50",
+        "task3_recording1_benchmark2_window7.bin": "4d43253be116de5db62d004ac90112fa7e2f135ff09351651b52238649d9763b",
+        "task3_recording1_benchmark2_window8.bin": "8ac6aafe34cd44f87340d703e95ea3e00aea05a4afb04aa81c6f28627d6b453c",
+        "task3_recording1_benchmark2_window9.bin": "743278da43c852e2209df1693254d227c26083259e7dcc694b131680b118548c",
+        "task3_recording1_benchmark2_window10.bin": "b31758023438e82af465d828f8f3887a48695df7e5a6dd9b122bb9b870d5cf12",
+        "task3_recording1_benchmark2_window11.bin": "b55eb279a3c967165f2d236448ad4a41884decef0431d90d9ea0ac7ea777852e",
+        "task3_recording1_benchmark2_window12.bin": "3fc20c19ba3788571de63315ffbca13cb09d4b9e539371ef36bfbbf68e1da701",
+        "task3_recording1_benchmark2_window13.bin": "95fca658b758527e7633ddddda4e84282505b8da17fd5af2a8fba687d1baf909",
+        "task3_recording1_benchmark2_window14.bin": "e43687b686362d25503e16f4922efdd8d5ba0f07382958a695d71ee55792ea29",
+        "task3_recording1_benchmark2_window15.bin": "5ff5616110d4ef5c02e46a4d6c3793fe1de4e9d584eae8a89ab83424d14035fc",
+        "task3_recording1_benchmark2_window16.bin": "bf6acfabf602924f485c4bc68993bde75aeeca9a3ade648b122fbb96aed38a2a",
+        "task3_recording1_benchmark2_window17.bin": "bed49f24a1915645cc2437ac3fea2871cb25890e120ffa602978e732b3e8b910"
+      }
+    },
+    {
+      "id": "task3_recording2_benchmark2",
+      "stem": "task3_recording2_benchmark2",
+      "frames": 100,
+      "windows": 17,
+      "coord_max_abs": 0.00015117228031158447,
+      "coord_max_frame": 39,
+      "coord_max_component": 0,
+      "coord_rmse": 3.9671035390526806e-05,
+      "angle_p95_deg": 0.008293521817178505,
+      "angle_max_deg": 0.012363891900022244,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.005316972732543945,
+      "score": {
+        "with_silences": {
+          "frames": 100,
+          "fp32_rmsae_deg": 16.397401963473413,
+          "fixed_rmsae_deg": 16.39676279858968,
+          "fp32_acc_pct": 60.0,
+          "fixed_acc_pct": 60.0,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0006391648837329456,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 34,
+          "fp32_rmsae_deg": 8.965052799443983,
+          "fixed_rmsae_deg": 8.964544695462873,
+          "fp32_acc_pct": 76.47058823529412,
+          "fixed_acc_pct": 76.47058823529412,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0005081039811098975,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task3_recording2_benchmark2_window0.bin": "ed673a81a62edcb64a6b99adce8619ee86649a3fa4a65a2de3bdfa253f332e54",
+        "task3_recording2_benchmark2_window1.bin": "6b4f1ac23089211e3aa1ac02173308a3614468b99145c9a627688d02f6b64538",
+        "task3_recording2_benchmark2_window2.bin": "818003fe997954739369e83887b931cf0e7ba0bf3c80e0cc772a4f482acb909f",
+        "task3_recording2_benchmark2_window3.bin": "a5442b1327a71320b342d71d213d2901cdde052f6045d3fbdd35c541d8da7176",
+        "task3_recording2_benchmark2_window4.bin": "fd8c290b2b9fd18af05883b67c9c5d02d9954070f3e1898d8dc4ab1b1d7c3447",
+        "task3_recording2_benchmark2_window5.bin": "f0050b5d6c5810643c2863c87bc9a4738b4df6c4546bbb1fef4209ea8df36f80",
+        "task3_recording2_benchmark2_window6.bin": "a98ec6b060ffd4d6eb20482614cfa4765e380e6440db992cb14095adeb44b166",
+        "task3_recording2_benchmark2_window7.bin": "bbedd9ffa54698efa6dc8ce9e1b1133eaccd4516fc795569a94c058c08697ff1",
+        "task3_recording2_benchmark2_window8.bin": "4189709cc2ea78aa6e960fa1e5fa9ba53342a1be53afa53c22befd0f33743287",
+        "task3_recording2_benchmark2_window9.bin": "46fd5a09c52c13440d0993ffc1b42a3f5cd697b69dd496d41e39edf5a67d22cc",
+        "task3_recording2_benchmark2_window10.bin": "884c0f285d7b3d19242efac0fc66faae2d38139b6eddb89de6900ce1e5e96efb",
+        "task3_recording2_benchmark2_window11.bin": "bebd5176db3783a3f6d746adb6ec9fa5770e4dc4df43d58ef14d4af05d9bcba2",
+        "task3_recording2_benchmark2_window12.bin": "b1cdad264a64308ce3d0212fbab8e605af9fb822fafc257055e37f0e908cdc2b",
+        "task3_recording2_benchmark2_window13.bin": "09dda40b93f56fc23e4b4122d19681e56fe2121d19c7eb448564316f62a4709b",
+        "task3_recording2_benchmark2_window14.bin": "ebe9cfdc5e4b83fd43d5a5f02d6f58aa6164cb18734a96f681b60cec1c4f1e55",
+        "task3_recording2_benchmark2_window15.bin": "eacd00f84435ee29d964f01df700950d8393c221bbdcd24b995fbe38b9736454",
+        "task3_recording2_benchmark2_window16.bin": "39ac50a65ffae37576700502b6ac8fc7a3d5b01900649def89bc198c8060b044"
+      }
+    },
+    {
+      "id": "task3_recording4_benchmark2",
+      "stem": "task3_recording4_benchmark2",
+      "frames": 116,
+      "windows": 20,
+      "coord_max_abs": 0.00017595291137695312,
+      "coord_max_frame": 107,
+      "coord_max_component": 2,
+      "coord_rmse": 3.775570416460658e-05,
+      "angle_p95_deg": 0.007654518977271946,
+      "angle_max_deg": 0.015860505076217744,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0046885013580322266,
+      "score": {
+        "with_silences": {
+          "frames": 116,
+          "fp32_rmsae_deg": 7.880276826034338,
+          "fixed_rmsae_deg": 7.879763480328099,
+          "fp32_acc_pct": 82.75862068965517,
+          "fixed_acc_pct": 82.75862068965517,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.0005133457062393987,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 82,
+          "fp32_rmsae_deg": 6.982271565109929,
+          "fixed_rmsae_deg": 6.982018287007518,
+          "fp32_acc_pct": 86.58536585365853,
+          "fixed_acc_pct": 86.58536585365853,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": -0.00025327810241115856,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task3_recording4_benchmark2_window0.bin": "478d7fe6823ddf7bc4ae797629889a0e37c227ff4fb2ff5db5aaa1433fac41f4",
+        "task3_recording4_benchmark2_window1.bin": "a679e469c18b303b847272939c2951b6189b131a3ac6ba853d43f528bd28fa30",
+        "task3_recording4_benchmark2_window2.bin": "e75a4db5c87e90384502b2b65658c70c120aba79d13a8d393f231e8a1e84eca9",
+        "task3_recording4_benchmark2_window3.bin": "68e677f01617c568eeef5fdfbcbb97a7b2a702da0e3ec58720a5f4af4cc2a3ea",
+        "task3_recording4_benchmark2_window4.bin": "7a052346aca5a7be880242750e5d8904b47a2ae61889b2e9af84a73be1f15472",
+        "task3_recording4_benchmark2_window5.bin": "82c82faa1cc83041461e4fe8cadf2c7693c38433fcc4cf1a86746f2a9d009fc4",
+        "task3_recording4_benchmark2_window6.bin": "abaf1d6f6207a1e08c485a5606365b5a0dd234eb320639e0940e5bf6f778ea22",
+        "task3_recording4_benchmark2_window7.bin": "85450fc98c10f80dc12cf80b265d9868e52de1756e5a1beba46256ee4a58d8ce",
+        "task3_recording4_benchmark2_window8.bin": "42ef4db2299964cfef634ef0987fb26d581aadef6c88fc7cf57ece7fcc156bd7",
+        "task3_recording4_benchmark2_window9.bin": "1070006deb14405b177d50fcb2fcb6dc2b4e1ac395b7e7ad7099cf364a814508",
+        "task3_recording4_benchmark2_window10.bin": "c4a209d6db429c0ff841006079629a2c33a616645f536b719cb7dd51767c6922",
+        "task3_recording4_benchmark2_window11.bin": "e65a2d64d9e88bce5ba620edf9f6d4b8eb87b1c523c84b5f85fad805694a8b10",
+        "task3_recording4_benchmark2_window12.bin": "5c263bbd791fc1a54cfa5764bd894d5f2f93cb9abf59705fe4611ca9a58c6320",
+        "task3_recording4_benchmark2_window13.bin": "1d0b644e0aad59d6ef47e13f6e822646b222c4f0c42333a1ac31b099bfdc7fb0",
+        "task3_recording4_benchmark2_window14.bin": "74e50aa016d11b784a981de06ea93cf0cf783fd676c19c2a0001cfdbd1aa88eb",
+        "task3_recording4_benchmark2_window15.bin": "59f298ce0906a889987bf1a604c9e92c573dffb7036e2f6981d58d6a9b1a8fa2",
+        "task3_recording4_benchmark2_window16.bin": "838f94674fc6c4b9ab7f63003d75552f36de374ef77e9c0e6074b851f87d268e",
+        "task3_recording4_benchmark2_window17.bin": "df0f27576baf8f5bdf8efeff10e0b75fb644a0282479f41033aa9e3560e50e82",
+        "task3_recording4_benchmark2_window18.bin": "47d0a8f8e410f0636d477f1cc7ac64a4333e694e2a74492974f1864c81d513b2",
+        "task3_recording4_benchmark2_window19.bin": "01e81210ea11befc4b0da88e3f462c936a950109625de1a92e706767144d4798"
+      }
+    },
+    {
+      "id": "task3_recording5_benchmark2",
+      "stem": "task3_recording5_benchmark2",
+      "frames": 86,
+      "windows": 15,
+      "coord_max_abs": 0.00015473365783691406,
+      "coord_max_frame": 67,
+      "coord_max_component": 0,
+      "coord_rmse": 4.112908635724143e-05,
+      "angle_p95_deg": 0.008189711949017037,
+      "angle_max_deg": 0.011990055269236107,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0036040544509887695,
+      "score": {
+        "with_silences": {
+          "frames": 86,
+          "fp32_rmsae_deg": 6.451491686569005,
+          "fixed_rmsae_deg": 6.451804588949547,
+          "fp32_acc_pct": 88.37209302325581,
+          "fixed_acc_pct": 88.37209302325581,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0003129023805419351,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 52,
+          "fp32_rmsae_deg": 6.382161233747591,
+          "fixed_rmsae_deg": 6.382558004367102,
+          "fp32_acc_pct": 92.3076923076923,
+          "fixed_acc_pct": 92.3076923076923,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.00039677061951071124,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task3_recording5_benchmark2_window0.bin": "16402c3adbb01439ab2a6f9e0bae4d48da3621f490cbf3c31bb52133aa320547",
+        "task3_recording5_benchmark2_window1.bin": "6c15f64065bd46fa5af1670a193d6216581e302628cc86786181438d009b3562",
+        "task3_recording5_benchmark2_window2.bin": "7315075248a17cef6c90c505dd67d475ed9c4786bbb9d6d952f1be1c053d0db6",
+        "task3_recording5_benchmark2_window3.bin": "c21c65f960c535cd217aba4b3518c6d4369562044889b15acfb80591f7072438",
+        "task3_recording5_benchmark2_window4.bin": "fb9a94ccf442738a45956b2dcc771ec311f213a453e4acbbcb0f8950a2935e4e",
+        "task3_recording5_benchmark2_window5.bin": "36b5fb7278d2ebbc893015b8788d48316b8224936c3a4b01e44afe7d7f13929b",
+        "task3_recording5_benchmark2_window6.bin": "7eb3e69da3820e022e48827b4152d8dce79b596a32c26985798eba15053a662a",
+        "task3_recording5_benchmark2_window7.bin": "2370d5e6c9199a62dded95be94315c3cd2becf08a74bbb566ab45839b97fa2de",
+        "task3_recording5_benchmark2_window8.bin": "ec7f3ebe561a360d43649cb2b2f0badbf729ca176cf788cb1beb66b50b5a63fc",
+        "task3_recording5_benchmark2_window9.bin": "af94351382e01193e1901a7df5f7b89fc77567a2b2de294962462bb60dc1da19",
+        "task3_recording5_benchmark2_window10.bin": "ed737f78a391fdea96a0e4ddf6d3124b54b0417fa264fb219ce4f7dafe2f5587",
+        "task3_recording5_benchmark2_window11.bin": "c61cec59a5b82ba32fdc9427b1b2526eb7cfb04395b46a287eecddfeaf26bdaf",
+        "task3_recording5_benchmark2_window12.bin": "71dd70815f57722bb4bbaaad49357872357dd886d16015d67403d31fb7ee2e06",
+        "task3_recording5_benchmark2_window13.bin": "1b554bdb42e902c080c4c11e22cb5243e403a2b42e802712aa1f4b0a192f6431",
+        "task3_recording5_benchmark2_window14.bin": "1766e83babf3287a320543ca19be78f58b93f8ba28b53fb0ce3389086d53adc5"
+      }
+    },
+    {
+      "id": "task5_recording2_benchmark2",
+      "stem": "task5_recording2_benchmark2",
+      "frames": 195,
+      "windows": 33,
+      "coord_max_abs": 0.00014418736100196838,
+      "coord_max_frame": 120,
+      "coord_max_component": 0,
+      "coord_rmse": 4.554705500454917e-05,
+      "angle_p95_deg": 0.009204861608452028,
+      "angle_max_deg": 0.011383427699738055,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.003991365432739258,
+      "score": {
+        "with_silences": {
+          "frames": 195,
+          "fp32_rmsae_deg": 10.006293038261559,
+          "fixed_rmsae_deg": 10.007974006794353,
+          "fp32_acc_pct": 65.64102564102564,
+          "fixed_acc_pct": 65.64102564102564,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0016809685327938695,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 114,
+          "fp32_rmsae_deg": 8.48499933106296,
+          "fixed_rmsae_deg": 8.486900546436205,
+          "fp32_acc_pct": 71.9298245614035,
+          "fixed_acc_pct": 71.9298245614035,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0019012153732447246,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task5_recording2_benchmark2_window0.bin": "57491a0df63d38bc224a445105b0f80bd88850c7e20a2d2e5778b898d22923ab",
+        "task5_recording2_benchmark2_window1.bin": "889a0cfff06a3b96e4979cbdb57f336b25e4a2bcd627a2288823c714b823a234",
+        "task5_recording2_benchmark2_window2.bin": "a3d52a920f3edcb77fafbb5e29a3957c3d8be6746824b3e695c9491104b016f8",
+        "task5_recording2_benchmark2_window3.bin": "4773d837cdb88a1812bc716a6eff54690e03e3c86c0105910cf3bcf3af6d06c4",
+        "task5_recording2_benchmark2_window4.bin": "b6c4f7b2aacd33b7045b026c61a139a540a909c8fd36d597c9b99ab40227a7e8",
+        "task5_recording2_benchmark2_window5.bin": "f13c8258c0a49be26b21f41bf65d31024539da47a9df1fbc8b215e00b2e92f9a",
+        "task5_recording2_benchmark2_window6.bin": "45fcd01fa2f59892a29afc695d52ecbc7ef4db7e2830a693346473c49e5ef67c",
+        "task5_recording2_benchmark2_window7.bin": "d90e2421fdb08c77641914fd4c067c5382efa34403a4105af71c05659d77b5d7",
+        "task5_recording2_benchmark2_window8.bin": "bb4ccb6326a38cced2af483a6a0a2ad7108862b38324e59a78b76bf64b7440ec",
+        "task5_recording2_benchmark2_window9.bin": "a398bcfbd158bfdfcbeb191cbf93c08a778de0caf061200a1239b243de6e1af1",
+        "task5_recording2_benchmark2_window10.bin": "d07402af6494f53f247cac22d2452c2d19d2fa27f2129a156eec3ebcc5a00072",
+        "task5_recording2_benchmark2_window11.bin": "77c183da2d26193f00a6bc4e7c1369aabff45f37c75ac77e986a8ce184b20809",
+        "task5_recording2_benchmark2_window12.bin": "187c28ea6bc397bd6b1d03fd46152ed2b27bf3001c164581d270fb694e3a5eb9",
+        "task5_recording2_benchmark2_window13.bin": "bb340e7d3f6432836d5cdaf37f715f3d74ad55e7b1b939f0bef08a781709e569",
+        "task5_recording2_benchmark2_window14.bin": "b5a08704655746f0520bc3f753e5c934eaece0f4d69970830611aeac10d3ad42",
+        "task5_recording2_benchmark2_window15.bin": "22d8a01f2b693d95d259bd1ef67adad8dc820739cdb98348547cc44e9025a113",
+        "task5_recording2_benchmark2_window16.bin": "a6ba8793bf72e32c8b2f97846f2df865c02450bdff77f8c6bb65e2c33960b45a",
+        "task5_recording2_benchmark2_window17.bin": "c1386b17d62caef11ea454d52d404ede9b29377d1f5e4b4342d46ec5aafc70c1",
+        "task5_recording2_benchmark2_window18.bin": "b72e57d39ab830d64a863e15dfcbf4dc70fd50cd3b5f5245e1a446d01bf58288",
+        "task5_recording2_benchmark2_window19.bin": "c44d73a9a4e2996685e814605ca7b98a08fb6ec701c13c143ff97173323422fa",
+        "task5_recording2_benchmark2_window20.bin": "ddeb9b8161d019170399dba73b0552dd2ae848ea4189679928b10809a2d4fe0d",
+        "task5_recording2_benchmark2_window21.bin": "9d177bfca5484ec712e3048aae32c5182f9610b348dd5b18a95951b19ee36ff0",
+        "task5_recording2_benchmark2_window22.bin": "17b8f08acf9b92ad36b1efe9eb29ac3aa3f727421fe1a8f6f0d55ac95096b806",
+        "task5_recording2_benchmark2_window23.bin": "90e719e703acee5662a2fa87be2f51b959d81253601fb61c76fe4b0483932fbb",
+        "task5_recording2_benchmark2_window24.bin": "94e2925aa1d1fb027e8d0b9d970be0dfb90a5fc72f20155630a9e77602f1637d",
+        "task5_recording2_benchmark2_window25.bin": "1efbd8334c1e5b82e6c858e2d22349ca85e2bcc0da356f2bf8b4a5183a7fbf14",
+        "task5_recording2_benchmark2_window26.bin": "03df9086cbc680eb67096bfb1fef8ad2a7f9ce438963b5c9552f7fa2a49d54f3",
+        "task5_recording2_benchmark2_window27.bin": "2a63c3e6d14b11edddc1f1be392af1dcc85351a5bd367d85d8ae1d3a3b4f25b4",
+        "task5_recording2_benchmark2_window28.bin": "81daffe35cd55e35ca8fdf7e62eedb05056e64e9c809e333539eb7728337a4e7",
+        "task5_recording2_benchmark2_window29.bin": "de8d71e872ebda6dbe4e9ba5924fdf3b8c2d8df27250fd75efb1d92eea571170",
+        "task5_recording2_benchmark2_window30.bin": "18aa8ad839b4bc203d96d8c26fa9a9b9fd8b1693ad2288a65de244bbe401b545",
+        "task5_recording2_benchmark2_window31.bin": "5267850435b2188fbc0db1695406f65661f9974f73e20b8222426d7be5693052",
+        "task5_recording2_benchmark2_window32.bin": "dee6b0113be1fd394385856ba074ef0547351a9c48fc077d5de5ce8b9b95c120"
+      }
+    },
+    {
+      "id": "task5_recording3_benchmark2",
+      "stem": "task5_recording3_benchmark2",
+      "frames": 242,
+      "windows": 41,
+      "coord_max_abs": 0.00016382336616516113,
+      "coord_max_frame": 198,
+      "coord_max_component": 2,
+      "coord_rmse": 3.974851375360516e-05,
+      "angle_p95_deg": 0.007919959304320592,
+      "angle_max_deg": 0.014270373174449055,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.003857135772705078,
+      "score": {
+        "with_silences": {
+          "frames": 242,
+          "fp32_rmsae_deg": 13.27716593223325,
+          "fixed_rmsae_deg": 13.277192764620072,
+          "fp32_acc_pct": 72.72727272727273,
+          "fixed_acc_pct": 72.72727272727273,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 2.683238682088529e-05,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 128,
+          "fp32_rmsae_deg": 7.710540738544258,
+          "fixed_rmsae_deg": 7.710671634492122,
+          "fp32_acc_pct": 83.59375,
+          "fixed_acc_pct": 83.59375,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.00013089594786386272,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task5_recording3_benchmark2_window0.bin": "e2334f18883de5847ca3fba6ce4166d74ea443a397cd612be11237a2056ba999",
+        "task5_recording3_benchmark2_window1.bin": "0dedfc8f4eb8b9ff3dff96818595122efa7cedd3958e8d2ca8ec984783175b1e",
+        "task5_recording3_benchmark2_window2.bin": "6dd8b78e90c4ffe6c3502c5e8ca3dafb1cddadec88cad4252199dc5e9a50280a",
+        "task5_recording3_benchmark2_window3.bin": "9797ae4a22b7305e2b487c73ed3dbab71c5c58b8f68de6bb3007f8bd04fc64d7",
+        "task5_recording3_benchmark2_window4.bin": "f901faae77141a0accce06de8e25b49b6a3241db1065eb4bc5a8c837b353c1d1",
+        "task5_recording3_benchmark2_window5.bin": "0cba2a93585611acb70145174637d6bcec83c513a3f5d17e1a0e824b9493b57c",
+        "task5_recording3_benchmark2_window6.bin": "102b3165026ed26ec756a8a4891a8472e507cc6a9be2f3a4c3b2299d49edca0c",
+        "task5_recording3_benchmark2_window7.bin": "74651a7f90fb62417c0b874790cb08c1daf8988d9f91d7d8d908b8e720b43ac9",
+        "task5_recording3_benchmark2_window8.bin": "7443e2ca6bb2034365a293fe917ef57799343acc7e10d3e28b68d801319b254d",
+        "task5_recording3_benchmark2_window9.bin": "5fee4f8258983cb3ecd270e3a67f3e55f9093759911e8b7c0b890dbd9e7da3b9",
+        "task5_recording3_benchmark2_window10.bin": "5acd4d357bb3540f3d9cf987854e56056c0b1ba1b569ca98e6faeb3b7cc56175",
+        "task5_recording3_benchmark2_window11.bin": "371b4800b2be8899ba090eda742525541c88349451550c294c975a0c429bba37",
+        "task5_recording3_benchmark2_window12.bin": "2472abfaf8bd5d566862ea72c2e7fd78ec2b23506d3e64a824846da255f8dd1a",
+        "task5_recording3_benchmark2_window13.bin": "68f66ad6a2d39f30ae7f3d5a0306f1aae594dcc8063290ab4d9e581a8a1b5714",
+        "task5_recording3_benchmark2_window14.bin": "dda919a80eb5ac02d090adeb19f0d10ac64a908fad4eb2b664812b7c9564ec11",
+        "task5_recording3_benchmark2_window15.bin": "8375852460388c075f1564cb2a02d96c1633de6b60ec77a6090925ab79ce60fd",
+        "task5_recording3_benchmark2_window16.bin": "80dc899e7adc001dc1d9fd8f5d52e5aa49c3aaae5f4cf4cf854f58a104868140",
+        "task5_recording3_benchmark2_window17.bin": "8fd1844f1c90704a50ffe9244737b9e0bd925a794da052e978798deeb723aedd",
+        "task5_recording3_benchmark2_window18.bin": "00de256c5d5552d484da5ba8dedf263c63f0c168e2a0bfde0db8328446cb9c82",
+        "task5_recording3_benchmark2_window19.bin": "ae8dc57ade17ce1a93737348bc80a252fc003562a201d121d35deeece6f4fa12",
+        "task5_recording3_benchmark2_window20.bin": "8f7fc01aea261fb6a4e16cd2c3a9323d7863c3e62d2873a6f87e19b8d6e54abc",
+        "task5_recording3_benchmark2_window21.bin": "66155122ddc4fc4fdce6f7cf77ab290010fb7dbc451b00d103c226c096d4e518",
+        "task5_recording3_benchmark2_window22.bin": "0ddaf3e7ac97dcd6a3dc88703fde54f0e54157b36acd7685ec12322f987f73df",
+        "task5_recording3_benchmark2_window23.bin": "0bad88d6d6a4a0e44f732a350db43643548306c3ceaa8ae0c8b496526340a9a3",
+        "task5_recording3_benchmark2_window24.bin": "70031eceae8942756783595b2bdd9a9fefabd27716a4475c29bcf0ee99f50e9d",
+        "task5_recording3_benchmark2_window25.bin": "926f0b9e6c01a06c75a2cf8c7c4966ca6b09b1078752ed2b048e54b18f811ea6",
+        "task5_recording3_benchmark2_window26.bin": "f29cfaff3adca8a6d1db774038d2b2e93064a62da107cdb139bcf895b4bb3e85",
+        "task5_recording3_benchmark2_window27.bin": "d449031199f374572e3b1682ca573cf561c7157965830da00f3fb39b21696a22",
+        "task5_recording3_benchmark2_window28.bin": "3429324ae1ebc66ad6875f9a1386567bee982fac3050c930ed122be5235abdc7",
+        "task5_recording3_benchmark2_window29.bin": "f48f007d023f56eeedabc65ccac494d376d37d6424847d04aedef63485a2ceda",
+        "task5_recording3_benchmark2_window30.bin": "62cef62a42030da5817f849a898863bfb2a436f079099c696d08ab5a4bdfc2f9",
+        "task5_recording3_benchmark2_window31.bin": "88950329ba40879c1375bbf51b887d686ed64164095341e2249c5d5083e9497a",
+        "task5_recording3_benchmark2_window32.bin": "9f14bbfe4dd2ebd19958aac24fdbb219f3ddb558f8756f013a0fe81aa71afd5d",
+        "task5_recording3_benchmark2_window33.bin": "f85ea56c970f3fb6ae7972fdc33a098235e40438ba91f5f4ae0ab924a5a31ee7",
+        "task5_recording3_benchmark2_window34.bin": "04fa8bfdeb43d085c74acb7c5105915e5326231495da2c3c65d0c57f8ec1a922",
+        "task5_recording3_benchmark2_window35.bin": "357b4d80e18ef1851076c2301a5d7d34f5d3fa44fb9f2c2f8014e79a2c3720f3",
+        "task5_recording3_benchmark2_window36.bin": "851a52f79545d5ef8ca6a2c75eba912487652485510d8637e09b03a2e3d505b0",
+        "task5_recording3_benchmark2_window37.bin": "3bbdee378413ceaec18efb22b4825274ee568f7b2fe897f7bf9c5e0a640fb29d",
+        "task5_recording3_benchmark2_window38.bin": "9a23e975361c0e311f6122188dee92f43ad03bb9e44143856cb0323dbd6b9912",
+        "task5_recording3_benchmark2_window39.bin": "be16612cc20b3fa28247952b9961ec680d030f7c0bc1f294dc86d9b83950f62d",
+        "task5_recording3_benchmark2_window40.bin": "0423339f408b97853de0e562ebfe836580124a13c5cbb636cf317d0150d4310b"
+      }
+    },
+    {
+      "id": "task5_recording4_benchmark2",
+      "stem": "task5_recording4_benchmark2",
+      "frames": 244,
+      "windows": 41,
+      "coord_max_abs": 0.00011774897575378418,
+      "coord_max_frame": 177,
+      "coord_max_component": 0,
+      "coord_rmse": 4.085312218961056e-05,
+      "angle_p95_deg": 0.007865562621752009,
+      "angle_max_deg": 0.010207525574973514,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0040253400802612305,
+      "score": {
+        "with_silences": {
+          "frames": 244,
+          "fp32_rmsae_deg": 9.172097738352498,
+          "fixed_rmsae_deg": 9.173371857724868,
+          "fp32_acc_pct": 79.50819672131148,
+          "fixed_acc_pct": 79.50819672131148,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.0012741193723702082,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 143,
+          "fp32_rmsae_deg": 7.211740638219045,
+          "fixed_rmsae_deg": 7.213271225672623,
+          "fp32_acc_pct": 90.20979020979021,
+          "fixed_acc_pct": 90.20979020979021,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.001530587453577148,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task5_recording4_benchmark2_window0.bin": "9e3abb3cc7be851d25e006b87a93723abc9edec533dac45e6d164cf3f0927a51",
+        "task5_recording4_benchmark2_window1.bin": "bb137af69f945d310e0272dc387639fd69fed8bdf020d70e7e98964a48b8aaf8",
+        "task5_recording4_benchmark2_window2.bin": "88f1e80d528ecdf7f4726a8916de73e10196362e114269dd583561d6d1b42b64",
+        "task5_recording4_benchmark2_window3.bin": "fdc3b4e2db35f9cc30cd9c2526398fef8d7e954924ba4d2237ee96d500288ddd",
+        "task5_recording4_benchmark2_window4.bin": "8e803c6569cfe7e57eaa0d09808fd80a268b17d9fd972f61f146cbb00e0c1395",
+        "task5_recording4_benchmark2_window5.bin": "c9734b6826cead6971c0e5443ae9a74ee28be1a7e4e536a8b8d741f60e98084a",
+        "task5_recording4_benchmark2_window6.bin": "30580f37606c3d9b34eb3eb1a55be4b5a94e3940e65410cec8f3d89f4cf7c39d",
+        "task5_recording4_benchmark2_window7.bin": "f44cee4a9e1fa3817d0aed63e6b2223f022fbf89a9d14d7a06c57b678be33273",
+        "task5_recording4_benchmark2_window8.bin": "d68f01f2779f1ec3a4a9e5c019f3da3f5b98f94a7c15c98273be7ab3ac3c0795",
+        "task5_recording4_benchmark2_window9.bin": "e6be6c32f94875295e957e422c1ef68dbae11a1768db71aa435d74724d1faf44",
+        "task5_recording4_benchmark2_window10.bin": "fca288e2b04be2c9d24ba0a138f93af6ecb3e40a76d78629361afaf6d713a249",
+        "task5_recording4_benchmark2_window11.bin": "6bfba7a77ac395f52ef52f7e480de331c1a6f7efb222e361c10431614ee9d255",
+        "task5_recording4_benchmark2_window12.bin": "9a98e93a5d5cd2e663b764860691c5916a576aad520cb84831f26d3eeb25ee5d",
+        "task5_recording4_benchmark2_window13.bin": "9bbb60da359fcd25ca2233657eb7f6eb3076f63e4de7d65e12b45263136a5181",
+        "task5_recording4_benchmark2_window14.bin": "2d83269a6031029e6265070142564a17a53eddd091ba1d6600bbd2c0c7a5a903",
+        "task5_recording4_benchmark2_window15.bin": "06e4eddafad6915f8454381f1640d6c97261db787cf950e2e5df0f3c33046f5e",
+        "task5_recording4_benchmark2_window16.bin": "82748490c138800c8e734e6e50b9ae6f29e0f5435962871b99ea82100dc81962",
+        "task5_recording4_benchmark2_window17.bin": "4b6f0599974f616e588d3f6bb1bfbce8bbc6dc606dcde404a90a497150060308",
+        "task5_recording4_benchmark2_window18.bin": "32e3d35b406c5a8858e68847ff9cd81cb4bc5d2fd6d6400f16660b753c106d85",
+        "task5_recording4_benchmark2_window19.bin": "1a50596e9467c56347746c1830acf34bc5148f039b20842232557689172cfcc7",
+        "task5_recording4_benchmark2_window20.bin": "467b2f55747b97773ed5d5e5c323da26464483ec30cdfccd745c7fb9160a6d15",
+        "task5_recording4_benchmark2_window21.bin": "d16ace155bdee7ca739709b1b0eb80a16c6aa3b738741fd24881fbcaba0d4085",
+        "task5_recording4_benchmark2_window22.bin": "680791529c059ec014f87886b52bed85d39818cd1297689548f8ae54e21bf91f",
+        "task5_recording4_benchmark2_window23.bin": "40fd715cf01547463233e2daae7d7a9181a5ad05199f3af591f4f6632543ec05",
+        "task5_recording4_benchmark2_window24.bin": "22d3e895901863e020a3dc54e7aa7d431bb1bebb5970ee95d2ab70b7d642db64",
+        "task5_recording4_benchmark2_window25.bin": "104839223b3a73cc6a8bef0f0dacec535e71b547c3c51f87c635c3280e18e249",
+        "task5_recording4_benchmark2_window26.bin": "10bb230fb4e11c67883596a103969ca43f8e1fb54f30fc53247b78ae528c722d",
+        "task5_recording4_benchmark2_window27.bin": "c12b6177feab93ea216ab98852ef8badf7cb5c3d14b05fdcf5f7e84f342ce3de",
+        "task5_recording4_benchmark2_window28.bin": "4ebb2c572a24c61bd84822421443942747197ab35b72ec739282a53d3e3796ab",
+        "task5_recording4_benchmark2_window29.bin": "c01bfea56bb5eafd15c553a3e6a063470f352bc690b19647c064b556a9df6ba4",
+        "task5_recording4_benchmark2_window30.bin": "e48d27c875bcbddb554192f0122a36d5956d92c0deec0778b9a202403fafc8b2",
+        "task5_recording4_benchmark2_window31.bin": "3cf72a54bb28b23f14575383d9c5b7a4702aa5dbd450216e9e352e6fe512147e",
+        "task5_recording4_benchmark2_window32.bin": "bca90694f96ceaa097b731c7e483c07cd6481d377f5cb3b416a8ec55fe412b53",
+        "task5_recording4_benchmark2_window33.bin": "bbc51415a2063c44bd1b091fab91e0984e4e5b78dd1bb6d77792db5e1da7c146",
+        "task5_recording4_benchmark2_window34.bin": "bf820d196d36d746008a370d8ba3273cf47c1ed364dc7735f5e3ea3c79cf3ed4",
+        "task5_recording4_benchmark2_window35.bin": "55ae0406ace16a5ce2c81d99bc6a72f6b3b691ec3eaa7ebba5a02240f7d2eec5",
+        "task5_recording4_benchmark2_window36.bin": "0caa85106ef49b1d94fb90e807e0f7aa14b2bd76ca58ad34837abc066d973d1d",
+        "task5_recording4_benchmark2_window37.bin": "2e89b5bacc848df82d3fa7ef4ec186ddc52558fa62bffc1bddc3359a784bea4b",
+        "task5_recording4_benchmark2_window38.bin": "f3f92a5a43616271e6f3af646fdde75aa4974ff025e368d171ed64fc2143bb20",
+        "task5_recording4_benchmark2_window39.bin": "d77968a600f013a9cc1ebfa22d8aa61fb4a012c457efa6678ed3f5854aa973a3",
+        "task5_recording4_benchmark2_window40.bin": "393fa1c2971b08540cfb9d81007ced0322365b92d47b1700ced46e7918799b4b"
+      }
+    },
+    {
+      "id": "task5_recording5_benchmark2",
+      "stem": "task5_recording5_benchmark2",
+      "frames": 296,
+      "windows": 50,
+      "coord_max_abs": 0.00014546513557434082,
+      "coord_max_frame": 108,
+      "coord_max_component": 0,
+      "coord_rmse": 4.524196748898356e-05,
+      "angle_p95_deg": 0.008825463689410843,
+      "angle_max_deg": 0.013462176811950126,
+      "undefined_angle_frames": [],
+      "maba_max_abs": 0.0038577914237976074,
+      "score": {
+        "with_silences": {
+          "frames": 296,
+          "fp32_rmsae_deg": 7.6183645762866075,
+          "fixed_rmsae_deg": 7.619593182619197,
+          "fp32_acc_pct": 85.8108108108108,
+          "fixed_acc_pct": 85.8108108108108,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.001228606332589699,
+          "delta_acc_pp": 0.0
+        },
+        "without_silences": {
+          "frames": 204,
+          "fp32_rmsae_deg": 6.3891917307020725,
+          "fixed_rmsae_deg": 6.390701337489381,
+          "fp32_acc_pct": 93.13725490196079,
+          "fixed_acc_pct": 93.13725490196079,
+          "crossed_score_frame_indices": [],
+          "delta_rmsae_deg": 0.001509606787308826,
+          "delta_acc_pp": 0.0
+        }
+      },
+      "output_sha256": {
+        "task5_recording5_benchmark2_window0.bin": "d342f52cfba219d90b93be9e4236e25ec02a3c3a07f51eca190c8221a8e4f3fd",
+        "task5_recording5_benchmark2_window1.bin": "145d816a565fd5ed806cecd91b03dc1b72250610a5d189a1c03a133b27b075f7",
+        "task5_recording5_benchmark2_window2.bin": "cb50f12bf37cc075727e898b993959738eafc8811f011359eefd308358a78c8b",
+        "task5_recording5_benchmark2_window3.bin": "f3a69e089315223abeb64dedeba639bb77309e0c987aee47e136219e1b1b63d8",
+        "task5_recording5_benchmark2_window4.bin": "1bfa492fd34d942c5f90be302e50671822723d3c64cfe4f52c5f68bea732f780",
+        "task5_recording5_benchmark2_window5.bin": "6d6d6daa1de17eca8973c395aba267863085709c8a813895e85b009b24da5d23",
+        "task5_recording5_benchmark2_window6.bin": "874ee850845ca03a0c61e3b0d4c1357331fe0e5a1f00798ba7c305fae75b0e84",
+        "task5_recording5_benchmark2_window7.bin": "c8b726f43284c153791d8986fc43a8bc831a5b340a8d733b06286517d19119df",
+        "task5_recording5_benchmark2_window8.bin": "4e63f75b19ff094d34f47616bac22976d57315af848fc6df5b7fe0b56d798d15",
+        "task5_recording5_benchmark2_window9.bin": "b3b95051983225c25efc84b978dd96e31bf4e336fd2d72f3b1e981ac77e79745",
+        "task5_recording5_benchmark2_window10.bin": "faa05b5544c397de82e80fb2e2104be781238a3cbe0fc669bb507b19bc0de054",
+        "task5_recording5_benchmark2_window11.bin": "147ad84c8a9798d17b135d5aa10395ebc503d5a20ac43096f01aac539cf4f9d5",
+        "task5_recording5_benchmark2_window12.bin": "8cc29c76d5d0948b6116501203f5d19ea9beb87e6c687dcc22978c073c618d75",
+        "task5_recording5_benchmark2_window13.bin": "7aa7cbad1de3b7ab2b9cc5546a090424da16741470b73dd9308ba54469cef19f",
+        "task5_recording5_benchmark2_window14.bin": "e11c7004a6d420ed3c7fdcab115c73614e2ca9c94bf2f9a5f8051b9e7462b1b8",
+        "task5_recording5_benchmark2_window15.bin": "f88865ad9dbb9a3d5ea1eb523c5956c64267af4bef05f199a647915a2708486e",
+        "task5_recording5_benchmark2_window16.bin": "093f162e624fba612a8882a94435e0c75de8297a0fd767310adea5227b708b1a",
+        "task5_recording5_benchmark2_window17.bin": "5e379625661159f86396f564825aade2c4645ab82b5cb4af37dce1dc808ad3ad",
+        "task5_recording5_benchmark2_window18.bin": "a151e5650d61eb62f47577804d25dfde78a8f0d31786fdbd560cf8b4208da5bc",
+        "task5_recording5_benchmark2_window19.bin": "0f42d836730365874bb8f868fd0f369b01b458ec46ddcb3a391db791712d6cff",
+        "task5_recording5_benchmark2_window20.bin": "383210ec6b9398295033addc1995523ed822460c507b36a1393572e60fbbb10b",
+        "task5_recording5_benchmark2_window21.bin": "680f903a6a82342abe9577f34fa59225ff91459ac4563b3c02025dc8eaeae450",
+        "task5_recording5_benchmark2_window22.bin": "bb3a5ae70b98c7c71a0ae0aacc206df14eb0157b1b7818ddfa2b0cd0433feb62",
+        "task5_recording5_benchmark2_window23.bin": "8929103d415865fe1dd8d2f3700fb0585e674968111614c15a28872be5c77eee",
+        "task5_recording5_benchmark2_window24.bin": "b13eee5b4958901a0e9b0d8a2050e1239e31c667f1de3731b99e85f8807aedf8",
+        "task5_recording5_benchmark2_window25.bin": "4bffd57a98b9b7bfd3b66af8aa093b86b32387b455684a30de6a6dce244c195d",
+        "task5_recording5_benchmark2_window26.bin": "90ae156335982eb170d408cbea175f4c75928662a7a35444b0b8a0028cf238ee",
+        "task5_recording5_benchmark2_window27.bin": "fe64790b4f075818abce3ec92839a7276e719f1a3e30867d28fc8fcfd13a3f7e",
+        "task5_recording5_benchmark2_window28.bin": "da84450c336e62e10d7b50df41efdc40a1d345a435f300368c010b132d5cb691",
+        "task5_recording5_benchmark2_window29.bin": "60b452f442712d5986ee7659d68fafdd40bdcf7b9cc621c8f4684386f09381ea",
+        "task5_recording5_benchmark2_window30.bin": "55b21f12f07149e36b8ec4e8519ac5050620302daed31079e410e9c8bf4535c0",
+        "task5_recording5_benchmark2_window31.bin": "3038fcd2aec625181496fef9c9aa2eccb92251571c066358ddba3bd49c149b8b",
+        "task5_recording5_benchmark2_window32.bin": "ec4959aec476b1d9e5802cd1f49c1054f33b6172e3c5434c4068109d900884a6",
+        "task5_recording5_benchmark2_window33.bin": "20746568b0250ae683b3b3e1bbcfa60d47e6070440853e63e5bdaa3365a074d5",
+        "task5_recording5_benchmark2_window34.bin": "9fc6bdcf394bdfb28a24ea27471a7bd2047600a3ffcaafc8187dc089e9c1e1a1",
+        "task5_recording5_benchmark2_window35.bin": "d35ea8b6e6ef1ceebd133b18f0ac22f18f7b6600df5685d62d977dd8da7a17da",
+        "task5_recording5_benchmark2_window36.bin": "122a0b4d2f21bf4f0f24ca4b5bbf3d3f5925cbc7bbdf462ee3e63b869b08fa4e",
+        "task5_recording5_benchmark2_window37.bin": "8e06069ad88c0c114a54751c20812822dadf00801cfb7ad0827c13c111aebe52",
+        "task5_recording5_benchmark2_window38.bin": "d0285b5155acbfa93d74a56a3d48c430e430aac215208e5f9a4e5abb7afd6ead",
+        "task5_recording5_benchmark2_window39.bin": "05bf240a8c2804eae4304d99e513661ab7401c0c05dba52fece21411a76ce3b7",
+        "task5_recording5_benchmark2_window40.bin": "647930eede0b926716118c2eed364ad92791f3193057f4ade33d0dad27c51a61",
+        "task5_recording5_benchmark2_window41.bin": "d13eac31012d42725d42a85859bce76f93fcade62285fe267c0738e32dfa3440",
+        "task5_recording5_benchmark2_window42.bin": "a71c733d28888858a2155b7fed085d391328fae28d285d07c71bbe75d6fda52f",
+        "task5_recording5_benchmark2_window43.bin": "643be189b99b15451da3fce038923056d9a05fe27fb265ff266b6b6806d0dde2",
+        "task5_recording5_benchmark2_window44.bin": "909c3c63c762ae0b83df27d3844d320a850563dd1c7899ea66c178a5df518905",
+        "task5_recording5_benchmark2_window45.bin": "ecc303fad35b2f2156ce00c119e916b0e6458b3a549010c9fb9bbbd45f7ff55a",
+        "task5_recording5_benchmark2_window46.bin": "6ba268b2cafd42227b307a7a46d774158b36f05918ab1da4f472795061eb152d",
+        "task5_recording5_benchmark2_window47.bin": "17aba955e33aee8c54c6cb4a11be9a8d702816f8cfb02b3e45786d5b0aaea17b",
+        "task5_recording5_benchmark2_window48.bin": "7aaf4cc8747fe8421bfd9cb1239f89d342398b756c23f3e43a56063a374e74d9",
+        "task5_recording5_benchmark2_window49.bin": "c095aef13db04bec75901fecaec4ebf4dfedd4eeb06ad8f2c2b15191822d51b1"
+      }
+    }
+  ],
+  "macro": {
+    "overall": {
+      "with_silences": {
+        "recordings": 23,
+        "frames": 1973,
+        "crossings": 0,
+        "fp32_rmsae_deg": 7.707636893289662,
+        "fixed_rmsae_deg": 7.707865067433481,
+        "delta_rmsae_deg": 0.00022817414382001274,
+        "fp32_acc_pct": 86.3185811518796,
+        "fixed_acc_pct": 86.3185811518796,
+        "delta_acc_pp": 0.0
+      },
+      "without_silences": {
+        "recordings": 23,
+        "frames": 1218,
+        "crossings": 0,
+        "fp32_rmsae_deg": 6.702825101254282,
+        "fixed_rmsae_deg": 6.703125950096829,
+        "delta_rmsae_deg": 0.0003008488425460266,
+        "fp32_acc_pct": 89.40005512928417,
+        "fixed_acc_pct": 89.40005512928417,
+        "delta_acc_pp": 0.0
+      }
+    },
+    "task1": {
+      "with_silences": {
+        "recordings": 13,
+        "frames": 383,
+        "crossings": 0,
+        "fp32_rmsae_deg": 5.530880045233374,
+        "fixed_rmsae_deg": 5.5309232162082616,
+        "delta_rmsae_deg": 4.3170974886861906e-05,
+        "fp32_acc_pct": 94.30793344586449,
+        "fixed_acc_pct": 94.30793344586449,
+        "delta_acc_pp": 0.0
+      },
+      "without_silences": {
+        "recordings": 13,
+        "frames": 272,
+        "crossings": 0,
+        "fp32_rmsae_deg": 5.649507884575547,
+        "fixed_rmsae_deg": 5.649657337350113,
+        "delta_rmsae_deg": 0.0001494527745661022,
+        "fp32_acc_pct": 94.43055800035206,
+        "fixed_acc_pct": 94.43055800035206,
+        "delta_acc_pp": 0.0
+      }
+    },
+    "task3": {
+      "with_silences": {
+        "recordings": 5,
+        "frames": 511,
+        "crossings": 0,
+        "fp32_rmsae_deg": 9.808624613421895,
+        "fixed_rmsae_deg": 9.808512741264929,
+        "delta_rmsae_deg": -0.00011187215696715214,
+        "fp32_acc_pct": 78.18620868872617,
+        "fixed_acc_pct": 78.18620868872617,
+        "delta_acc_pp": 0.0
+      },
+      "without_silences": {
+        "recordings": 5,
+        "frames": 289,
+        "crossings": 0,
+        "fp32_rmsae_deg": 7.5577519782824565,
+        "fixed_rmsae_deg": 7.557499824120453,
+        "delta_rmsae_deg": -0.0002521541620037482,
+        "fp32_acc_pct": 83.82903180033739,
+        "fixed_acc_pct": 83.82903180033739,
+        "delta_acc_pp": 0.0
+      }
+    },
+    "task5": {
+      "with_silences": {
+        "recordings": 5,
+        "frames": 1079,
+        "crossings": 0,
+        "fp32_rmsae_deg": 11.26621697810377,
+        "fixed_rmsae_deg": 11.267266206787603,
+        "delta_rmsae_deg": 0.0010492286838333698,
+        "fp32_acc_pct": 73.67863765067236,
+        "fixed_acc_pct": 73.67863765067236,
+        "delta_acc_pp": 0.0
+      },
+      "without_silences": {
+        "recordings": 5,
+        "frames": 657,
+        "crossings": 0,
+        "fp32_rmsae_deg": 8.586522987590817,
+        "fixed_rmsae_deg": 8.58777046921466,
+        "delta_rmsae_deg": 0.0012474816238436047,
+        "fp32_acc_pct": 81.89177099345443,
+        "fixed_acc_pct": 81.89177099345443,
+        "delta_acc_pp": 0.0
+      }
+    }
+  },
+  "coord_max_abs": 0.00022934377193450928,
+  "acceptance_pass": true
+}

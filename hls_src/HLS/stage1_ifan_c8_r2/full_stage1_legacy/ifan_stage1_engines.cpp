@@ -1,10 +1,19 @@
 #include "ifan_stage1_engines.hpp"
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+#include "../r1_block/v19_csim_ranges.hpp"
+#endif
 
 static inline input_t to_input_t(data_t x) {
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+    v19_range::rounding_site<IFAN_STAGE1_INPUT_W, IFAN_STAGE1_INPUT_I>(v19_range::r1_conv_input, x);
+#endif
     return static_cast<input_t>(x);
 }
 
 static inline weight_t to_weight_t(data_t x) {
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+    v19_range::rounding_site<IFAN_STAGE1_WEIGHT_W, IFAN_STAGE1_WEIGHT_I>(v19_range::r1_conv_weight, x);
+#endif
     return static_cast<weight_t>(x);
 }
 

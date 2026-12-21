@@ -1,0 +1,500 @@
+{
+  "checkpoint": {
+    "path": "/home/cmm/icocnn/IFAN_Edge/model_registry/01_history/history_pre_dual_best.pt",
+    "sha256": "62e55c426f7139eeef96f0ae84f635d9a37cc3f05f528bb967bf73b81816a843",
+    "epoch": 52,
+    "compatibility": {
+      "strict": true,
+      "legacy_frontend_residual": true,
+      "renamed_map_refiner": true,
+      "resolved_model_config": {
+        "r": 2,
+        "phat_in_channels": 1,
+        "aux_in_channels": 1,
+        "branch_channels": 8,
+        "smooth_vertices": true,
+        "pre_fusion_pooling": true,
+        "final_head_pooling": false,
+        "temporal_conv_variant": "standard_1d",
+        "map_refiner": "maba",
+        "map_refiner_position": "pre_readout",
+        "map_maba": {
+          "charts": 5,
+          "height": 2,
+          "width": 4,
+          "d_model": 16,
+          "state_dim": 8,
+          "conv_kernel": 3,
+          "dropout": 0.1,
+          "use_residual": true,
+          "use_gate": true,
+          "use_state": true
+        },
+        "weak_map_refiner": "none",
+        "weak_map_maba": {
+          "charts": 5,
+          "height": 2,
+          "width": 4,
+          "d_model": 8,
+          "state_dim": 4,
+          "conv_kernel": 3,
+          "dropout": 0.0,
+          "use_residual": true,
+          "use_gate": true,
+          "use_state": false
+        },
+        "legacy_frontend_residual": true,
+        "auxiliary_fusion": "sum"
+      }
+    }
+  },
+  "input_manifest": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/input_manifest.json",
+  "input_manifest_sha256": "8d2924356c622907edcea641514dda677625f47af14d9c0e9ee194fbee5bda03",
+  "source_commit": "54ca04219a2a7ab3e8a4d4078e2f07cce049b2b9",
+  "runner_sha256": "9286df59af764a4f3f2fc32515af1ffed63eab8d6fe350c1b0193ab505759aca",
+  "source_sha256": {
+    "r1_block/build_integrated.tcl": "13a89ae28fe30c9c85d007ac9bd0676843d7ef8b8d05233f77e0290531031844",
+    "r1_block/collect_thesis_supplement.py": "205db8485823fc574500236734eb96aa8538d015d5487a67df1ef4f30c090a3e",
+    "r1_block/ifan_r1_block.cpp": "5b5953cc938dba217d63217d231a8133c0caf6c5006bece570a549b350787ead",
+    "r1_block/ifan_r1_block.hpp": "2ba5dd9913ec3b71a1cbbc3629cbe51bbae0b7969e28e7d9c94bdb27e3f7ae44",
+    "r1_block/ifan_r1_convico_indexed_top.cpp": "3f3600f64d25d7e21c9dcdfaedad18971ca629011b6d4c03a3d6cfd427bbf9c1",
+    "r1_block/ifan_r1_convico_top.cpp": "bdbe51f0f6346351235cddf3ee0b4d42d61ffbef66b10f405190577eb461a059",
+    "r1_block/ifan_r1_convico_top.hpp": "3506b53e7e870347d552abb7eabc917ad2d857c4bfebf9a6f13a1a7b8b726bfb",
+    "r1_block/ifan_r1_shared_engine_top.cpp": "12d07dc41f1b28cbd56acdde1d2c7dd456756a367cc7a9d46666c2d6a8409712",
+    "r1_block/ifan_r1_shared_engine_top.hpp": "50de4759f62f68513695992a3cc80f8d3a2245e3838cd96053a7ebe8e28cf1b5",
+    "r1_block/ifan_r1_temporal_norm_top.cpp": "5b69d4ded53c5309c8271f8dede4d6f4c36956c3fc992dba3e415af9dccf41ed",
+    "r1_block/ifan_r1_temporal_norm_top.hpp": "95be63f6395002fa2b6a5d8d4bbaa874408f2b5f8cabc83f74536806a9280c28",
+    "r1_block/ifan_shared_r1_maba_top.cpp": "a65fa20801fc05d4ff5dce9f4cb4f8e058d53c87c6066d6700dbc3163121f0c3",
+    "r1_block/ifan_shared_r1_maba_top.hpp": "b009c0d095db339eca6da73807e788d391bf251c0eaf23796766374eb96ebf52",
+    "r1_block/plot_thesis_supplement.py": "ee18a06f49d8b0f8a7720c32565c41e4cf66edfcc3318c2565ddc61455f7018c",
+    "r1_block/report_pl_power.tcl": "1fab5fd8a187034433e95fd8c9780dd38e94d248e376949d52c9e0ed142bc1cc",
+    "r1_block/run_thesis_supplement.py": "63fdeb591c1b671fcd5b329345777f5cfe564ec14e8f78f17c4a10929541284d",
+    "r1_block/run_v19_index_ablation.py": "0a90dc5b9e3df3cba3d55baf98a0cd7281e12c8b2c61f81acdfdb7bdee5c0eb2",
+    "r1_block/run_v19_integrated_rtl.py": "18c9bd5387e05d98d4e3f9e2ba375a477ecaab166e92907c4ca24659aa4b7f41",
+    "r1_block/run_v19_paired_csim.py": "9286df59af764a4f3f2fc32515af1ffed63eab8d6fe350c1b0193ab505759aca",
+    "r1_block/test_ifan_r1_block.cpp": "d6d75da3b4a10b2b18c5ee941e239ab6f3a81a8ab0068264c3dce404690f9fcc",
+    "r1_block/test_ifan_r1_convico.cpp": "e897cc92b44817a671d8e1f33d76b9b8bcbc0d79b4cfd8a7b770b613368499d6",
+    "r1_block/test_ifan_r1_convico_t1.cpp": "0e46bc171590ec3ab541fe3ab29664cd3bc0aa3477817d8dc44306f91604007d",
+    "r1_block/test_ifan_r1_shared_engine.cpp": "697d5d97127bab4775ec3116fc44a7a488c5441bd70668cccd9de8b4817677b1",
+    "r1_block/test_ifan_r1_temporal_norm.cpp": "3a735a7a190c57779391fba515e93b71f203eb4898a0c30dc9798de57de488c5",
+    "r1_block/test_ifan_r1_temporal_norm_t1.cpp": "998aea30bd6a9caa99fec88438979fbb7d60aeaccf4688c3fd8f201614bfe2c1",
+    "r1_block/test_ifan_shared_r1_maba.cpp": "91e27e5bb333f02257cf39f06f634230e585716b3c843eb81fa19a4eb5bbc853",
+    "r1_block/v19_csim_ranges.hpp": "4bcf6068f72928cb338b8409eeca39815ce91af857f407d0db37daa4c6118aba",
+    "full_stage1_legacy/audit_b0_static_aux_fold.py": "dbbc86d7c0485cea68fcfa2a8ddc1d711eeaa7ad56ba282f7d96ec4d84ef4612",
+    "full_stage1_legacy/export_b0_227_golden.py": "ec95b3f7e36985de2956dacd319f7e59640867a0dace1ca17f8db3df72560d14",
+    "full_stage1_legacy/export_b0_full_chain.py": "d93d09a426495056a6e3cd370ed862563c641782f7df27847cce7b5c356694b6",
+    "full_stage1_legacy/ifan_b0_window.cpp": "18863287aad0d4cb968d6507c7d3e1b687d90568cd769cc757d3e2cec0bf8527",
+    "full_stage1_legacy/ifan_b0_window.hpp": "69c06018f0d731b5fe71abadec2bac2832e898f5942398c99e6b84799659b140",
+    "full_stage1_legacy/ifan_stage1.cpp": "5594bdec373e9a3f6bd0debb4e3433da2a464c70a12895a1a636cb2f1bd5c3a1",
+    "full_stage1_legacy/ifan_stage1.hpp": "6a2b35d43d3e94e31af0686bda5b9a7c240bb07009a45b7ae38c66ba11f0c24d",
+    "full_stage1_legacy/ifan_stage1_engines.cpp": "d6e47f78192a03c91f92be39314629cbf75f2290c179410efe73ed9a76fdc580",
+    "full_stage1_legacy/ifan_stage1_engines.hpp": "474a2f05c057e079f0e8ac03d03fe414b3f20fa66c5a08a128a3de36d292fed5",
+    "full_stage1_legacy/run_b0_window.tcl": "3dbe2d5c8322be8a146f5003a8a0d7ef619ba47a94e41a8ae729af5725ebaa97",
+    "full_stage1_legacy/test_ifan_b0_window.cpp": "6c2d0e93706a4791f85b00ac38204d3221c89f4993f9ce0f8fc72fee535d7e5d",
+    "full_stage1_legacy/test_ifan_stage1.cpp": "10f2a7e844a73cbf95ae83faf7bb4345bf35ab4f5773cd9eb6dd3f22e27d9362",
+    "feature_maba/accelerator/analyze.py": "e15ab8fe3a451aeeeaa74fd8d641ffcf267263f69392974821c9d2a164c256d7",
+    "feature_maba/accelerator/analyze_pl_energy.py": "db6d9e5a981fc2921f8c26a56d89d6cfa3681f422216e151a4d462ddbcae8484",
+    "feature_maba/accelerator/audit_state_bound.py": "066eed1eab21792150f0f666a5a39e8cfd9c60f46fa12881202ac8968887762c",
+    "feature_maba/accelerator/benchmark_gpu_b0.py": "04eb6601aa2f882718734e0886372be3fbefdc1020eacdfd113eacb10b03f8e4",
+    "feature_maba/accelerator/benchmark_gpu_energy.py": "98d9e6d109c1cd9795b1e2ddf6e8541859810a5bd12ee53f593494b4013b384c",
+    "feature_maba/accelerator/benchmark_gpu_nodes.py": "6532f1f062762c54792de65c980cec564af1fc5cbcbcb57f358dbe7ccb574087",
+    "feature_maba/accelerator/compare.py": "36bd11752bb06be63ebf43f94db441868237fad1a61e20d315ccd79737afd296",
+    "feature_maba/accelerator/evaluate_shared_r1_maba_doa.py": "c656d164bc807a3726a38cf7bb0d71b734153f364d511e1a40e7d24d02425cab",
+    "feature_maba/accelerator/evaluate_window_doa.py": "4de67f3b5bee3b334695cd46f7d8b0aeba191f6ab182f904b3a7250ce5598202",
+    "feature_maba/accelerator/export_b0_window.py": "c072000aa8ab6f7c63429bac54fdf8f3f2a302a7ac2a2c1948f2bc34a111114d",
+    "feature_maba/accelerator/export_data.py": "5c1cc68e94f81bd5a0ed59ba594e7eb1c1c8f62b8336e1e2a0efe334558f5629",
+    "feature_maba/accelerator/export_shared_r1_maba_fixture.py": "2e3ebbfa82e015d8980b27db85f90daadd93f752951ec6d0ceb168950c8480ea",
+    "feature_maba/accelerator/gpu_energy.py": "62999fb0aaca2a4c850606e7dc5b0a27670dd5a29a47e9fa8c11a42c5f6b6abb",
+    "feature_maba/accelerator/job_control.py": "07a99653998c7e5fed47463f823e12f428086a3b872d6f3e12aad5ee7e1ca32f",
+    "feature_maba/accelerator/legacy_adapter.hpp": "3ac5f4671e5860543ae1ed7d76f14bb068bfa4194582799b6d85ebf45181ff34",
+    "feature_maba/accelerator/maba_fixed_types.hpp": "9e9b5f17bca1e63cede7f3ad141ffa1c4dee9b69ec3f9ee2b803b7c5fd56dc8b",
+    "feature_maba/accelerator/maba_fixed_window.cpp": "a91900e373b903dfd25180cd00ff638d20cefdf76d2c980365ff262641da2e62",
+    "feature_maba/accelerator/maba_ps_pl_top.cpp": "b8144c144b3f963e8f24ee70accfe88ce9c082b6b263fe7bef27a9118e6c3b1e",
+    "feature_maba/accelerator/maba_top.cpp": "c392a1bf57e84289af07c8d14b9d78b5692cb0f6c190a91ef7e17af68cdf7a99",
+    "feature_maba/accelerator/maba_top.hpp": "07e67c664ce9126762f198369b2e4272db50b826c87b756eadc440467cb7e0de",
+    "feature_maba/accelerator/maba_window.cpp": "4975132b6e130e591d574983514e9b5cb51604e2774b4a62ddf02c82fabcca53",
+    "feature_maba/accelerator/maba_window.hpp": "d379b1f1cda6ddbb5809251ad0342354f114c4980e8f1540526a9be43a4a0db4",
+    "feature_maba/accelerator/make_hls_subset.py": "d43ac64f32e2aa8bb3257044535c3bac42288a92006eb5548f277fb1be709ad6",
+    "feature_maba/accelerator/monitor.py": "952c32c0cbea74db5d4384db34c4cb2ecf8a3944b69f78e75c7e8ce05337018c",
+    "feature_maba/accelerator/resume_rtl.py": "f9cb55bcb5971e2b2cdf4354919cd6253b9e579af7c75d0a25e8c8bf461815a6",
+    "feature_maba/accelerator/resume_rtl.tcl": "4e96c632973e69b082b42b8367300e9231963db9e1365db7bbafa411c7dde966",
+    "feature_maba/accelerator/run.py": "1ae957dc0560b981b004981be364e4c7f612946933c5ea63cdcc280db2437ebf",
+    "feature_maba/accelerator/run_hls.tcl": "b85a725a5f51fdc628f004351b8ad63f81f2d4825c4e270198fdc205cac7f891",
+    "feature_maba/accelerator/run_window.tcl": "6ee5b81e2cb5604d33184babf0ef9ae5d67a4cb2916015beebe18435ee58c929",
+    "feature_maba/accelerator/status.py": "8efe0ecddb5e4a3686a5198a3e3fa78965fcea4582a2c50d466ff65e5e0f813f",
+    "feature_maba/accelerator/test_chain.cpp": "84b911834ac0ee37e470d37919c123996f914713edc4a566dac860a8ef269877",
+    "feature_maba/accelerator/test_energy_accounting.py": "e108f6159978670fcc43a7e5bafbe27bf5cf123ab9f07d34e9c69beb61134222",
+    "feature_maba/accelerator/test_maba.cpp": "e335f7e390541082d009593c230b88f27ad599963fbdadc4f5c59e604098c0e2",
+    "feature_maba/accelerator/test_maba_residency.cpp": "0f3bec1dba749bf29838577f96f3070980d777daa8d7b1e776f5ed415f217fe8",
+    "feature_maba/accelerator/test_window.cpp": "b92fbf95903070769b6d9f169b23c579dc5394c692c20c4297f9e3be1bcf8af2",
+    "feature_maba/accelerator/validate_chain.py": "f8e3ee36d527e13b1b4d0c47a3c83b905d1d73f0c75fee6664b2974c1f99e16a",
+    "feature_maba/accelerator/write_report.py": "5577771d8640d36f59a1471d267cbf76256ad468a1d8d1fbefa5c801e70a2d85",
+    "run_hls.tcl": "900b476870afb33738bae87220baa89c6671d269567a28bff6be874c64900ee8"
+  },
+  "fixture_sha256": {
+    "r1_blocks_task1/final/conv_bias.bin": "4fd3bcd70c570d55cb22d0a68f69844bb3666589bb2d20188531c2569a346a7b",
+    "r1_blocks_task1/final/conv_weight.bin": "4546b59c61809666eaa456582384c53974dc487a37615624ee897529db398d0d",
+    "r1_blocks_task1/final/norm_beta.bin": "f18040e0e3ab6c441af9121137828e887b99848c7d4e2af8beb4340a49c3886a",
+    "r1_blocks_task1/final/norm_gamma.bin": "daf701f30333f37636018d6f390be6e01bcbf0b8cd8cc9605a85cb97b93f9bca",
+    "r1_blocks_task1/final/temporal_bias.bin": "5594b3458ea8f7ac9005291b67439b12bcf96c21c92fa374d5b13a86d90aa479",
+    "r1_blocks_task1/final/temporal_weight.bin": "ee71f9ab6319fd750bd649b8eddb89543b12587a3fcc4df22bc33b8b9be8e35b",
+    "r1_blocks_task1/fusion0/conv_bias.bin": "80b377b39a0b3f807e9eae03a9abe58804110920b35c998138deeb4f20f9a114",
+    "r1_blocks_task1/fusion0/conv_weight.bin": "f17e27ee7d732e4c47df68d12e56b91bc37af6e28f10694e063f2dab7bc6b949",
+    "r1_blocks_task1/fusion0/norm_beta.bin": "b40b5df765fedca40d9d0704872a1946840c2d69b29c5c64642e3888769b7634",
+    "r1_blocks_task1/fusion0/norm_gamma.bin": "c16879a8077d125752b4d3ada52d138f405dd5f071c550867fb05b6cee348ccf",
+    "r1_blocks_task1/fusion0/reorder_r1.bin": "f8d9d78bb79bd5db9b05e029cc18f49eb1a0d93200eadac26cbf9dbed1283694",
+    "r1_blocks_task1/fusion0/temporal_bias.bin": "f9bcafeac9deb984162c20f61380509743f690b12555a5c5a58b9810e60d0ee0",
+    "r1_blocks_task1/fusion0/temporal_weight.bin": "7c71bc12ab81d105f669b6280ab7a86381d08c59b5462fcad3b8c68aadfcbcf0",
+    "r1_blocks_task1/fusion1/conv_bias.bin": "1c0d5aa78c8b9cf72f991c32311e9ac8376157b0ea01bebc1db97e8e2e5f0655",
+    "r1_blocks_task1/fusion1/conv_weight.bin": "04cd26f1b33d619843499c1418bc2dd1d59f2ac68c2cc8eea97b028c7410c5b0",
+    "r1_blocks_task1/fusion1/norm_beta.bin": "106f3e9e426f6766165695de65e22a4ffecce07edb5e75570930f699ed8c2e1a",
+    "r1_blocks_task1/fusion1/norm_gamma.bin": "8f4000f9f58651b47a21fd448d80beb51a3a63e7308e90022ff6e9af06223bc4",
+    "r1_blocks_task1/fusion1/temporal_bias.bin": "25201b64838c68f5cf77838032e6f4c1fc5e1b9eb07e9a1049ed7bf3b89a491d",
+    "r1_blocks_task1/fusion1/temporal_weight.bin": "69b65c0b9947b0b6342e7db7348356b92b2e4f81966cc80560f3aa4dbab29bab",
+    "r1_blocks_task1/fusion2/conv_bias.bin": "007ec02b3c7fa1cfff791803935d3e3e2cd7f2e24fd50f1dbc77e9c06ea95298",
+    "r1_blocks_task1/fusion2/conv_weight.bin": "0c3978a7a93b0916524611ab3de84f6ca41a67eaf1d2a1f1acab0017e3239a12",
+    "r1_blocks_task1/fusion2/norm_beta.bin": "89d42dcb9470e99ef78dfd8be12156d808af23b090153cbbca2c92eb022ed6eb",
+    "r1_blocks_task1/fusion2/norm_gamma.bin": "e600b5db4eab6b70deeb7329edc7be87742aaa775784deb1c7d7c3160b1eb51e",
+    "r1_blocks_task1/fusion2/temporal_bias.bin": "9a2755d7b972aa74d403a416aaa24c386b329524c49abc8b129c99ebd24819eb",
+    "r1_blocks_task1/fusion2/temporal_weight.bin": "971c63a2630e79c9ac473d6985a579cca0dde5b706bc2965711c11f89409f29a",
+    "r1_blocks_task1/fusion3/conv_bias.bin": "d2c6e87f26785842e2ffb2ed3d200c9b244d85b3a19e9f8e33ad2454f5dfed61",
+    "r1_blocks_task1/fusion3/conv_weight.bin": "44858cca753463eaf7691f52cc8b1e5c9f6728d08646f9a9885e02d460ade3ce",
+    "r1_blocks_task1/fusion3/norm_beta.bin": "bd8ef4d884e8a8d4e2c308e8964eb7fd9632ea69891b5fe7023db93639a5334f",
+    "r1_blocks_task1/fusion3/norm_gamma.bin": "d7e13a00cd0e5e0d50e4f19938261bbafbdf16f019344ebe32d41eb1347b3a75",
+    "r1_blocks_task1/fusion3/temporal_bias.bin": "440af122ca3fa149d299ddd7b9bb9ddf125874835d5bb5c9fed8c57473b2ca46",
+    "r1_blocks_task1/fusion3/temporal_weight.bin": "5c8e663eb768d9370467cd77713c93673feab81b6dc186a90c14e7eb9905ab0d",
+    "task1_recording1_benchmark2_input.bin": "b2c6a9a9ec87a578c3a7e9e6533aa9feff8c54cb293cd5d387fd4536fa9c8704",
+    "task1_recording1_benchmark2_maba_output.bin": "6367a1fd24636516a91f03b2243334c601b496f148e22f9b801e8650bb23c39a",
+    "task1_recording1_benchmark2_score.npz": "1ecbd396be068055bc5ce820c18ff711621c380dbce0f1e86c8e6b220dc7c6e7",
+    "task1_recording1_benchmark2_smoke_input.bin": "214cab436a1750f74501df1629f38fac6d551a7940b467cce5f6533fcdec4852",
+    "task1_recording1_benchmark2_smoke_maba_output.bin": "ec3df296be923de5e38e7cbc14ff7c00ca270ac0d0c793cb5d51d451181a70c9",
+    "task1_recording1_benchmark2_smoke_score.npz": "e7f2ac2d6659708057729e4f7e7ea5fbd19ed2312b112f896d64e729521efda6",
+    "task1_recording1_benchmark2_smoke_valid_frames.bin": "97d55eda4c5e1bea978375a7847db55296a2adbba2b2e58f3d7aa890ac2166db",
+    "task1_recording1_benchmark2_valid_frames.bin": "87c0104a1bff41d235778a794b6ed7095758ad3f7633dbf549d2b7c32d778af7",
+    "task3_recording3_benchmark2_input.bin": "5f9cb053d69fd964ed5d6306fa127de86c6280cd884c8f573140b326bf51aee8",
+    "task3_recording3_benchmark2_maba_output.bin": "c22c9f5c8eb7eda9b68dd1328ad5ddbae38f4c22b756a1a868b424a8aaac22bd",
+    "task3_recording3_benchmark2_score.npz": "70ec7d5354a61ed39e1cf690592e11deb03acc4f5b80fdcdb1ebf960f17065b8",
+    "task3_recording3_benchmark2_valid_frames.bin": "d4f3b802668cd94154fc538ef2dcab102f2d18f22b155f8fe5a2f1554dab5b73",
+    "task5_recording1_benchmark2_input.bin": "b8425f2f0da0af2a1b299f666dfe759cbe74e540d78750a9ce7a0a9e092b9c61",
+    "task5_recording1_benchmark2_maba_output.bin": "f41053e795c4354da553cb8775ab45f00b44e04954eae26b626404f3633b3d6f",
+    "task5_recording1_benchmark2_score.npz": "1457e882a8e5b78388f3ea4686ccbc8f7addab8850a085a5a7baeaa053fcd848",
+    "task5_recording1_benchmark2_valid_frames.bin": "8f4cf2522d6567cd64ab48ef7ca389c1949716d59fee5add995e4c254bace670",
+    "weights.bin": "6d9452be8d1e394206d89faad6de5c2b52e7a3bc0936fdd2ac76952c63c08c84"
+  },
+  "tool": "Vitis HLS 2024.2",
+  "settings": "/mnt/disk2/cmm/IFAN_Edge_outputs/amd_install/vitis/2024.2/settings64.sh",
+  "flags": [
+    "-DIFAN_STAGE1_INPUT_W=18",
+    "-DIFAN_STAGE1_INPUT_I=4",
+    "-DIFAN_STAGE1_WEIGHT_W=20",
+    "-DIFAN_STAGE1_WEIGHT_I=4",
+    "-DIFAN_STAGE1_ACT_W=24",
+    "-DIFAN_STAGE1_ACT_I=8",
+    "-DIFAN_STAGE1_ACC_W=40",
+    "-DIFAN_STAGE1_ACC_I=18",
+    "-DIFAN_OC_PAR_FACTOR=2",
+    "-DIFAN_R1_OC_PAR_FACTOR=2",
+    "-DIFAN_TEMPORAL_FOLDED=1",
+    "-DMABA_LANES=4",
+    "-DMABA_FULL_FIXED=1",
+    "-DMABA_ACT_WIDTH=20",
+    "-DMABA_ACT_INTEGER=7",
+    "-DMABA_WEIGHT_WIDTH=16",
+    "-DMABA_ACC_WIDTH=40",
+    "-DMABA_ACC_INTEGER=14",
+    "-DMABA_VAR_WIDTH=24",
+    "-DMABA_VAR_INTEGER=10",
+    "-DMABA_VAR_ACC_WIDTH_EXTRA=2",
+    "-DMABA_VAR_ACC_INTEGER_EXTRA=2",
+    "-DMABA_VAR_WORK_WIDTH_EXTRA=12",
+    "-DMABA_VAR_WORK_INTEGER_EXTRA=2",
+    "-DMABA_LINEAR_UNROLL=1",
+    "-DIFAN_SPLIT_PIPELINE=1",
+    "-DIFAN_R1_CACHE_CONV_WEIGHT=1",
+    "-DIFAN_TEMPORAL_OC_PAR_FACTOR=1",
+    "-DIFAN_V19_RANGE_AUDIT=1"
+  ],
+  "environment": {
+    "ICO_HLS_SOURCE_DIR": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0_range/source",
+    "ICO_HLS_PROJECT_ROOT": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0_range",
+    "ICO_HLS_PROJECT": "v19_paired",
+    "ICO_HLS_PART": "xczu7ev-ffvc1156-2-e",
+    "ICO_HLS_CLOCK": "5.0",
+    "ICO_HLS_MODULE": "shared_split",
+    "ICO_HLS_MODE": "csim",
+    "ICO_HLS_TOP_OVERRIDE": "ifan_shared_r1_maba_top",
+    "ICO_HLS_CPPFLAGS": "-DIFAN_STAGE1_INPUT_W=18 -DIFAN_STAGE1_INPUT_I=4 -DIFAN_STAGE1_WEIGHT_W=20 -DIFAN_STAGE1_WEIGHT_I=4 -DIFAN_STAGE1_ACT_W=24 -DIFAN_STAGE1_ACT_I=8 -DIFAN_STAGE1_ACC_W=40 -DIFAN_STAGE1_ACC_I=18 -DIFAN_OC_PAR_FACTOR=2 -DIFAN_R1_OC_PAR_FACTOR=2 -DIFAN_TEMPORAL_FOLDED=1 -DMABA_LANES=4 -DMABA_FULL_FIXED=1 -DMABA_ACT_WIDTH=20 -DMABA_ACT_INTEGER=7 -DMABA_WEIGHT_WIDTH=16 -DMABA_ACC_WIDTH=40 -DMABA_ACC_INTEGER=14 -DMABA_VAR_WIDTH=24 -DMABA_VAR_INTEGER=10 -DMABA_VAR_ACC_WIDTH_EXTRA=2 -DMABA_VAR_ACC_INTEGER_EXTRA=2 -DMABA_VAR_WORK_WIDTH_EXTRA=12 -DMABA_VAR_WORK_INTEGER_EXTRA=2 -DMABA_LINEAR_UNROLL=1 -DIFAN_SPLIT_PIPELINE=1 -DIFAN_R1_CACHE_CONV_WEIGHT=1 -DIFAN_TEMPORAL_OC_PAR_FACTOR=1 -DIFAN_V19_RANGE_AUDIT=1",
+    "ICO_HLS_TEST_DATA": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0_range/fixtures /mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0_range/fixtures /mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p0_range/outputs --recording task1_recording1_benchmark2_smoke"
+  },
+  "scoring": "full inference; first nonzero gated PHAT starts scoring; activity >=2/3; recording-macro",
+  "scope": "HLS CSim pooled R1 to MABA feature; software frontend and readout",
+  "thresholds": {
+    "coord_max_abs": 0.0005,
+    "overall_delta_rmsae_deg": 0.1,
+    "overall_acc_drop_pp": 0.5
+  },
+  "records": [
+    {
+      "id": "task1_recording1_benchmark2",
+      "stem": "task1_recording1_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording1_benchmark2.pt",
+      "source_sha256": "75cd19c2a638537330492e547357e8a01d6ef2ae7410df037b871dfaeb1cd4ca",
+      "frames": 22,
+      "valid": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.724106311798096,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.8250279426574707,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.225627422332764,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 5.028610706329346,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.2432477474212646,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3963122367858887,
+        "max": 2.798295736312866,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task3_recording3_benchmark2",
+      "stem": "task3_recording3_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task3_recording3_benchmark2.pt",
+      "source_sha256": "0dfb35d8fd5b7ee66505a0fbf0f19cc9041fae3baaa91c9877b1e97a81526a1c",
+      "frames": 109,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 3,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.897777557373047,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.556757688522339,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.323282241821289,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.388861179351807,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.2241389751434326,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.073547124862671,
+        "max": 2.774744749069214,
+        "outside": 0
+      }
+    },
+    {
+      "id": "task5_recording1_benchmark2",
+      "stem": "task5_recording1_benchmark2",
+      "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task5_recording1_benchmark2.pt",
+      "source_sha256": "db823ae4f60bfc1838aacd203203944cf8904be3b7878104045b549bc22ec50a",
+      "frames": 102,
+      "valid": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "reset": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scoring_start": 0,
+      "float_conv_inputs": [
+        {
+          "min": 0.0,
+          "max": 4.88372278213501,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.6874184608459473,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.414414882659912,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 4.633955478668213,
+          "outside": 0
+        },
+        {
+          "min": 0.0,
+          "max": 3.4028992652893066,
+          "outside": 0
+        }
+      ],
+      "float_maba_input": {
+        "min": -2.3480947017669678,
+        "max": 2.759805679321289,
+        "outside": 0
+      }
+    }
+  ],
+  "smoke": {
+    "id": "task1_recording1_benchmark2",
+    "stem": "task1_recording1_benchmark2_smoke",
+    "source_path": "/home/cmm/icocnn/IFAN_Edge/outputs/locata_author_protocol_20261203/inputs/task1_recording1_benchmark2.pt",
+    "source_sha256": "75cd19c2a638537330492e547357e8a01d6ef2ae7410df037b871dfaeb1cd4ca",
+    "frames": 13,
+    "valid": [
+      6,
+      6,
+      1
+    ],
+    "reset": [
+      1,
+      0,
+      0
+    ],
+    "scoring_start": 0,
+    "float_conv_inputs": [
+      {
+        "min": 0.0,
+        "max": 4.676173210144043,
+        "outside": 0
+      },
+      {
+        "min": 0.0,
+        "max": 3.7696640491485596,
+        "outside": 0
+      },
+      {
+        "min": 0.0,
+        "max": 4.058294296264648,
+        "outside": 0
+      },
+      {
+        "min": 0.0,
+        "max": 5.028610706329346,
+        "outside": 0
+      },
+      {
+        "min": 0.0,
+        "max": 3.2432477474212646,
+        "outside": 0
+      }
+    ],
+    "float_maba_input": {
+      "min": -2.3963122367858887,
+      "max": 2.798295736312866,
+      "outside": 0
+    }
+  }
+}

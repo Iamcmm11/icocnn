@@ -31,7 +31,26 @@ extern "C" void ifan_r1_convico_indexed_top(
 #pragma HLS BIND_STORAGE variable=local_output type=ram_2p impl=bram
     data_t (*input_mut)[8][6][5][2][4] =
         const_cast<data_t (*)[8][6][5][2][4]>(input);
+#ifdef IFAN_R1_CACHE_KERNEL_INDEX
+    // Preload the full table once per invocation. Keep the four coordinates
+    // of a tap in one BRAM word so the lookup can read them together.
+    static int local_index[8][6][8][6][9][4];
+#pragma HLS ARRAY_RESHAPE variable=local_index complete dim=6
+#pragma HLS BIND_STORAGE variable=local_index type=ram_2p impl=bram
+    for (int co = 0; co < 8; ++co)
+        for (int ro = 0; ro < 6; ++ro)
+            for (int ci = 0; ci < 8; ++ci)
+                for (int ri = 0; ri < 6; ++ri)
+                    for (int tap = 0; tap < 9; ++tap)
+                        preload_index: for (int component = 0; component < 4; ++component) {
+#pragma HLS PIPELINE II=1
+                            local_index[co][ro][ci][ri][tap][component] =
+                                kernel_idx[co][ro][ci][ri][tap][component];
+                        }
+    ico_conv_r1_main_engine(input_mut, conv_weight, conv_bias, local_index, reorder_r1, local_output);
+#else
     ico_conv_r1_main_engine(input_mut, conv_weight, conv_bias, kernel_idx, reorder_r1, local_output);
+#endif
     for (int t = 0; t < IFAN_STAGE1_T; ++t)
         for (int c = 0; c < 8; ++c)
             for (int r = 0; r < 6; ++r)

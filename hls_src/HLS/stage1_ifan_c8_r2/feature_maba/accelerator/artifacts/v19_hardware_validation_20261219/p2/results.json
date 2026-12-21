@@ -1,0 +1,122 @@
+{
+  "estimates": {
+    "conv_indexed": {
+      "LUT": 81606,
+      "FF": 33777,
+      "DSP": 86,
+      "BRAM18K": 84,
+      "HLS_cycles": 4864528,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "6492ae2f81b88cca2fd5535a19b5458983a804cad75c678cda489dde98d1dced",
+      "report": "conv_indexed/csynth.xml",
+      "index_axi_read_schedule": [
+        "| kernel_idx  | m_axi_gmem1   | interface |          | channel=0                              |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:151:21 | read      | Widen Fail   |        | VITIS_LOOP_149_4 | source/full_stage1_legacy/ifan_stage1_engines.cpp:149:35 | 214-353    | Could not widen since type i32 size is greater than or equal to the max_widen_bitwidth threshold of 0   |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:151:21 | read      | Fail         |        | VITIS_LOOP_956_9 | source/full_stage1_legacy/ifan_stage1_engines.cpp:956:35 | 214-230    | Stride is incompatible                                                                                  |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:151:21 | read      | Inferred     | 1728   | VITIS_LOOP_147_2 | source/full_stage1_legacy/ifan_stage1_engines.cpp:147:27 |            |                                                                                                         |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:152:40 | read      | Widen Fail   |        | VITIS_LOOP_149_4 | source/full_stage1_legacy/ifan_stage1_engines.cpp:149:35 | 214-353    | Could not widen since type i32 size is greater than or equal to the max_widen_bitwidth threshold of 0   |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:152:40 | read      | Fail         |        | VITIS_LOOP_956_9 | source/full_stage1_legacy/ifan_stage1_engines.cpp:956:35 | 214-230    | Stride is incompatible                                                                                  |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:152:40 | read      | Inferred     | 1728   | VITIS_LOOP_147_2 | source/full_stage1_legacy/ifan_stage1_engines.cpp:147:27 |            |                                                                                                         |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:153:40 | read      | Widen Fail   |        | VITIS_LOOP_149_4 | source/full_stage1_legacy/ifan_stage1_engines.cpp:149:35 | 214-353    | Could not widen since type i32 size is greater than or equal to the max_widen_bitwidth threshold of 0   |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:153:40 | read      | Fail         |        | VITIS_LOOP_956_9 | source/full_stage1_legacy/ifan_stage1_engines.cpp:956:35 | 214-230    | Stride is incompatible                                                                                  |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:153:40 | read      | Inferred     | 1728   | VITIS_LOOP_147_2 | source/full_stage1_legacy/ifan_stage1_engines.cpp:147:27 |            |                                                                                                         |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:154:39 | read      | Widen Fail   |        | VITIS_LOOP_149_4 | source/full_stage1_legacy/ifan_stage1_engines.cpp:149:35 | 214-353    | Could not widen since type i32 size is greater than or equal to the max_widen_bitwidth threshold of 0   |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:154:39 | read      | Fail         |        | VITIS_LOOP_956_9 | source/full_stage1_legacy/ifan_stage1_engines.cpp:956:35 | 214-230    | Stride is incompatible                                                                                  |",
+        "| m_axi_gmem1  | kernel_idx  | source/full_stage1_legacy/ifan_stage1_engines.cpp:154:39 | read      | Inferred     | 1728   | VITIS_LOOP_147_2 | source/full_stage1_legacy/ifan_stage1_engines.cpp:147:27 |            |                                                                                                         |"
+      ],
+      "archive_report": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p2/conv_indexed/conv_indexed/sol1/syn/report/csynth.xml"
+    },
+    "conv_indexed_cached": {
+      "LUT": 83164,
+      "FF": 33841,
+      "DSP": 86,
+      "BRAM18K": 234,
+      "HLS_cycles": 1933856,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "c206c505ddb8415a66e1cbb1f8188e7cd226139511a35eeb7f2eaec7159bcab0",
+      "report": "conv_indexed_cached/csynth.xml",
+      "index_axi_read_schedule": [
+        "| kernel_idx  | m_axi_gmem1   | interface |          | channel=0                              |",
+        "| m_axi_gmem1  | kernel_idx  | source/r1_block/ifan_r1_convico_indexed_top.cpp:48:33    | read      | Widen Fail   |        | preload_index    | source/r1_block/ifan_r1_convico_indexed_top.cpp:45:40    | 214-353    | Could not widen since type i32 size is greater than or equal to the max_widen_bitwidth threshold of 0   |",
+        "| m_axi_gmem1  | kernel_idx  | source/r1_block/ifan_r1_convico_indexed_top.cpp:48:33    | read      | Inferred     | 82944  | VITIS_LOOP_40_1  | source/r1_block/ifan_r1_convico_indexed_top.cpp:40:19    |            |                                                                                                         |"
+      ],
+      "preload_module_cycles": 82949,
+      "preload_loop_ii": 1,
+      "preload_loop_iterations": 82944,
+      "compute_module_cycles": 1839361,
+      "archive_report": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p2/conv_indexed_cached/conv_indexed_cached/sol1/syn/report/csynth.xml"
+    },
+    "conv_geometry": {
+      "LUT": 81403,
+      "FF": 33763,
+      "DSP": 86,
+      "BRAM18K": 84,
+      "HLS_cycles": 1864720,
+      "estimated_clock_ns": 3.65,
+      "report_sha256": "9a9983529b9d1c3cf0c0a54a875511aa13302bc481a91740ddaf640937ce04d1",
+      "report": "conv_geometry/csynth.xml",
+      "index_axi_read_schedule": [],
+      "archive_report": "/mnt/disk2/cmm/IFAN_Edge_outputs/v19_hardware_validation_20261219_134927/p2/conv_geometry/conv_geometry/sol1/syn/report/csynth.xml"
+    }
+  },
+  "comparisons": [
+    {
+      "baseline": "conv_indexed",
+      "candidate": "conv_indexed_cached",
+      "files": 20,
+      "byte_identical": true,
+      "output_sha256": {
+        "fusion0_window0.bin": "92e4b42bda1130039bc82684128a12705d93321ad92c10fc19fb934e07bdf576",
+        "fusion1_window1.bin": "532f54689ecb2a08c77d2f36deef64add60a4b9aee0028b83a80dfb97790bc87",
+        "fusion2_window2.bin": "c074c705a6d4f0f06295f4044a4d7497da35533fbf2dd32d0ecd8b836dfc4235",
+        "fusion1_window0.bin": "d6053d24609b81a1dd1438b5e0a55ca56c61baf10664d78476ba950dce04c6cd",
+        "final_window1.bin": "611a79f0963656a5b1ae7675a2613d9879b70c0dcf1b4cd685dbb4e0cef5c7ee",
+        "fusion2_window0.bin": "15d56ed131a5413b547a4ea8756a76a4c74b043705d2d4f78ca7bb306a888493",
+        "fusion3_window0.bin": "0fbf6294ca6d4b6c795600c5a87d5921ff85de9213dd0bc152f0abcebb64761c",
+        "fusion3_window3.bin": "71d0245c75b6d1b12d75e8f063661ca9e5f20d3f3ef1fa6231e8b5289858092c",
+        "fusion2_window1.bin": "4bee438f6e582b76dfbf2a58b2ca659c119796cc023a83708f21aeb44f14e0e0",
+        "fusion0_window1.bin": "5dfa9d791a1fefd21948b77206e30a36c1f3d5658bd91ded1e67a43122ab43e0",
+        "final_window3.bin": "3a39f9cda68288c12f4e1f2d6fca62579b1288a1a3d087175a3dc926ccecfa0a",
+        "final_window2.bin": "3fbcc16e78d895683a091a0bc272f426af230eccf02303aba3676f12a45dcaef",
+        "fusion0_window2.bin": "3fc267152922a6bc860c8ae8e585198ee50a89afe9ea1e74014e411443b88876",
+        "fusion1_window3.bin": "3b43fc3a9ee1ac2ed89ef4285131124753eab94ca3b95ad9330bfa3bf0863839",
+        "final_window0.bin": "e303d62307286104fb208f9cbf3651a9eece5e357bafca58b94ee332cac1f970",
+        "fusion2_window3.bin": "d82b555077042f9f642cfc14932e8bca68baf3dc4ed82a9d47393c3b2f26321e",
+        "fusion1_window2.bin": "b542bfbdc8422d7cd930701561b16f2dcde06d9583f819c8c66cfd187d9a6631",
+        "fusion0_window3.bin": "6272902fe79bdce8d9aece1667a7067cbe0a87cca4835744d1218513270d05d3",
+        "fusion3_window1.bin": "8843d9d855e562d892574db43927b28e5cddb40b977e4913fe6c4db8b6d1416e",
+        "fusion3_window2.bin": "f39f02db3d8080c05c701ae3cace676af2db33cfaf758c618496cca502bf9a0a"
+      }
+    },
+    {
+      "baseline": "conv_indexed",
+      "candidate": "conv_geometry",
+      "files": 20,
+      "byte_identical": true,
+      "output_sha256": {
+        "fusion0_window0.bin": "92e4b42bda1130039bc82684128a12705d93321ad92c10fc19fb934e07bdf576",
+        "fusion1_window1.bin": "532f54689ecb2a08c77d2f36deef64add60a4b9aee0028b83a80dfb97790bc87",
+        "fusion2_window2.bin": "c074c705a6d4f0f06295f4044a4d7497da35533fbf2dd32d0ecd8b836dfc4235",
+        "fusion1_window0.bin": "d6053d24609b81a1dd1438b5e0a55ca56c61baf10664d78476ba950dce04c6cd",
+        "final_window1.bin": "611a79f0963656a5b1ae7675a2613d9879b70c0dcf1b4cd685dbb4e0cef5c7ee",
+        "fusion2_window0.bin": "15d56ed131a5413b547a4ea8756a76a4c74b043705d2d4f78ca7bb306a888493",
+        "fusion3_window0.bin": "0fbf6294ca6d4b6c795600c5a87d5921ff85de9213dd0bc152f0abcebb64761c",
+        "fusion3_window3.bin": "71d0245c75b6d1b12d75e8f063661ca9e5f20d3f3ef1fa6231e8b5289858092c",
+        "fusion2_window1.bin": "4bee438f6e582b76dfbf2a58b2ca659c119796cc023a83708f21aeb44f14e0e0",
+        "fusion0_window1.bin": "5dfa9d791a1fefd21948b77206e30a36c1f3d5658bd91ded1e67a43122ab43e0",
+        "final_window3.bin": "3a39f9cda68288c12f4e1f2d6fca62579b1288a1a3d087175a3dc926ccecfa0a",
+        "final_window2.bin": "3fbcc16e78d895683a091a0bc272f426af230eccf02303aba3676f12a45dcaef",
+        "fusion0_window2.bin": "3fc267152922a6bc860c8ae8e585198ee50a89afe9ea1e74014e411443b88876",
+        "fusion1_window3.bin": "3b43fc3a9ee1ac2ed89ef4285131124753eab94ca3b95ad9330bfa3bf0863839",
+        "final_window0.bin": "e303d62307286104fb208f9cbf3651a9eece5e357bafca58b94ee332cac1f970",
+        "fusion2_window3.bin": "d82b555077042f9f642cfc14932e8bca68baf3dc4ed82a9d47393c3b2f26321e",
+        "fusion1_window2.bin": "b542bfbdc8422d7cd930701561b16f2dcde06d9583f819c8c66cfd187d9a6631",
+        "fusion0_window3.bin": "6272902fe79bdce8d9aece1667a7067cbe0a87cca4835744d1218513270d05d3",
+        "fusion3_window1.bin": "8843d9d855e562d892574db43927b28e5cddb40b977e4913fe6c4db8b6d1416e",
+        "fusion3_window2.bin": "f39f02db3d8080c05c701ae3cace676af2db33cfaf758c618496cca502bf9a0a"
+      }
+    }
+  ],
+  "index_table_bytes": 331776,
+  "scope": "single-IP HLS CSim and CSynth"
+}

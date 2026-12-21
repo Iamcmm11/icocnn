@@ -1,0 +1,12 @@
+****** Vivado v2024.2 (64-bit)
+V19_WINDOW b0_first valid=6 reset=1 stall=0 cycles_write_response=8829328 cycles_done=8829357 read_bursts=285510 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall0_0 valid=6 reset=1 stall=0 cycles_write_response=8829327 cycles_done=8829357 read_bursts=285510 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall0_1 valid=6 reset=0 stall=0 cycles_write_response=8789393 cycles_done=8789424 read_bursts=285460 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall0_2 valid=1 reset=0 stall=0 cycles_write_response=5864417 cycles_done=5864452 read_bursts=285460 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall0_3 valid=6 reset=1 stall=0 cycles_write_response=8829328 cycles_done=8829357 read_bursts=285510 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall1_0 valid=6 reset=1 stall=1 cycles_write_response=9030483 cycles_done=9030518 read_bursts=285510 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall1_1_empty valid=0 reset=0 stall=1 cycles_write_response=5480905 cycles_done=5480939 read_bursts=285460 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall1_2 valid=6 reset=0 stall=1 cycles_write_response=8990282 cycles_done=8990311 read_bursts=285460 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall1_3 valid=1 reset=0 stall=1 cycles_write_response=6062424 cycles_done=6062456 read_bursts=285460 write_bursts=2880 words=11520 mismatches=0
+V19_WINDOW dual_stall1_4 valid=6 reset=1 stall=1 cycles_write_response=9030450 cycles_done=9030484 read_bursts=285510 write_bursts=2880 words=11520 mismatches=0
+V19_INTEGRATED_COMPLETE cases=10

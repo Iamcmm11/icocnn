@@ -1,0 +1,12 @@
+{
+  "stage": "complete",
+  "pid": 124937,
+  "started_unix": 1797660756.45987,
+  "completed": [
+    "task1_recording1_benchmark2",
+    "task5_recording1_benchmark2",
+    "task3_recording3_benchmark2"
+  ],
+  "acceptance_pass": true,
+  "updated_unix": 1797662082.5086973
+}

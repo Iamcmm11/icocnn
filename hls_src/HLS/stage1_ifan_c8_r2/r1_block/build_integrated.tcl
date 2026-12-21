@@ -1,6 +1,6 @@
-# Vivado batch: vivado -mode batch -source build_integrated.tcl -tclargs PART OUT CONV_IP TEMP_IP MABA_IP ?bram?
-if {$argc ni {5 6}} {error "expected PART OUT CONV_IP TEMP_IP MABA_IP ?bram?"}
-lassign $argv part out conv_ip temp_ip maba_ip feature_mode
+# Vivado batch: vivado -mode batch -source build_integrated.tcl -tclargs PART OUT CONV_IP TEMP_IP MABA_IP ?bram? ?testbench.sv?
+if {$argc ni {5 6 7}} {error "expected PART OUT CONV_IP TEMP_IP MABA_IP ?bram? ?testbench.sv?"}
+lassign $argv part out conv_ip temp_ip maba_ip feature_mode testbench
 if {$feature_mode ni {{} bram}} {error "unknown feature mode: $feature_mode"}
 file mkdir $out
 create_project -force ifan_integrated $out -part $part
@@ -129,6 +129,15 @@ save_bd_design
 generate_target all [get_files ifan_pl.bd]
 make_wrapper -files [get_files ifan_pl.bd] -top -import
 set_property top ifan_pl_wrapper [current_fileset]
+if {$testbench ne {}} {
+    add_files -fileset sim_1 -norecurse $testbench
+    set_property top tb_v19_integrated [get_filesets sim_1]
+    set_property xsim.simulate.runtime 0ns [get_filesets sim_1]
+    launch_simulation
+    run all
+    close_sim
+    exit
+}
 set_property STEPS.SYNTH_DESIGN.ARGS.FLATTEN_HIERARCHY rebuilt [get_runs synth_1]
 set xdc [open [file join $out clock.xdc] w]
 puts $xdc {create_clock -name ap_clk -period 5.000 [get_ports aclk]}

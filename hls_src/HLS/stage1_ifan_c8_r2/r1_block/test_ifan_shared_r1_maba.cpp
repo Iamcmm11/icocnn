@@ -1,4 +1,7 @@
 #include "ifan_shared_r1_maba_top.hpp"
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+#include "v19_csim_ranges.hpp"
+#endif
 #include <algorithm>
 #include <cmath>
 #include <fstream>
@@ -76,8 +79,10 @@ static bool read_exact(const std::string &path, T *dst, std::size_t count) {
 }
 
 int main(int argc, char **argv) {
-    if (argc != 4 && argc != 5) {
-        std::cerr << "usage: test_ifan_shared_r1_maba FIXTURE_ROOT MABA_DATA_ROOT OUTPUT_ROOT [RECORDING_INDEX]\n";
+    const bool named_recording = argc == 6 && std::string(argv[4]) == "--recording";
+    if (argc != 4 && argc != 5 && !named_recording) {
+        std::cerr << "usage: test_ifan_shared_r1_maba FIXTURE_ROOT MABA_DATA_ROOT OUTPUT_ROOT "
+                     "[RECORDING_INDEX | --recording RECORDING_STEM]\n";
         return 2;
     }
     const std::string fixtures = argv[1];
@@ -109,16 +114,18 @@ int main(int argc, char **argv) {
     bool pass = true;
     double global_max = 0.0;
     std::vector<float> window_output(FEATURE_COUNT);
-    const char *recordings[3] = {"task1_recording1", "task3_recording1", "task5_recording1"};
+    const std::vector<std::string> recordings = named_recording
+        ? std::vector<std::string>{argv[5]}
+        : std::vector<std::string>{"task1_recording1", "task3_recording1", "task5_recording1"};
     int total_windows = 0;
-    for (int recording = 0; recording < 3; ++recording) {
+    for (int recording = 0; recording < static_cast<int>(recordings.size()); ++recording) {
         if (recording_filter >= 0 && recording != recording_filter) continue;
         const std::string stem = fixtures + "/" + recordings[recording];
         const std::string input_path = stem + "_input.bin";
         std::ifstream in(input_path.c_str(), std::ios::binary | std::ios::ate);
         if (!in) { std::cerr << "Missing " << input_path << "\n"; return 5; }
         const std::size_t bytes = static_cast<std::size_t>(in.tellg());
-        if (bytes % (FEATURE_COUNT * sizeof(float))) return 5;
+        if (bytes == 0 || bytes % (FEATURE_COUNT * sizeof(float))) return 5;
         const int windows =
 #ifdef IFAN_FRAME_STREAM_TEST
             int(bytes / (FEATURE_COUNT * sizeof(float) * 6));
@@ -137,6 +144,8 @@ int main(int argc, char **argv) {
         if (!read_exact(input_path, inputs.data(), inputs.size()) ||
             !read_exact(stem + "_maba_output.bin", expected.data(), expected.size()) ||
             !read_exact(stem + "_valid_frames.bin", valid.data(), valid.size())) return 5;
+        for (int count : valid)
+            if (count <= 0 || count > IFAN_STAGE1_T) return 5;
 
 #ifdef IFAN_FRAME_STREAM_TEST
         if (recording != 0) continue;
@@ -200,6 +209,9 @@ int main(int argc, char **argv) {
 
         std::vector<float> first_output(FEATURE_COUNT), zero_input(FEATURE_COUNT, 17.0f), zero_output(FEATURE_COUNT);
         for (int w = 0; w < windows; ++w) {
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+            v19_range::begin();
+#endif
 #ifdef IFAN_SPLIT_PIPELINE
             std::copy(inputs.data() + w * FEATURE_COUNT, inputs.data() + (w + 1) * FEATURE_COUNT,
                       &split_ping[0][0][0][0][0][0]);
@@ -215,7 +227,10 @@ int main(int argc, char **argv) {
                 }
             }
             maba_ps_pl_top(&split_pong[0][0][0][0][0][0], g_maba_weights, valid[w], w == 0, window_output.data());
-            if (w + 1 < windows) {
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+            v19_range::end(std::cout, w);
+#endif
+            if (w + 1 < windows && (!named_recording || w == 0)) {
                 std::fill(zero_input.begin(), zero_input.end(), 17.0f);
 #ifdef IFAN_SPLIT_PIPELINE
                 split_top(zero_input.data(), g_conv_weight, g_conv_bias,
@@ -228,6 +243,7 @@ int main(int argc, char **argv) {
 #endif
                 for (int i = 0; i < FEATURE_COUNT; ++i)
                     if (zero_output[i] != 0.0f) return 8;
+                if (named_recording) std::cout << "VALID_ZERO " << recordings[recording] << " output_zero=1\n";
             }
 #else
             ifan_shared_r1_maba_top(inputs.data() + w * FEATURE_COUNT, g_conv_weight, g_conv_bias,

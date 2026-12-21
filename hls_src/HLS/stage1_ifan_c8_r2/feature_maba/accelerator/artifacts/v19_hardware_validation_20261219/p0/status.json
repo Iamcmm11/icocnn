@@ -1,0 +1,32 @@
+{
+  "stage": "complete",
+  "pid": 123232,
+  "started_unix": 1797659369.3915768,
+  "completed": [
+    "task1_recording1_benchmark2",
+    "task5_recording1_benchmark2",
+    "task3_recording3_benchmark2",
+    "task1_recording2_benchmark2",
+    "task1_recording10_benchmark2",
+    "task1_recording12_benchmark2",
+    "task1_recording11_benchmark2",
+    "task1_recording13_benchmark2",
+    "task1_recording3_benchmark2",
+    "task1_recording5_benchmark2",
+    "task1_recording6_benchmark2",
+    "task1_recording4_benchmark2",
+    "task1_recording7_benchmark2",
+    "task1_recording8_benchmark2",
+    "task1_recording9_benchmark2",
+    "task3_recording5_benchmark2",
+    "task3_recording2_benchmark2",
+    "task3_recording1_benchmark2",
+    "task3_recording4_benchmark2",
+    "task5_recording2_benchmark2",
+    "task5_recording3_benchmark2",
+    "task5_recording4_benchmark2",
+    "task5_recording5_benchmark2"
+  ],
+  "acceptance_pass": true,
+  "updated_unix": 1797664091.7795093
+}

@@ -1,6 +1,9 @@
 #include "maba_fixed_types.hpp"
 
 #include <hls_math.h>
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+#include "../../r1_block/v19_csim_ranges.hpp"
+#endif
 
 #ifndef MABA_LINEAR_UNROLL
 #define MABA_LINEAR_UNROLL 1
@@ -17,6 +20,9 @@ void linear(const act_t x[NI], const weight_t w[NO][NI], const weight_t b[NO], a
         accum_t sum = b[o];
 #pragma HLS UNROLL factor=MABA_LINEAR_UNROLL
         for (int i = 0; i < NI; ++i) sum += x[i] * w[o][i];
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+        v19_range::rounding_site<MABA_ACT_WIDTH, MABA_ACT_INTEGER>(v19_range::maba_linear_result, sum.to_double());
+#endif
         y[o] = act_t(sum);
     }
 }
@@ -90,6 +96,12 @@ void readout(const act_t x[C], const act_t z[D], const state_t h[S],
 
 namespace maba_fixed {
 void load_weights(const float packed[WCOUNT], FixedWeights &w) {
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+    // The final 72 float coefficients are legacy folded readout fields. This
+    // engine loads the first 792 coefficients and computes the readout itself.
+    for (int i = 0; i < WCOUNT - 72; ++i)
+        v19_range::rounding_site<MABA_WEIGHT_WIDTH, 3>(v19_range::maba_weight, packed[i]);
+#endif
     int offset = 0;
 #define LOAD2(field, A, B) for (int a = 0; a < A; ++a) for (int b = 0; b < B; ++b) w.field[a][b] = packed[offset++];
 #define LOAD1(field, A) for (int a = 0; a < A; ++a) w.field[a] = packed[offset++];
@@ -102,11 +114,23 @@ void load_weights(const float packed[WCOUNT], FixedWeights &w) {
 
 variance_t inverse_std_from_variance_sum(variance_acc_t squared_deviation_sum) {
 #pragma HLS INLINE
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+    v19_range::rounding_site<MABA_VAR_WIDTH + MABA_VAR_WORK_WIDTH_EXTRA,
+        MABA_VAR_INTEGER + MABA_VAR_WORK_INTEGER_EXTRA, false>(
+            v19_range::maba_population_variance, squared_deviation_sum.to_double() / D);
+#endif
     const variance_work_t population_variance =
         variance_work_t(squared_deviation_sum / D);
     const variance_work_t denominator = population_variance + variance_work_t(1.0e-5);
     const rsqrt_input_t rsqrt_input = denominator;
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+    const auto inverse_std = hls::rsqrt(rsqrt_input);
+    v19_range::rounding_site<MABA_VAR_WIDTH, MABA_VAR_INTEGER, false>(
+        v19_range::maba_inverse_std, static_cast<double>(inverse_std));
+    return variance_t(inverse_std);
+#else
     return variance_t(hls::rsqrt(rsqrt_input));
+#endif
 }
 
 void normalize(const act_t mixed[D], const FixedWeights &w, act_t z[D]) {
@@ -116,6 +140,10 @@ void normalize(const act_t mixed[D], const FixedWeights &w, act_t z[D]) {
     mean /= D;
     variance_acc_t variance_sum = 0;
     for (int d = 0; d < D; ++d) {
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+        v19_range::rounding_site<MABA_ACT_WIDTH, MABA_ACT_INTEGER>(
+            v19_range::maba_centered, mixed[d].to_double() - mean.to_double());
+#endif
         const act_t centered = act_t(mixed[d] - mean);
         variance_sum += centered * centered;
     }
@@ -149,6 +177,10 @@ void run_window_engine(const float input[COUNT], const FixedWeights &w,
             for (int c = 0; c < C; ++c)
                 for (int lane = 0; lane < MABA_LANES; ++lane) {
 #pragma HLS PIPELINE II=1
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+                    if (t < valid) v19_range::rounding_site<MABA_ACT_WIDTH, MABA_ACT_INTEGER>(
+                        v19_range::maba_input, input[(t * C + c) * P + base + lane]);
+#endif
                     x[t][c][lane] = t < valid ? act_t(input[(t * C + c) * P + base + lane]) : act_t(0);
                 }
         for (int t = 0; t < T; ++t) {
@@ -172,6 +204,14 @@ void run_window_engine(const float input[COUNT], const FixedWeights &w,
                 for (int s = 0; s < S; ++s) {
                     const state_t candidate = qg[s];
                     const gate_t beta = beta_from_logit(qg[S + s]);
+#if defined(IFAN_V19_RANGE_AUDIT) && !defined(__SYNTHESIS__)
+                    v19_range::rounding_site<18, 6>(v19_range::maba_candidate, qg[s].to_double());
+                    v19_range::observe(v19_range::maba_gate_logit, qg[S + s].to_double(), -8,
+                                       std::nextafter(8.0, INFINITY));
+                    const double previous = h[lane][s].to_double();
+                    v19_range::rounding_site<18, 6>(v19_range::maba_state_update,
+                        previous + beta.to_double() * (candidate.to_double() - previous));
+#endif
                     h[lane][s] = state_t(h[lane][s] + beta * (candidate - h[lane][s]));
                 }
                 readout(sample, z, h[lane], w, result);

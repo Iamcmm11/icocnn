@@ -1,0 +1,41 @@
+{
+  "id": "task1_recording1_benchmark2",
+  "stem": "task1_recording1_benchmark2_smoke",
+  "frames": 13,
+  "windows": 3,
+  "coord_max_abs": 5.2265822887420654e-05,
+  "coord_max_frame": 6,
+  "coord_max_component": 2,
+  "coord_rmse": 2.765197105836972e-05,
+  "angle_p95_deg": 0.00501115377087359,
+  "angle_max_deg": 0.005217380168357348,
+  "undefined_angle_frames": [],
+  "maba_max_abs": 0.0034845471382141113,
+  "score": {
+    "with_silences": {
+      "frames": 13,
+      "fp32_rmsae_deg": 4.630889092561112,
+      "fixed_rmsae_deg": 4.631907841748562,
+      "fp32_acc_pct": 100.0,
+      "fixed_acc_pct": 100.0,
+      "crossed_score_frame_indices": [],
+      "delta_rmsae_deg": 0.001018749187450041,
+      "delta_acc_pp": 0.0
+    },
+    "without_silences": {
+      "frames": 8,
+      "fp32_rmsae_deg": 5.17331152247901,
+      "fixed_rmsae_deg": 5.174355920866202,
+      "fp32_acc_pct": 100.0,
+      "fixed_acc_pct": 100.0,
+      "crossed_score_frame_indices": [],
+      "delta_rmsae_deg": 0.0010443983871919471,
+      "delta_acc_pp": 0.0
+    }
+  },
+  "output_sha256": {
+    "task1_recording1_benchmark2_smoke_window0.bin": "f56b620fd368bd60d71cf727397b9493a7453a3a154c1129cee5d7684e329982",
+    "task1_recording1_benchmark2_smoke_window1.bin": "246b1b2aff864bc2c148580c64b3e16355a66cbba8420a627773113dea40bab9",
+    "task1_recording1_benchmark2_smoke_window2.bin": "fe90e86da426e39ffc82a03ed0d8859f540a553c86e531c19516fcaf92cb67ee"
+  }
+}

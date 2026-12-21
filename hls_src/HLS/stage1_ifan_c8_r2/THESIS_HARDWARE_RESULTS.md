@@ -4,6 +4,10 @@
 
 服务器补实验的背景、优先顺序、执行入口和验收口径见 [V19 硬件补实验计划](V19_HARDWARE_VALIDATION_PLAN.md)。
 
+## V19 硬件补实验（2026-12-21）
+
+双特征 C8 pre-MABA 第 52 轮权重完成 23 段 LOCATA 浮点与定点回归，去静音 RMSAE 从 6.702825° 变化至 6.703126°，Acc@10° 持平。多 IP RTL 的 10 个用例全部与定点 CSim 逐位一致。片上索引基线补齐后，几何直算相对片上预载少用 150 个 BRAM18K，独立单 IP 的 HLS 整窗周期下降 3.58%。[V19 结果与复现档案](feature_maba/accelerator/artifacts/v19_hardware_validation_20261219/RESULTS.md)
+
 ## 当前论文主对照：PL 内部消融（2026-11-28）
 
 硬件章节服务于模型的 FPGA 映射，以正确初始实现与优化实现的资源、周期和误差对照为主。PS/DMA、上板与 GPU 超越目标不列为当前验收条件；下文 GPU、板级与历史进度按原实验范围保留。11/28已新增同器件几何索引和MABA驻留格式消融、重跑缓存候选综合，并完成Temporal O2双窗RTL。设计、原始XML、宏/源码/输入哈希与汇总见[本轮实验归档](feature_maba/accelerator/artifacts/thesis_supplement_20261128/RESULTS.md)。
